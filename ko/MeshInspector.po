@@ -1146,12 +1146,14 @@ msgid "Secondary Resolution"
 msgstr "부 해상도"
 
 msgid "Profile Rotation"
-msgstr ""
+msgstr "프로파일 회전"
 
 msgid ""
 "Rotation angle of the profile around its center; e.g. Secondary Resolution 4 "
 "and 45 degrees give a square profile with flat top and bottom."
 msgstr ""
+"프로파일 중심을 기준으로 한 프로파일의 회전 각도입니다. 예: 부 해상도 4와 45"
+"도를 사용하면 위아래가 평평한 정사각형 프로파일이 됩니다."
 
 msgid "Thickness"
 msgstr "두께"

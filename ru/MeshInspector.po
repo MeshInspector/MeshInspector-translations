@@ -1169,12 +1169,15 @@ msgid "Secondary Resolution"
 msgstr "Вторичное разрешение"
 
 msgid "Profile Rotation"
-msgstr ""
+msgstr "Поворот профиля"
 
 msgid ""
 "Rotation angle of the profile around its center; e.g. Secondary Resolution 4 "
 "and 45 degrees give a square profile with flat top and bottom."
 msgstr ""
+"Угол поворота профиля вокруг его центра; например, «Вторичное разрешение», "
+"равное 4, и угол 45 градусов дают квадратный профиль с плоскими верхом и "
+"низом."
 
 msgid "Thickness"
 msgstr "Толщина"

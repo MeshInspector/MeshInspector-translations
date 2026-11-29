@@ -1174,12 +1174,15 @@ msgid "Secondary Resolution"
 msgstr "Resolución secundaria"
 
 msgid "Profile Rotation"
-msgstr ""
+msgstr "Rotación del perfil"
 
 msgid ""
 "Rotation angle of the profile around its center; e.g. Secondary Resolution 4 "
 "and 45 degrees give a square profile with flat top and bottom."
 msgstr ""
+"Ángulo de rotación del perfil alrededor de su centro; p. ej., con "
+"«Resolución secundaria» 4 y 45 grados se obtiene un perfil cuadrado con las "
+"partes superior e inferior planas."
 
 msgid "Thickness"
 msgstr "Grosor"
