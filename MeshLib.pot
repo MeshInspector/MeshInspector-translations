@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 04:33+0000\n"
+"POT-Creation-Date: 2026-11-29 04:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3265,15 +3265,15 @@ msgstr ""
 msgid "Connect"
 msgstr ""
 
-#: source/MRViewer/MRSceneMcp.cpp:259
+#: source/MRViewer/MRSceneMcp.cpp:260
 msgid "MCP setObjectState"
 msgstr ""
 
-#: source/MRViewer/MRSceneMcp.cpp:369
+#: source/MRViewer/MRSceneMcp.cpp:370
 msgid "MCP removeObject"
 msgstr ""
 
-#: source/MRViewer/MRSceneMcp.cpp:503
+#: source/MRViewer/MRSceneMcp.cpp:504
 msgid "MCP addObject"
 msgstr ""
 

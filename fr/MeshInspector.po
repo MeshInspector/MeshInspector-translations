@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 04:33+0000\n"
+"POT-Creation-Date: 2026-11-29 04:33+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1181,6 +1181,14 @@ msgstr "Résolution principale"
 
 msgid "Secondary Resolution"
 msgstr "Résolution secondaire"
+
+msgid "Profile Rotation"
+msgstr ""
+
+msgid ""
+"Rotation angle of the profile around its center; e.g. Secondary Resolution 4 "
+"and 45 degrees give a square profile with flat top and bottom."
+msgstr ""
 
 msgid "Thickness"
 msgstr "Épaisseur"
