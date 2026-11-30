@@ -1027,7 +1027,7 @@ msgstr "Pick / Centro della scena"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:540
 msgid "Pick / Nearest Visible"
-msgstr ""
+msgstr "Pick / Punto visibile più vicino"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:547
 msgid "Show Axes"
