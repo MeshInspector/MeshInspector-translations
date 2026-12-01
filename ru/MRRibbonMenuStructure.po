@@ -909,7 +909,7 @@ msgid "Reverse direction of all active lines."
 msgstr "Инвертирует направление всех активных линий."
 
 msgid "Fix Tunnels"
-msgstr "Исправить тоннели"
+msgstr "Исправить туннели"
 
 msgid "Make mesh topologically equivalent to a sphere."
 msgstr "Делает меш топологически эквивалентным сфере."
@@ -981,7 +981,7 @@ msgid ""
 "Create mesh as tunnel between two holes (closed contour without internal "
 "mesh)."
 msgstr ""
-"Создаёт меш в виде тоннеля между двумя отверстиями (замкнутый контур без "
+"Создаёт меш в виде туннеля между двумя отверстиями (замкнутый контур без "
 "внутреннего меша)."
 
 msgid "Extrude"
@@ -1345,13 +1345,13 @@ msgstr ""
 "узким перешейком."
 
 msgid "Select Narrow Tunnels"
-msgstr "Выделить узкие тоннели"
+msgstr "Выделить узкие туннели"
 
 msgid ""
 "Select the triangles of the active mesh around narrow tunnels, handles and "
 "small holes."
 msgstr ""
-"Выделяет треугольники активного меша вокруг узких тоннелей, ручек и "
+"Выделяет треугольники активного меша вокруг узких туннелей, ручек и "
 "небольших отверстий."
 
 msgid "Select Not Smooth Triangles"
