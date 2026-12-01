@@ -1393,6 +1393,16 @@ msgstr ""
 "Wählt die Teile des aktiven Meshes aus, die nur über einen schmalen Hals mit "
 "seiner Hauptoberfläche verbunden sind."
 
+msgid "Select Narrow Tunnels"
+msgstr "Schmale Tunnel auswählen"
+
+msgid ""
+"Select the triangles of the active mesh around narrow tunnels, handles and "
+"small holes."
+msgstr ""
+"Wählt die Dreiecke des aktiven Meshes um schmale Tunnel, Henkel und kleine "
+"Löcher herum aus."
+
 msgid "Select Not Smooth Triangles"
 msgstr "Nicht glatte Dreiecke auswählen"
 
