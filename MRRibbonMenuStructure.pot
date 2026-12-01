@@ -1023,6 +1023,12 @@ msgstr ""
 msgid "Select the parts of the active mesh attached to its main surface only by a narrow neck."
 msgstr ""
 
+msgid "Select Narrow Tunnels"
+msgstr ""
+
+msgid "Select the triangles of the active mesh around narrow tunnels, handles and small holes."
+msgstr ""
+
 msgid "Select Not Smooth Triangles"
 msgstr ""
 

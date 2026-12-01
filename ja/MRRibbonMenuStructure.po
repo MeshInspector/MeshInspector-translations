@@ -1311,6 +1311,14 @@ msgstr ""
 "アクティブメッシュのうち、細いくびれのみでメイン表面に接続されている部分を選"
 "択します。"
 
+msgid "Select Narrow Tunnels"
+msgstr ""
+
+msgid ""
+"Select the triangles of the active mesh around narrow tunnels, handles and "
+"small holes."
+msgstr ""
+
 msgid "Select Not Smooth Triangles"
 msgstr "非スムーズ三角形を選択"
 

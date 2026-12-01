@@ -1406,6 +1406,14 @@ msgstr ""
 "Sélectionne les parties du maillage actif rattachées à sa surface principale "
 "uniquement par un col étroit."
 
+msgid "Select Narrow Tunnels"
+msgstr ""
+
+msgid ""
+"Select the triangles of the active mesh around narrow tunnels, handles and "
+"small holes."
+msgstr ""
+
 msgid "Select Not Smooth Triangles"
 msgstr "Sélectionner les triangles non lisses"
 

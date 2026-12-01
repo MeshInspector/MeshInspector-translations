@@ -1344,6 +1344,14 @@ msgstr ""
 "Выделяет части активного меша, прикреплённые к его основной поверхности лишь "
 "узким перешейком."
 
+msgid "Select Narrow Tunnels"
+msgstr ""
+
+msgid ""
+"Select the triangles of the active mesh around narrow tunnels, handles and "
+"small holes."
+msgstr ""
+
 msgid "Select Not Smooth Triangles"
 msgstr "Выделить негладкие треугольники"
 
