@@ -8616,9 +8616,12 @@ msgid ""
 "from it has more than one boundary: it wraps around a narrow tunnel or "
 "handle, or surrounds a hole."
 msgstr ""
+"頂点からこの距離内の表面に複数の境界がある場合、その頂点と三角形が選択されま"
+"す。これは表面が細いトンネルやハンドルを取り巻いているか、穴を囲んでいる場合"
+"です。"
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "細いトンネルを選択"
 
 msgid "Min Angle"
 msgstr "最小角度"

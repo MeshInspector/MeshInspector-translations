@@ -1285,12 +1285,12 @@ msgid ""
 msgstr "활성 메시에서 좁은 목을 통해서만 주 표면에 연결된 부분을 선택합니다."
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "좁은 터널 선택"
 
 msgid ""
 "Select the triangles of the active mesh around narrow tunnels, handles and "
 "small holes."
-msgstr ""
+msgstr "활성 메시에서 좁은 터널, 핸들 및 작은 구멍 주변의 삼각형을 선택합니다."
 
 msgid "Select Not Smooth Triangles"
 msgstr "비매끄러운 삼각형 선택"

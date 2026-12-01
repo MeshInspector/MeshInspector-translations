@@ -1382,12 +1382,14 @@ msgstr ""
 "por um gargalo estreito."
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "Selecionar túneis estreitos"
 
 msgid ""
 "Select the triangles of the active mesh around narrow tunnels, handles and "
 "small holes."
 msgstr ""
+"Seleciona os triângulos da malha ativa em torno de túneis estreitos, alças e "
+"pequenos buracos."
 
 msgid "Select Not Smooth Triangles"
 msgstr "Selecionar triângulos não suaves"

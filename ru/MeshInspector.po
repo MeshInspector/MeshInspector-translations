@@ -8934,9 +8934,12 @@ msgid ""
 "from it has more than one boundary: it wraps around a narrow tunnel or "
 "handle, or surrounds a hole."
 msgstr ""
+"Вершина выделяется вместе со своими треугольниками, если поверхность в "
+"пределах этого расстояния от неё имеет более одной границы: она огибает "
+"узкий туннель или ручку либо окружает отверстие."
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "Выбрать узкие туннели"
 
 msgid "Min Angle"
 msgstr "Мин. угол"

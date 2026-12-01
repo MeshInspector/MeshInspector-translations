@@ -1208,12 +1208,12 @@ msgid ""
 msgstr "选择活动网格中仅通过狭窄颈部与其主表面相连的部分。"
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "选择狭窄隧道"
 
 msgid ""
 "Select the triangles of the active mesh around narrow tunnels, handles and "
 "small holes."
-msgstr ""
+msgstr "选择活动网格中位于狭窄隧道、环柄和小孔周围的三角形。"
 
 msgid "Select Not Smooth Triangles"
 msgstr "选择非平滑三角形"

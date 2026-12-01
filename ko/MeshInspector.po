@@ -8570,9 +8570,12 @@ msgid ""
 "from it has more than one boundary: it wraps around a narrow tunnel or "
 "handle, or surrounds a hole."
 msgstr ""
+"정점에서 이 거리 이내의 표면에 경계가 둘 이상 있으면 해당 정점과 그 삼각형이 "
+"선택됩니다. 이는 표면이 좁은 터널이나 핸들을 감싸거나 구멍을 둘러싸는 경우입"
+"니다."
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "좁은 터널 선택"
 
 msgid "Min Angle"
 msgstr "최소 각도"

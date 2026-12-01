@@ -8257,9 +8257,11 @@ msgid ""
 "from it has more than one boundary: it wraps around a narrow tunnel or "
 "handle, or surrounds a hole."
 msgstr ""
+"如果距顶点此距离内的曲面具有多条边界，则选择该顶点及其三角形：该曲面环绕狭窄"
+"的隧道或环柄，或包围孔洞。"
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "选择狭窄隧道"
 
 msgid "Min Angle"
 msgstr "最小角度"

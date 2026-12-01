@@ -1380,12 +1380,14 @@ msgstr ""
 "principale solo da un collo stretto."
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "Seleziona tunnel stretti"
 
 msgid ""
 "Select the triangles of the active mesh around narrow tunnels, handles and "
 "small holes."
 msgstr ""
+"Seleziona i triangoli della mesh attiva attorno a tunnel stretti, manici e "
+"piccoli fori."
 
 msgid "Select Not Smooth Triangles"
 msgstr "Seleziona triangoli non lisci"

@@ -1312,12 +1312,14 @@ msgstr ""
 "択します。"
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "細いトンネルを選択"
 
 msgid ""
 "Select the triangles of the active mesh around narrow tunnels, handles and "
 "small holes."
 msgstr ""
+"細いトンネル、ハンドル、小さな穴の周囲にあるアクティブメッシュの三角形を選択"
+"します。"
 
 msgid "Select Not Smooth Triangles"
 msgstr "非スムーズ三角形を選択"

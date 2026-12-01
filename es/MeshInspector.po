@@ -9028,9 +9028,12 @@ msgid ""
 "from it has more than one boundary: it wraps around a narrow tunnel or "
 "handle, or surrounds a hole."
 msgstr ""
+"Un vértice se selecciona junto con sus triángulos si la superficie situada a "
+"esta distancia de él tiene más de un borde: envuelve un túnel estrecho o un "
+"asa, o rodea un agujero."
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "Seleccionar túneles estrechos"
 
 msgid "Min Angle"
 msgstr "Ángulo mínimo"

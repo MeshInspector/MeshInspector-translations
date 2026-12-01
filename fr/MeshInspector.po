@@ -9090,9 +9090,12 @@ msgid ""
 "from it has more than one boundary: it wraps around a narrow tunnel or "
 "handle, or surrounds a hole."
 msgstr ""
+"Un sommet est sélectionné avec ses triangles si la surface située à cette "
+"distance de celui-ci possède plus d'une frontière : elle s'enroule autour "
+"d'un tunnel étroit ou d'une anse, ou entoure un trou."
 
 msgid "Select Narrow Tunnels"
-msgstr ""
+msgstr "Sélectionner les tunnels étroits"
 
 msgid "Min Angle"
 msgstr "Angle min"
