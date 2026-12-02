@@ -1403,6 +1403,14 @@ msgstr ""
 "Wählt die Dreiecke des aktiven Meshes um schmale Tunnel, Henkel und kleine "
 "Löcher herum aus."
 
+msgid "Select Spanning Tree"
+msgstr ""
+
+msgid ""
+"Select the edges of the active mesh forming a spanning tree of its vertices "
+"with the minimal sum of the chosen edge metric."
+msgstr ""
+
 msgid "Select Not Smooth Triangles"
 msgstr "Nicht glatte Dreiecke auswählen"
 

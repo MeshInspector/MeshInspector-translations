@@ -1389,6 +1389,14 @@ msgstr ""
 "Seleziona i triangoli della mesh attiva attorno a tunnel stretti, manici e "
 "piccoli fori."
 
+msgid "Select Spanning Tree"
+msgstr ""
+
+msgid ""
+"Select the edges of the active mesh forming a spanning tree of its vertices "
+"with the minimal sum of the chosen edge metric."
+msgstr ""
+
 msgid "Select Not Smooth Triangles"
 msgstr "Seleziona triangoli non lisci"
 

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 04:43+0000\n"
+"POT-Creation-Date: 2026-12-02 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4121,8 +4121,9 @@ msgstr ""
 "No se puede cortar una trayectoria situada totalmente en un solo triángulo; "
 "primero subdivide la malla."
 
-msgid "Mesh cannot be cut because path has intersection."
-msgstr "No se puede cortar la malla porque la trayectoria tiene intersección."
+msgid ""
+"Mesh cannot be cut: path crosses or touches itself where it cannot be split."
+msgstr ""
 
 msgid "Cut along Spline"
 msgstr "Cortar a lo largo de spline"
@@ -9186,6 +9187,66 @@ msgstr ""
 msgid "Select Self Intersections"
 msgstr "Seleccionar autointersecciones"
 
+msgid "Prefer the shortest edges."
+msgstr ""
+
+msgid ""
+"Prefer the edges where the mesh is most curved (either concave or convex)."
+msgstr ""
+
+msgid "Prefer the edges where the mesh is most concave."
+msgstr ""
+
+msgid "Prefer the edges where the mesh is most convex."
+msgstr ""
+
+msgid ""
+"Prefer the edges where the mesh is least curved (neither concave nor convex)."
+msgstr ""
+
+msgid "Prefer Edges"
+msgstr ""
+
+msgid "Selects what kind of edges to include in the tree first."
+msgstr ""
+
+msgid "Consider Edge Length"
+msgstr ""
+
+msgid ""
+"If checked, both the length and the dihedral angle of edges are taken into "
+"account; otherwise only the dihedral angle."
+msgstr ""
+
+msgid ""
+"If the value is 0, the curvature is ignored. If the value is maximal, "
+"desired curvature dominates over the euclidean length of the edges."
+msgstr ""
+
+msgid ""
+"Select the edges of the minimal spanning tree of mesh vertices with respect "
+"to the chosen edge metric."
+msgstr ""
+
+msgid "Show Loop under Mouse"
+msgstr ""
+
+msgid ""
+"Hover a mesh edge not from the tree to see the loop it forms with the tree "
+"edges. Available after Apply."
+msgstr ""
+
+msgid "Loop Length"
+msgstr ""
+
+msgid ""
+"Length of the loop formed by the hovered edge not from the tree and the tree "
+"path between its ends."
+msgstr ""
+
+msgid "Select Spanning Tree"
+msgstr ""
+
 msgid "Max Neck Length"
 msgstr "Longitud máxima de cuello"
 
@@ -10154,6 +10215,10 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Ajustes de captura de Zivid (.yml)"
+
+#~ msgid "Mesh cannot be cut because path has intersection."
+#~ msgstr ""
+#~ "No se puede cortar la malla porque la trayectoria tiene intersección."
 
 #~ msgid "Pairs Forming Settings"
 #~ msgstr "Ajustes de formación de pares"

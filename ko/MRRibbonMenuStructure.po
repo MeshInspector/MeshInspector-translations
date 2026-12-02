@@ -1292,6 +1292,14 @@ msgid ""
 "small holes."
 msgstr "활성 메시에서 좁은 터널, 핸들 및 작은 구멍 주변의 삼각형을 선택합니다."
 
+msgid "Select Spanning Tree"
+msgstr ""
+
+msgid ""
+"Select the edges of the active mesh forming a spanning tree of its vertices "
+"with the minimal sum of the chosen edge metric."
+msgstr ""
+
 msgid "Select Not Smooth Triangles"
 msgstr "비매끄러운 삼각형 선택"
 
