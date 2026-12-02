@@ -1391,6 +1391,16 @@ msgstr ""
 "Seleciona os triângulos da malha ativa em torno de túneis estreitos, alças e "
 "pequenos buracos."
 
+msgid "Select Spanning Tree"
+msgstr "Selecionar árvore geradora"
+
+msgid ""
+"Select the edges of the active mesh forming a spanning tree of its vertices "
+"with the minimal sum of the chosen edge metric."
+msgstr ""
+"Seleciona as arestas da malha ativa que formam uma árvore geradora dos seus "
+"vértices com a soma mínima da métrica de aresta escolhida."
+
 msgid "Select Not Smooth Triangles"
 msgstr "Selecionar triângulos não suaves"
 

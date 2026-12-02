@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 04:43+0000\n"
+"POT-Creation-Date: 2026-12-02 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4121,8 +4121,11 @@ msgstr ""
 "No se puede cortar una trayectoria situada totalmente en un solo triángulo; "
 "primero subdivide la malla."
 
-msgid "Mesh cannot be cut because path has intersection."
-msgstr "No se puede cortar la malla porque la trayectoria tiene intersección."
+msgid ""
+"Mesh cannot be cut: path crosses or touches itself where it cannot be split."
+msgstr ""
+"No se puede cortar la malla: la trayectoria se cruza o se toca a sí misma "
+"donde no se puede dividir."
 
 msgid "Cut along Spline"
 msgstr "Cortar a lo largo de spline"
@@ -9186,6 +9189,79 @@ msgstr ""
 msgid "Select Self Intersections"
 msgstr "Seleccionar autointersecciones"
 
+msgid "Prefer the shortest edges."
+msgstr "Preferir las aristas más cortas."
+
+msgid ""
+"Prefer the edges where the mesh is most curved (either concave or convex)."
+msgstr ""
+"Preferir las aristas donde la malla está más curvada (sea cóncava o convexa)."
+
+msgid "Prefer the edges where the mesh is most concave."
+msgstr "Preferir las aristas donde la malla es más cóncava."
+
+msgid "Prefer the edges where the mesh is most convex."
+msgstr "Preferir las aristas donde la malla es más convexa."
+
+msgid ""
+"Prefer the edges where the mesh is least curved (neither concave nor convex)."
+msgstr ""
+"Preferir las aristas donde la malla es menos curva (ni cóncava ni convexa)."
+
+msgid "Prefer Edges"
+msgstr "Preferir aristas"
+
+msgid "Selects what kind of edges to include in the tree first."
+msgstr "Selecciona qué tipo de aristas incluir primero en el árbol."
+
+msgid "Consider Edge Length"
+msgstr "Considerar longitud de arista"
+
+msgid ""
+"If checked, both the length and the dihedral angle of edges are taken into "
+"account; otherwise only the dihedral angle."
+msgstr ""
+"Si está marcado, se tienen en cuenta tanto la longitud como el ángulo diedro "
+"de las aristas; de lo contrario, solo el ángulo diedro."
+
+msgid ""
+"If the value is 0, the curvature is ignored. If the value is maximal, "
+"desired curvature dominates over the euclidean length of the edges."
+msgstr ""
+"Si el valor es 0, la curvatura se ignora. Si el valor es máximo, la "
+"curvatura deseada domina sobre la longitud euclídea de las aristas."
+
+msgid ""
+"Select the edges of the minimal spanning tree of mesh vertices with respect "
+"to the chosen edge metric."
+msgstr ""
+"Selecciona las aristas del árbol de expansión mínima de los vértices de la "
+"malla con respecto a la métrica de aristas elegida."
+
+msgid "Show Loop under Mouse"
+msgstr "Mostrar bucle bajo el cursor"
+
+msgid ""
+"Hover a mesh edge not from the tree to see the loop it forms with the tree "
+"edges. Available after Apply."
+msgstr ""
+"Pasa el cursor sobre una arista de la malla que no pertenezca al árbol para "
+"ver el bucle que forma con las aristas del árbol. Disponible después de "
+"Aplicar."
+
+msgid "Loop Length"
+msgstr "Longitud del bucle"
+
+msgid ""
+"Length of the loop formed by the hovered edge not from the tree and the tree "
+"path between its ends."
+msgstr ""
+"Longitud del bucle formado por la arista bajo el cursor que no pertenece al "
+"árbol y el camino del árbol entre sus extremos."
+
+msgid "Select Spanning Tree"
+msgstr "Seleccionar árbol de expansión"
+
 msgid "Max Neck Length"
 msgstr "Longitud máxima de cuello"
 
@@ -10154,6 +10230,10 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Ajustes de captura de Zivid (.yml)"
+
+#~ msgid "Mesh cannot be cut because path has intersection."
+#~ msgstr ""
+#~ "No se puede cortar la malla porque la trayectoria tiene intersección."
 
 #~ msgid "Pairs Forming Settings"
 #~ msgstr "Ajustes de formación de pares"

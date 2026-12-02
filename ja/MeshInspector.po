@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 04:43+0000\n"
+"POT-Creation-Date: 2026-12-02 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -3934,8 +3934,11 @@ msgstr ""
 "単一の三角形上にある完全なパスはカットできません。先にメッシュを細分化してく"
 "ださい。"
 
-msgid "Mesh cannot be cut because path has intersection."
-msgstr "パスに交差があるためメッシュをカットできません。"
+msgid ""
+"Mesh cannot be cut: path crosses or touches itself where it cannot be split."
+msgstr ""
+"メッシュをカットできません: パスが分割できない箇所で自身と交差または接触して"
+"います。"
 
 msgid "Cut along Spline"
 msgstr "スプラインに沿って切断"
@@ -8764,6 +8767,76 @@ msgstr "交差する三角形だけでなく、互いに接触するだけの三
 msgid "Select Self Intersections"
 msgstr "自己交差を選択"
 
+msgid "Prefer the shortest edges."
+msgstr "最短のエッジを優先します。"
+
+msgid ""
+"Prefer the edges where the mesh is most curved (either concave or convex)."
+msgstr "メッシュの曲率が最も高い（凹または凸のいずれか）エッジを優先します。"
+
+msgid "Prefer the edges where the mesh is most concave."
+msgstr "メッシュが最も凹なエッジを優先します。"
+
+msgid "Prefer the edges where the mesh is most convex."
+msgstr "メッシュが最も凸なエッジを優先します。"
+
+msgid ""
+"Prefer the edges where the mesh is least curved (neither concave nor convex)."
+msgstr "メッシュの曲率が最も低い（凹でも凸でもない）エッジを優先します。"
+
+msgid "Prefer Edges"
+msgstr "エッジを優先"
+
+msgid "Selects what kind of edges to include in the tree first."
+msgstr "ツリーに最初に含めるエッジの種類を選択します。"
+
+msgid "Consider Edge Length"
+msgstr "エッジ長を考慮"
+
+msgid ""
+"If checked, both the length and the dihedral angle of edges are taken into "
+"account; otherwise only the dihedral angle."
+msgstr ""
+"チェックすると、エッジの長さと二面角の両方が考慮されます。それ以外の場合は二"
+"面角のみが考慮されます。"
+
+msgid ""
+"If the value is 0, the curvature is ignored. If the value is maximal, "
+"desired curvature dominates over the euclidean length of the edges."
+msgstr ""
+"値が 0 の場合、曲率は無視されます。値が最大の場合、希望する曲率がエッジのユー"
+"クリッド長より優先されます。"
+
+msgid ""
+"Select the edges of the minimal spanning tree of mesh vertices with respect "
+"to the chosen edge metric."
+msgstr ""
+"選択したエッジメトリクスに基づくメッシュ頂点の最小全域木のエッジを選択しま"
+"す。"
+
+msgid "Show Loop under Mouse"
+msgstr "マウス下のループを表示"
+
+msgid ""
+"Hover a mesh edge not from the tree to see the loop it forms with the tree "
+"edges. Available after Apply."
+msgstr ""
+"ツリーに属さないメッシュエッジにカーソルを合わせると、そのエッジとツリーのエ"
+"ッジが形成するループが表示されます。適用後に使用可能です。"
+
+msgid "Loop Length"
+msgstr "ループ長"
+
+msgid ""
+"Length of the loop formed by the hovered edge not from the tree and the tree "
+"path between its ends."
+msgstr ""
+"カーソルを合わせたツリー外のエッジと、その両端間のツリーパスによって形成され"
+"るループの長さ。"
+
+msgid "Select Spanning Tree"
+msgstr "全域木を選択"
+
 msgid "Max Neck Length"
 msgstr "最大くびれ長"
 
@@ -9705,6 +9778,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zividキャプチャ設定 (.yml)"
+
+#~ msgid "Mesh cannot be cut because path has intersection."
+#~ msgstr "パスに交差があるためメッシュをカットできません。"
 
 #~ msgid "Pairs Forming Settings"
 #~ msgstr "ペア形成設定"

@@ -1354,6 +1354,16 @@ msgstr ""
 "Выделяет треугольники активного меша вокруг узких туннелей, ручек и "
 "небольших отверстий."
 
+msgid "Select Spanning Tree"
+msgstr "Выделить остовное дерево"
+
+msgid ""
+"Select the edges of the active mesh forming a spanning tree of its vertices "
+"with the minimal sum of the chosen edge metric."
+msgstr ""
+"Выделяет рёбра активного меша, образующие остовное дерево его вершин с "
+"минимальной суммой выбранной метрики рёбер."
+
 msgid "Select Not Smooth Triangles"
 msgstr "Выделить негладкие треугольники"
 

@@ -1321,6 +1321,16 @@ msgstr ""
 "細いトンネル、ハンドル、小さな穴の周囲にあるアクティブメッシュの三角形を選択"
 "します。"
 
+msgid "Select Spanning Tree"
+msgstr "全域木を選択"
+
+msgid ""
+"Select the edges of the active mesh forming a spanning tree of its vertices "
+"with the minimal sum of the chosen edge metric."
+msgstr ""
+"選択したエッジメトリクスの合計が最小となる、頂点の全域木を構成するアクティブ"
+"メッシュのエッジを選択します。"
+
 msgid "Select Not Smooth Triangles"
 msgstr "非スムーズ三角形を選択"
 

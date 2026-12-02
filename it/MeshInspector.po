@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 04:43+0000\n"
+"POT-Creation-Date: 2026-12-02 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4121,8 +4121,11 @@ msgstr ""
 "Impossibile tagliare un percorso situato interamente su un singolo "
 "triangolo; suddividi prima la mesh."
 
-msgid "Mesh cannot be cut because path has intersection."
-msgstr "Impossibile tagliare la mesh perché il percorso presenta intersezioni."
+msgid ""
+"Mesh cannot be cut: path crosses or touches itself where it cannot be split."
+msgstr ""
+"Impossibile tagliare la mesh: il percorso si interseca o si tocca in un "
+"punto in cui non può essere diviso."
 
 msgid "Cut along Spline"
 msgstr "Taglia lungo spline"
@@ -9185,6 +9188,78 @@ msgstr ""
 msgid "Select Self Intersections"
 msgstr "Seleziona auto-intersezioni"
 
+msgid "Prefer the shortest edges."
+msgstr "Preferisci gli spigoli più corti."
+
+msgid ""
+"Prefer the edges where the mesh is most curved (either concave or convex)."
+msgstr "Preferisci gli spigoli dove la mesh è più curva (concava o convessa)."
+
+msgid "Prefer the edges where the mesh is most concave."
+msgstr "Preferisci gli spigoli dove la mesh è più concava."
+
+msgid "Prefer the edges where the mesh is most convex."
+msgstr "Preferisci gli spigoli dove la mesh è più convessa."
+
+msgid ""
+"Prefer the edges where the mesh is least curved (neither concave nor convex)."
+msgstr ""
+"Preferisci gli spigoli dove la mesh è meno curva (né concava né convessa)."
+
+msgid "Prefer Edges"
+msgstr "Preferisci spigoli"
+
+msgid "Selects what kind of edges to include in the tree first."
+msgstr "Seleziona il tipo di spigoli da includere per primi nell'albero."
+
+msgid "Consider Edge Length"
+msgstr "Considera lunghezza spigoli"
+
+msgid ""
+"If checked, both the length and the dihedral angle of edges are taken into "
+"account; otherwise only the dihedral angle."
+msgstr ""
+"Se selezionato, vengono considerati sia la lunghezza sia l'angolo diedro "
+"degli spigoli; altrimenti solo l'angolo diedro."
+
+msgid ""
+"If the value is 0, the curvature is ignored. If the value is maximal, "
+"desired curvature dominates over the euclidean length of the edges."
+msgstr ""
+"Se il valore è 0, la curvatura viene ignorata. Se il valore è massimo, la "
+"curvatura desiderata prevale sulla lunghezza euclidea degli spigoli."
+
+msgid ""
+"Select the edges of the minimal spanning tree of mesh vertices with respect "
+"to the chosen edge metric."
+msgstr ""
+"Seleziona gli spigoli dell'albero ricoprente minimo dei vertici della mesh "
+"rispetto alla metrica degli spigoli scelta."
+
+msgid "Show Loop under Mouse"
+msgstr "Mostra loop sotto il mouse"
+
+msgid ""
+"Hover a mesh edge not from the tree to see the loop it forms with the tree "
+"edges. Available after Apply."
+msgstr ""
+"Passa il mouse su uno spigolo della mesh non appartenente all'albero per "
+"vedere il loop che forma con gli spigoli dell'albero. Disponibile dopo "
+"Applica."
+
+msgid "Loop Length"
+msgstr "Lunghezza loop"
+
+msgid ""
+"Length of the loop formed by the hovered edge not from the tree and the tree "
+"path between its ends."
+msgstr ""
+"Lunghezza del loop formato dallo spigolo sotto il mouse non appartenente "
+"all'albero e dal percorso nell'albero tra le sue estremità."
+
+msgid "Select Spanning Tree"
+msgstr "Seleziona albero ricoprente"
+
 msgid "Max Neck Length"
 msgstr "Lunghezza massima collo"
 
@@ -10147,6 +10222,10 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Impostazioni di acquisizione Zivid (.yml)"
+
+#~ msgid "Mesh cannot be cut because path has intersection."
+#~ msgstr ""
+#~ "Impossibile tagliare la mesh perché il percorso presenta intersezioni."
 
 #~ msgid "Pairs Forming Settings"
 #~ msgstr "Impostazioni formazione coppie"

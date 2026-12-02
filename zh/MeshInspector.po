@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 04:43+0000\n"
+"POT-Creation-Date: 2026-12-02 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -3804,8 +3804,9 @@ msgid ""
 "mesh first."
 msgstr "无法切割完全位于单个三角形上的路径，请先细分网格。"
 
-msgid "Mesh cannot be cut because path has intersection."
-msgstr "由于路径存在交点，无法切割网格。"
+msgid ""
+"Mesh cannot be cut: path crosses or touches itself where it cannot be split."
+msgstr "无法切割网格：路径在无法拆分的位置自相交或自接触。"
 
 msgid "Cut along Spline"
 msgstr "沿样条切割"
@@ -8403,6 +8404,67 @@ msgstr "不仅选择相交的三角形，还选择仅相互接触的三角形。
 msgid "Select Self Intersections"
 msgstr "选择自相交"
 
+msgid "Prefer the shortest edges."
+msgstr "优先选择最短的边。"
+
+msgid ""
+"Prefer the edges where the mesh is most curved (either concave or convex)."
+msgstr "优先选择网格弯曲程度最大处的边（凹或凸）。"
+
+msgid "Prefer the edges where the mesh is most concave."
+msgstr "优先选择网格最凹处的边。"
+
+msgid "Prefer the edges where the mesh is most convex."
+msgstr "优先选择网格最凸处的边。"
+
+msgid ""
+"Prefer the edges where the mesh is least curved (neither concave nor convex)."
+msgstr "优先选择网格弯曲程度最小处的边（既不凹也不凸）。"
+
+msgid "Prefer Edges"
+msgstr "优先边"
+
+msgid "Selects what kind of edges to include in the tree first."
+msgstr "选择优先纳入树中的边类型。"
+
+msgid "Consider Edge Length"
+msgstr "考虑边长度"
+
+msgid ""
+"If checked, both the length and the dihedral angle of edges are taken into "
+"account; otherwise only the dihedral angle."
+msgstr "若选中，将同时考虑边的长度和二面角；否则仅考虑二面角。"
+
+msgid ""
+"If the value is 0, the curvature is ignored. If the value is maximal, "
+"desired curvature dominates over the euclidean length of the edges."
+msgstr ""
+"若值为 0，则忽略曲率。若值为最大值，则期望曲率的影响将超过边的欧氏长度。"
+
+msgid ""
+"Select the edges of the minimal spanning tree of mesh vertices with respect "
+"to the chosen edge metric."
+msgstr "按所选边度量选择网格顶点最小生成树的边。"
+
+msgid "Show Loop under Mouse"
+msgstr "显示鼠标下的环"
+
+msgid ""
+"Hover a mesh edge not from the tree to see the loop it forms with the tree "
+"edges. Available after Apply."
+msgstr "将鼠标悬停在不属于树的网格边上，可查看其与树边构成的环。应用后可用。"
+
+msgid "Loop Length"
+msgstr "环长度"
+
+msgid ""
+"Length of the loop formed by the hovered edge not from the tree and the tree "
+"path between its ends."
+msgstr "由鼠标悬停的非树边与其两端点之间的树路径构成的环的长度。"
+
+msgid "Select Spanning Tree"
+msgstr "选择生成树"
+
 msgid "Max Neck Length"
 msgstr "最大颈部长度"
 
@@ -9318,6 +9380,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid 采集设置 (.yml)"
+
+#~ msgid "Mesh cannot be cut because path has intersection."
+#~ msgstr "由于路径存在交点，无法切割网格。"
 
 #~ msgid "Pairs Forming Settings"
 #~ msgstr "配对形成设置"

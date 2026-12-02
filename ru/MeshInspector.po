@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 04:43+0000\n"
+"POT-Creation-Date: 2026-12-02 04:41+0000\n"
 "PO-Revision-Date: 2026-03-19 10:34+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4071,8 +4071,11 @@ msgstr ""
 "Невозможно разрезать путь, полностью расположенный на одном треугольнике. "
 "Сначала подразделите меш."
 
-msgid "Mesh cannot be cut because path has intersection."
-msgstr "Меш не может быть разрезан, так как путь имеет самопересечение."
+msgid ""
+"Mesh cannot be cut: path crosses or touches itself where it cannot be split."
+msgstr ""
+"Невозможно разрезать меш: путь пересекает или касается сам себя там, где его "
+"нельзя разделить."
 
 msgid "Cut along Spline"
 msgstr "Резать по сплайну"
@@ -9090,6 +9093,78 @@ msgstr ""
 msgid "Select Self Intersections"
 msgstr "Выбрать самопересечения"
 
+msgid "Prefer the shortest edges."
+msgstr "Предпочитать самые короткие рёбра."
+
+msgid ""
+"Prefer the edges where the mesh is most curved (either concave or convex)."
+msgstr ""
+"Предпочитать рёбра, где меш наиболее искривлён (вогнутый или выпуклый)."
+
+msgid "Prefer the edges where the mesh is most concave."
+msgstr "Предпочитать рёбра, где меш наиболее вогнутый."
+
+msgid "Prefer the edges where the mesh is most convex."
+msgstr "Предпочитать рёбра, где меш наиболее выпуклый."
+
+msgid ""
+"Prefer the edges where the mesh is least curved (neither concave nor convex)."
+msgstr ""
+"Предпочитать рёбра, где меш наименее искривлён (ни вогнутый, ни выпуклый)."
+
+msgid "Prefer Edges"
+msgstr "Предпочитаемые рёбра"
+
+msgid "Selects what kind of edges to include in the tree first."
+msgstr "Выбирает, какие рёбра включать в дерево в первую очередь."
+
+msgid "Consider Edge Length"
+msgstr "Учитывать длину рёбер"
+
+msgid ""
+"If checked, both the length and the dihedral angle of edges are taken into "
+"account; otherwise only the dihedral angle."
+msgstr ""
+"Если включено, учитываются и длина, и двугранный угол рёбер; иначе только "
+"двугранный угол."
+
+msgid ""
+"If the value is 0, the curvature is ignored. If the value is maximal, "
+"desired curvature dominates over the euclidean length of the edges."
+msgstr ""
+"Если значение равно 0, кривизна игнорируется. При максимальном значении "
+"желаемая кривизна преобладает над евклидовой длиной рёбер."
+
+msgid ""
+"Select the edges of the minimal spanning tree of mesh vertices with respect "
+"to the chosen edge metric."
+msgstr ""
+"Выбрать рёбра минимального остовного дерева вершин меша с учётом выбранной "
+"метрики рёбер."
+
+msgid "Show Loop under Mouse"
+msgstr "Показывать петлю под курсором"
+
+msgid ""
+"Hover a mesh edge not from the tree to see the loop it forms with the tree "
+"edges. Available after Apply."
+msgstr ""
+"Наведите курсор на ребро меша, не входящее в дерево, чтобы увидеть петлю, "
+"которую оно образует с рёбрами дерева. Доступно после применения."
+
+msgid "Loop Length"
+msgstr "Длина петли"
+
+msgid ""
+"Length of the loop formed by the hovered edge not from the tree and the tree "
+"path between its ends."
+msgstr ""
+"Длина петли, образованной ребром под курсором, не входящим в дерево, и путём "
+"по дереву между его концами."
+
+msgid "Select Spanning Tree"
+msgstr "Выбрать остовное дерево"
+
 msgid "Max Neck Length"
 msgstr "Максимальная длина перешейка"
 
@@ -10040,6 +10115,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Настройки съёмки Zivid (.yml)"
+
+#~ msgid "Mesh cannot be cut because path has intersection."
+#~ msgstr "Меш не может быть разрезан, так как путь имеет самопересечение."
 
 #~ msgid "Pairs Forming Settings"
 #~ msgstr "Настройки формирования пар"

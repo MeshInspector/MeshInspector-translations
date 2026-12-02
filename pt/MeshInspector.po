@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 04:43+0000\n"
+"POT-Creation-Date: 2026-12-02 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4099,8 +4099,11 @@ msgstr ""
 "Não é possível cortar caminho totalmente localizado num único triângulo. Por "
 "favor subdivida a malha primeiro."
 
-msgid "Mesh cannot be cut because path has intersection."
-msgstr "A malha não pode ser cortada porque o caminho tem interseção."
+msgid ""
+"Mesh cannot be cut: path crosses or touches itself where it cannot be split."
+msgstr ""
+"Não é possível cortar a malha: o caminho cruza-se ou toca-se a si próprio "
+"num ponto onde não pode ser dividido."
 
 msgid "Cut along Spline"
 msgstr "Cortar ao longo de spline"
@@ -9146,6 +9149,77 @@ msgstr ""
 msgid "Select Self Intersections"
 msgstr "Selecionar Auto-interseções"
 
+msgid "Prefer the shortest edges."
+msgstr "Preferir as arestas mais curtas."
+
+msgid ""
+"Prefer the edges where the mesh is most curved (either concave or convex)."
+msgstr "Preferir as arestas onde a malha é mais curva (côncava ou convexa)."
+
+msgid "Prefer the edges where the mesh is most concave."
+msgstr "Preferir as arestas onde a malha é mais côncava."
+
+msgid "Prefer the edges where the mesh is most convex."
+msgstr "Preferir as arestas onde a malha é mais convexa."
+
+msgid ""
+"Prefer the edges where the mesh is least curved (neither concave nor convex)."
+msgstr ""
+"Preferir as arestas onde a malha é menos curva (nem côncava nem convexa)."
+
+msgid "Prefer Edges"
+msgstr "Preferir Arestas"
+
+msgid "Selects what kind of edges to include in the tree first."
+msgstr "Seleciona que tipo de arestas incluir primeiro na árvore."
+
+msgid "Consider Edge Length"
+msgstr "Considerar Comprimento da Aresta"
+
+msgid ""
+"If checked, both the length and the dihedral angle of edges are taken into "
+"account; otherwise only the dihedral angle."
+msgstr ""
+"Se selecionado, são tidos em conta tanto o comprimento como o ângulo diedral "
+"das arestas; caso contrário, apenas o ângulo diedral."
+
+msgid ""
+"If the value is 0, the curvature is ignored. If the value is maximal, "
+"desired curvature dominates over the euclidean length of the edges."
+msgstr ""
+"Se o valor for 0, a curvatura é ignorada. Se o valor for máximo, a curvatura "
+"desejada domina sobre o comprimento euclidiano das arestas."
+
+msgid ""
+"Select the edges of the minimal spanning tree of mesh vertices with respect "
+"to the chosen edge metric."
+msgstr ""
+"Selecionar as arestas da árvore geradora mínima dos vértices da malha em "
+"relação à métrica de arestas escolhida."
+
+msgid "Show Loop under Mouse"
+msgstr "Mostrar Ciclo sob o Rato"
+
+msgid ""
+"Hover a mesh edge not from the tree to see the loop it forms with the tree "
+"edges. Available after Apply."
+msgstr ""
+"Passe o cursor sobre uma aresta da malha que não pertença à árvore para ver "
+"o ciclo que forma com as arestas da árvore. Disponível após Aplicar."
+
+msgid "Loop Length"
+msgstr "Comprimento do Ciclo"
+
+msgid ""
+"Length of the loop formed by the hovered edge not from the tree and the tree "
+"path between its ends."
+msgstr ""
+"Comprimento do ciclo formado pela aresta sob o cursor que não pertence à "
+"árvore e pelo caminho na árvore entre as suas extremidades."
+
+msgid "Select Spanning Tree"
+msgstr "Selecionar Árvore Geradora"
+
 msgid "Max Neck Length"
 msgstr "Comprimento Máximo do Gargalo"
 
@@ -10106,6 +10180,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Definições de captura Zivid (.yml)"
+
+#~ msgid "Mesh cannot be cut because path has intersection."
+#~ msgstr "A malha não pode ser cortada porque o caminho tem interseção."
 
 #~ msgid "Pairs Forming Settings"
 #~ msgstr "Definições de Formação de Pares"

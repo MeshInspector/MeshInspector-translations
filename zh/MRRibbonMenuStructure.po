@@ -1215,6 +1215,14 @@ msgid ""
 "small holes."
 msgstr "选择活动网格中位于狭窄隧道、环柄和小孔周围的三角形。"
 
+msgid "Select Spanning Tree"
+msgstr "选择生成树"
+
+msgid ""
+"Select the edges of the active mesh forming a spanning tree of its vertices "
+"with the minimal sum of the chosen edge metric."
+msgstr "选择活动网格中构成其顶点生成树且所选边度量之和最小的边。"
+
 msgid "Select Not Smooth Triangles"
 msgstr "选择非平滑三角形"
 
