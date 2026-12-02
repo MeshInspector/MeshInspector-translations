@@ -1390,12 +1390,14 @@ msgstr ""
 "piccoli fori."
 
 msgid "Select Spanning Tree"
-msgstr ""
+msgstr "Seleziona albero ricoprente"
 
 msgid ""
 "Select the edges of the active mesh forming a spanning tree of its vertices "
 "with the minimal sum of the chosen edge metric."
 msgstr ""
+"Seleziona gli spigoli della mesh attiva che formano un albero ricoprente "
+"dei suoi vertici con la somma minima della metrica degli spigoli scelta."
 
 msgid "Select Not Smooth Triangles"
 msgstr "Seleziona triangoli non lisci"

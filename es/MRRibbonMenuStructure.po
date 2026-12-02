@@ -1404,12 +1404,14 @@ msgstr ""
 "asas y agujeros pequeños."
 
 msgid "Select Spanning Tree"
-msgstr ""
+msgstr "Seleccionar árbol de expansión"
 
 msgid ""
 "Select the edges of the active mesh forming a spanning tree of its vertices "
 "with the minimal sum of the chosen edge metric."
 msgstr ""
+"Selecciona las aristas de la malla activa que forman un árbol de expansión "
+"de sus vértices con la suma mínima de la métrica de arista elegida."
 
 msgid "Select Not Smooth Triangles"
 msgstr "Seleccionar triángulos no suaves"

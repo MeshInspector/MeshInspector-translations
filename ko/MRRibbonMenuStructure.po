@@ -1293,12 +1293,14 @@ msgid ""
 msgstr "활성 메시에서 좁은 터널, 핸들 및 작은 구멍 주변의 삼각형을 선택합니다."
 
 msgid "Select Spanning Tree"
-msgstr ""
+msgstr "신장 트리 선택"
 
 msgid ""
 "Select the edges of the active mesh forming a spanning tree of its vertices "
 "with the minimal sum of the chosen edge metric."
 msgstr ""
+"선택한 가장자리 메트릭의 합이 최소가 되도록 정점들의 신장 트리를 이루는 활성 "
+"메시의 가장자리를 선택합니다."
 
 msgid "Select Not Smooth Triangles"
 msgstr "비매끄러운 삼각형 선택"

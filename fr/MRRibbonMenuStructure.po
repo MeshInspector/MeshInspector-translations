@@ -1417,12 +1417,14 @@ msgstr ""
 "anses et des petits trous."
 
 msgid "Select Spanning Tree"
-msgstr ""
+msgstr "Sélectionner l'arbre couvrant"
 
 msgid ""
 "Select the edges of the active mesh forming a spanning tree of its vertices "
 "with the minimal sum of the chosen edge metric."
 msgstr ""
+"Sélectionne les arêtes du maillage actif formant un arbre couvrant de ses "
+"sommets avec la somme minimale de la métrique d'arête choisie."
 
 msgid "Select Not Smooth Triangles"
 msgstr "Sélectionner les triangles non lisses"
