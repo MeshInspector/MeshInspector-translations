@@ -197,19 +197,19 @@ msgid "Middle Mouse Button"
 msgstr "鼠标中键"
 
 msgid "As in Blender, 3ds Max, Geomagic Wrap"
-msgstr ""
+msgstr "与 Blender、3ds Max、Geomagic Wrap 相同"
 
 msgid "Left Mouse Button / Press and Drag"
 msgstr "鼠标左键 / 按住并拖动"
 
 msgid "As in MeshLab, Agisoft Metashape"
-msgstr ""
+msgstr "与 MeshLab、Agisoft Metashape 相同"
 
 msgid "Right Mouse Button"
-msgstr ""
+msgstr "鼠标右键"
 
 msgid "As in Rhino, Geomagic Design X"
-msgstr ""
+msgstr "与 Rhino、Geomagic Design X 相同"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr "可以随时在设置对话框中更改这些设置"
@@ -1063,7 +1063,7 @@ msgid "Add Prism"
 msgstr "添加棱柱"
 
 msgid "Add Grid"
-msgstr ""
+msgstr "添加网格"
 
 msgid "Add Cube feature"
 msgstr "添加立方体特征"
@@ -1087,7 +1087,7 @@ msgid "Add Prism feature"
 msgstr "添加棱柱特征"
 
 msgid "Add Grid feature"
-msgstr ""
+msgstr "添加网格特征"
 
 msgid "Grid"
 msgstr "网格"
@@ -1188,22 +1188,22 @@ msgid "Height"
 msgstr "高度"
 
 msgid "Hole Size X"
-msgstr ""
+msgstr "孔尺寸 X"
 
 msgid "Hole Size Y"
-msgstr ""
+msgstr "孔尺寸 Y"
 
 msgid "Wall Thickness X"
-msgstr ""
+msgstr "壁厚 X"
 
 msgid "Wall Thickness Y"
-msgstr ""
+msgstr "壁厚 Y"
 
 msgid "Number of Holes X"
-msgstr ""
+msgstr "孔数量 X"
 
 msgid "Number of Holes Y"
-msgstr ""
+msgstr "孔数量 Y"
 
 msgid "Bounding Box Type"
 msgstr "包围盒类型"
@@ -2343,7 +2343,7 @@ msgstr ""
 msgid ""
 "Show the resulting mesh in the scene. Self-intersections are fixed only on "
 "Apply."
-msgstr ""
+msgstr "在场景中显示结果网格。仅在应用时修复自相交。"
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -8498,7 +8498,7 @@ msgstr "将鼠标悬停在不属于树的网格边上，可查看其与树边构
 msgid ""
 "Id of the hovered edge not from the tree, directed to have the region on its "
 "left."
-msgstr ""
+msgstr "鼠标悬停的非树边的 ID，其方向使区域位于其左侧。"
 
 msgid "Loop Length"
 msgstr "环长度"
@@ -8509,25 +8509,29 @@ msgid ""
 msgstr "由鼠标悬停的非树边与其两端点之间的树路径构成的环的长度。"
 
 msgid "Unknown"
-msgstr ""
+msgstr "未知"
 
 msgid "Region Area"
-msgstr ""
+msgstr "区域面积"
 
 msgid ""
 "Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"由环围成的较小网格部分的面积。如果在填充孔洞后环未将网格分成两部分，或两部分"
+"都有环柄，则为未知。"
 
 msgid "Outside Area"
-msgstr ""
+msgstr "外部面积"
 
 msgid ""
 "Area of the rest of the mesh outside of the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"环外其余网格部分的面积。如果在填充孔洞后环未将网格分成两部分，或两部分都有环"
+"柄，则为未知。"
 
 msgid "Select Spanning Tree"
 msgstr "选择生成树"
@@ -9213,7 +9217,7 @@ msgstr "保存所有切片"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr ""
+msgstr "在切片上 {}+鼠标左键：测量距离"
 
 msgid "Applies gaussian filter for volume"
 msgstr "对体应用高斯滤波"

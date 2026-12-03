@@ -197,19 +197,19 @@ msgid "Middle Mouse Button"
 msgstr "마우스 가운데 버튼"
 
 msgid "As in Blender, 3ds Max, Geomagic Wrap"
-msgstr ""
+msgstr "Blender, 3ds Max, Geomagic Wrap과 같은 방식"
 
 msgid "Left Mouse Button / Press and Drag"
 msgstr "마우스 왼쪽 버튼 / 누르고 드래그"
 
 msgid "As in MeshLab, Agisoft Metashape"
-msgstr ""
+msgstr "MeshLab, Agisoft Metashape와 같은 방식"
 
 msgid "Right Mouse Button"
-msgstr ""
+msgstr "마우스 오른쪽 버튼"
 
 msgid "As in Rhino, Geomagic Design X"
-msgstr ""
+msgstr "Rhino, Geomagic Design X와 같은 방식"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr "설정은 언제든지 설정 대화 상자에서 변경할 수 있습니다"
@@ -1073,7 +1073,7 @@ msgid "Add Prism"
 msgstr "각기둥 추가"
 
 msgid "Add Grid"
-msgstr ""
+msgstr "그리드 추가"
 
 msgid "Add Cube feature"
 msgstr "정육면체 피처 추가"
@@ -1097,7 +1097,7 @@ msgid "Add Prism feature"
 msgstr "각기둥 피처 추가"
 
 msgid "Add Grid feature"
-msgstr ""
+msgstr "그리드 피처 추가"
 
 msgid "Grid"
 msgstr "그리드"
@@ -1198,22 +1198,22 @@ msgid "Height"
 msgstr "높이"
 
 msgid "Hole Size X"
-msgstr ""
+msgstr "구멍 크기 X"
 
 msgid "Hole Size Y"
-msgstr ""
+msgstr "구멍 크기 Y"
 
 msgid "Wall Thickness X"
-msgstr ""
+msgstr "벽 두께 X"
 
 msgid "Wall Thickness Y"
-msgstr ""
+msgstr "벽 두께 Y"
 
 msgid "Number of Holes X"
-msgstr ""
+msgstr "구멍 수 X"
 
 msgid "Number of Holes Y"
-msgstr ""
+msgstr "구멍 수 Y"
 
 msgid "Bounding Box Type"
 msgstr "경계 상자 유형"
@@ -2388,6 +2388,7 @@ msgid ""
 "Show the resulting mesh in the scene. Self-intersections are fixed only on "
 "Apply."
 msgstr ""
+"결과 메시를 장면에 표시합니다. 자체 교차는 적용 시에만 수정됩니다."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -8824,6 +8825,8 @@ msgid ""
 "Id of the hovered edge not from the tree, directed to have the region on its "
 "left."
 msgstr ""
+"마우스를 올린 트리 외부 가장자리의 ID이며, 영역이 왼쪽에 오도록 방향이 지정됩"
+"니다."
 
 msgid "Loop Length"
 msgstr "루프 길이"
@@ -8836,25 +8839,30 @@ msgstr ""
 "의 길이입니다."
 
 msgid "Unknown"
-msgstr ""
+msgstr "알 수 없음"
 
 msgid "Region Area"
-msgstr ""
+msgstr "영역 면적"
 
 msgid ""
 "Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"루프로 둘러싸인 메시 부분 중 더 작은 부분의 면적입니다. 구멍을 채운 메시를 루"
+"프가 두 부분으로 나누지 않거나 두 부분 모두에 핸들이 있으면 알 수 없음으로 표"
+"시됩니다."
 
 msgid "Outside Area"
-msgstr ""
+msgstr "외부 면적"
 
 msgid ""
 "Area of the rest of the mesh outside of the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"루프 외부에 있는 나머지 메시의 면적입니다. 구멍을 채운 메시를 루프가 두 부분"
+"으로 나누지 않거나 두 부분 모두에 핸들이 있으면 알 수 없음으로 표시됩니다."
 
 msgid "Select Spanning Tree"
 msgstr "신장 트리 선택"
@@ -9555,7 +9563,7 @@ msgstr "모든 슬라이스 저장"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr ""
+msgstr "슬라이스에서 {}+LMB: 거리 측정"
 
 msgid "Applies gaussian filter for volume"
 msgstr "볼륨에 가우시안 필터를 적용합니다"

@@ -198,19 +198,19 @@ msgid "Middle Mouse Button"
 msgstr "Mittlere Maustaste"
 
 msgid "As in Blender, 3ds Max, Geomagic Wrap"
-msgstr ""
+msgstr "Wie in Blender, 3ds Max, Geomagic Wrap"
 
 msgid "Left Mouse Button / Press and Drag"
 msgstr "Linke Maustaste / Drücken und Ziehen"
 
 msgid "As in MeshLab, Agisoft Metashape"
-msgstr ""
+msgstr "Wie in MeshLab, Agisoft Metashape"
 
 msgid "Right Mouse Button"
-msgstr ""
+msgstr "Rechte Maustaste"
 
 msgid "As in Rhino, Geomagic Design X"
-msgstr ""
+msgstr "Wie in Rhino, Geomagic Design X"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr ""
@@ -1102,7 +1102,7 @@ msgid "Add Prism"
 msgstr "Prisma hinzufügen"
 
 msgid "Add Grid"
-msgstr ""
+msgstr "Raster hinzufügen"
 
 msgid "Add Cube feature"
 msgstr "Würfel-Feature hinzufügen"
@@ -1126,7 +1126,7 @@ msgid "Add Prism feature"
 msgstr "Prisma-Feature hinzufügen"
 
 msgid "Add Grid feature"
-msgstr ""
+msgstr "Raster-Feature hinzufügen"
 
 msgid "Grid"
 msgstr "Raster"
@@ -1229,22 +1229,22 @@ msgid "Height"
 msgstr "Höhe"
 
 msgid "Hole Size X"
-msgstr ""
+msgstr "Lochgröße X"
 
 msgid "Hole Size Y"
-msgstr ""
+msgstr "Lochgröße Y"
 
 msgid "Wall Thickness X"
-msgstr ""
+msgstr "Wandstärke X"
 
 msgid "Wall Thickness Y"
-msgstr ""
+msgstr "Wandstärke Y"
 
 msgid "Number of Holes X"
-msgstr ""
+msgstr "Anzahl der Löcher X"
 
 msgid "Number of Holes Y"
-msgstr ""
+msgstr "Anzahl der Löcher Y"
 
 msgid "Bounding Box Type"
 msgstr "Begrenzungsrechtecktyp"
@@ -2477,6 +2477,8 @@ msgid ""
 "Show the resulting mesh in the scene. Self-intersections are fixed only on "
 "Apply."
 msgstr ""
+"Zeigt das resultierende Mesh in der Szene an. Selbstüberschneidungen werden "
+"erst beim Anwenden behoben."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -9303,6 +9305,8 @@ msgid ""
 "Id of the hovered edge not from the tree, directed to have the region on its "
 "left."
 msgstr ""
+"ID der Kante unter dem Mauszeiger, die nicht zum Baum gehört, so ausgerichtet, "
+"dass der Bereich links von ihr liegt."
 
 msgid "Loop Length"
 msgstr "Schleifenlänge"
@@ -9315,25 +9319,31 @@ msgstr ""
 "Baum gehört, und dem Baumpfad zwischen ihren Enden gebildet wird."
 
 msgid "Unknown"
-msgstr ""
+msgstr "Unbekannt"
 
 msgid "Region Area"
-msgstr ""
+msgstr "Bereichsfläche"
 
 msgid ""
 "Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"Fläche des kleineren Mesh-Teils, der von der Schleife begrenzt wird. Unbekannt, "
+"wenn die Schleife das Mesh mit gefüllten Löchern nicht in zwei Teile trennt "
+"oder wenn beide Teile Henkel haben."
 
 msgid "Outside Area"
-msgstr ""
+msgstr "Außenfläche"
 
 msgid ""
 "Area of the rest of the mesh outside of the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"Fläche des restlichen Mesh außerhalb der Schleife. Unbekannt, wenn die "
+"Schleife das Mesh mit gefüllten Löchern nicht in zwei Teile trennt oder wenn "
+"beide Teile Henkel haben."
 
 msgid "Select Spanning Tree"
 msgstr "Spannbaum auswählen"
@@ -10053,7 +10063,7 @@ msgstr "Alle Schnitte speichern"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr ""
+msgstr "{}+linke Maustaste auf den Schnitt: Abstand messen"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Wendet Gauß-Filter auf Volumen an"

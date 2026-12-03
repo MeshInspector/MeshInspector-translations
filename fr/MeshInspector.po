@@ -198,19 +198,19 @@ msgid "Middle Mouse Button"
 msgstr "Bouton central de la souris"
 
 msgid "As in Blender, 3ds Max, Geomagic Wrap"
-msgstr ""
+msgstr "Comme dans Blender, 3ds Max, Geomagic Wrap"
 
 msgid "Left Mouse Button / Press and Drag"
 msgstr "Bouton gauche de la souris / Maintenir et glisser"
 
 msgid "As in MeshLab, Agisoft Metashape"
-msgstr ""
+msgstr "Comme dans MeshLab, Agisoft Metashape"
 
 msgid "Right Mouse Button"
-msgstr ""
+msgstr "Bouton droit de la souris"
 
 msgid "As in Rhino, Geomagic Design X"
-msgstr ""
+msgstr "Comme dans Rhino, Geomagic Design X"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr ""
@@ -1109,7 +1109,7 @@ msgid "Add Prism"
 msgstr "Ajouter prisme"
 
 msgid "Add Grid"
-msgstr ""
+msgstr "Ajouter grille"
 
 msgid "Add Cube feature"
 msgstr "Ajouter caractéristique de cube"
@@ -1133,7 +1133,7 @@ msgid "Add Prism feature"
 msgstr "Ajouter caractéristique de prisme"
 
 msgid "Add Grid feature"
-msgstr ""
+msgstr "Ajouter caractéristique de grille"
 
 msgid "Grid"
 msgstr "Grille"
@@ -1236,22 +1236,22 @@ msgid "Height"
 msgstr "Hauteur"
 
 msgid "Hole Size X"
-msgstr ""
+msgstr "Taille des trous X"
 
 msgid "Hole Size Y"
-msgstr ""
+msgstr "Taille des trous Y"
 
 msgid "Wall Thickness X"
-msgstr ""
+msgstr "Épaisseur des parois X"
 
 msgid "Wall Thickness Y"
-msgstr ""
+msgstr "Épaisseur des parois Y"
 
 msgid "Number of Holes X"
-msgstr ""
+msgstr "Nombre de trous X"
 
 msgid "Number of Holes Y"
-msgstr ""
+msgstr "Nombre de trous Y"
 
 msgid "Bounding Box Type"
 msgstr "Type de boîte englobante"
@@ -2488,6 +2488,8 @@ msgid ""
 "Show the resulting mesh in the scene. Self-intersections are fixed only on "
 "Apply."
 msgstr ""
+"Afficher le maillage résultant dans la scène. Les auto-intersections ne sont "
+"corrigées qu'après Appliquer."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -9359,6 +9361,8 @@ msgid ""
 "Id of the hovered edge not from the tree, directed to have the region on its "
 "left."
 msgstr ""
+"Id de l'arête survolée hors de l'arbre, orientée de façon à avoir la région "
+"à sa gauche."
 
 msgid "Loop Length"
 msgstr "Longueur de la boucle"
@@ -9371,25 +9375,31 @@ msgstr ""
 "chemin dans l'arbre entre ses extrémités."
 
 msgid "Unknown"
-msgstr ""
+msgstr "Inconnue"
 
 msgid "Region Area"
-msgstr ""
+msgstr "Aire de la région"
 
 msgid ""
 "Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"Aire de la plus petite partie du maillage délimitée par la boucle. Inconnue si "
+"la boucle ne sépare pas en deux parties le maillage aux trous bouchés, ou si "
+"les deux parties ont des anses."
 
 msgid "Outside Area"
-msgstr ""
+msgstr "Aire extérieure"
 
 msgid ""
 "Area of the rest of the mesh outside of the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"Aire du reste du maillage à l'extérieur de la boucle. Inconnue si la boucle "
+"ne sépare pas en deux parties le maillage aux trous bouchés, ou si les deux "
+"parties ont des anses."
 
 msgid "Select Spanning Tree"
 msgstr "Sélectionner l'arbre couvrant"
@@ -10118,7 +10128,7 @@ msgstr "Enregistrer toutes les coupes"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr ""
+msgstr "{}+BG sur la coupe : mesurer la distance"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Applique un filtre gaussien au volume"

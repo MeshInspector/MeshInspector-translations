@@ -198,19 +198,19 @@ msgid "Middle Mouse Button"
 msgstr "Botón central del ratón"
 
 msgid "As in Blender, 3ds Max, Geomagic Wrap"
-msgstr ""
+msgstr "Como en Blender, 3ds Max, Geomagic Wrap"
 
 msgid "Left Mouse Button / Press and Drag"
 msgstr "Botón izquierdo del ratón / Pulsar y arrastrar"
 
 msgid "As in MeshLab, Agisoft Metashape"
-msgstr ""
+msgstr "Como en MeshLab, Agisoft Metashape"
 
 msgid "Right Mouse Button"
-msgstr ""
+msgstr "Botón derecho del ratón"
 
 msgid "As in Rhino, Geomagic Design X"
-msgstr ""
+msgstr "Como en Rhino, Geomagic Design X"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr ""
@@ -1099,7 +1099,7 @@ msgid "Add Prism"
 msgstr "Añadir prisma"
 
 msgid "Add Grid"
-msgstr ""
+msgstr "Añadir cuadrícula"
 
 msgid "Add Cube feature"
 msgstr "Añadir característica de cubo"
@@ -1123,7 +1123,7 @@ msgid "Add Prism feature"
 msgstr "Añadir característica de prisma"
 
 msgid "Add Grid feature"
-msgstr ""
+msgstr "Añadir característica de cuadrícula"
 
 msgid "Grid"
 msgstr "Cuadrícula"
@@ -1227,22 +1227,22 @@ msgid "Height"
 msgstr "Altura"
 
 msgid "Hole Size X"
-msgstr ""
+msgstr "Tamaño de agujero X"
 
 msgid "Hole Size Y"
-msgstr ""
+msgstr "Tamaño de agujero Y"
 
 msgid "Wall Thickness X"
-msgstr ""
+msgstr "Grosor de pared X"
 
 msgid "Wall Thickness Y"
-msgstr ""
+msgstr "Grosor de pared Y"
 
 msgid "Number of Holes X"
-msgstr ""
+msgstr "Número de agujeros X"
 
 msgid "Number of Holes Y"
-msgstr ""
+msgstr "Número de agujeros Y"
 
 msgid "Bounding Box Type"
 msgstr "Tipo de caja envolvente"
@@ -2472,6 +2472,8 @@ msgid ""
 "Show the resulting mesh in the scene. Self-intersections are fixed only on "
 "Apply."
 msgstr ""
+"Muestra la malla resultante en la escena. Las autointersecciones solo se "
+"corrigen al pulsar Aplicar."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -9294,6 +9296,8 @@ msgid ""
 "Id of the hovered edge not from the tree, directed to have the region on its "
 "left."
 msgstr ""
+"Id de la arista bajo el cursor que no pertenece al árbol, orientada de modo "
+"que la región quede a su izquierda."
 
 msgid "Loop Length"
 msgstr "Longitud del bucle"
@@ -9306,25 +9310,31 @@ msgstr ""
 "árbol y el camino del árbol entre sus extremos."
 
 msgid "Unknown"
-msgstr ""
+msgstr "Desconocido"
 
 msgid "Region Area"
-msgstr ""
+msgstr "Área de la región"
 
 msgid ""
 "Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"Área de la parte más pequeña de la malla delimitada por el bucle. Desconocida "
+"si el bucle no divide en dos partes la malla con sus agujeros rellenados, o "
+"si ambas partes tienen asas."
 
 msgid "Outside Area"
-msgstr ""
+msgstr "Área exterior"
 
 msgid ""
 "Area of the rest of the mesh outside of the loop. Unknown if the loop does "
 "not separate the mesh with its holes filled in two parts, or if both parts "
 "have handles."
 msgstr ""
+"Área del resto de la malla fuera del bucle. Desconocida si el bucle no divide "
+"en dos partes la malla con sus agujeros rellenados, o si ambas partes tienen "
+"asas."
 
 msgid "Select Spanning Tree"
 msgstr "Seleccionar árbol de expansión"
@@ -10055,7 +10065,7 @@ msgstr "Guardar todas las secciones"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr ""
+msgstr "{}+clic izquierdo en la sección: medir distancia"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Aplica filtro gaussiano al volumen"
