@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 04:41+0000\n"
+"POT-Creation-Date: 2026-12-03 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -197,8 +197,20 @@ msgstr "Tema colore"
 msgid "Middle Mouse Button"
 msgstr "Pulsante centrale del mouse"
 
+msgid "As in Blender, 3ds Max, Geomagic Wrap"
+msgstr "Come in Blender, 3ds Max, Geomagic Wrap"
+
 msgid "Left Mouse Button / Press and Drag"
 msgstr "Pulsante sinistro del mouse / Premi e trascina"
+
+msgid "As in MeshLab, Agisoft Metashape"
+msgstr "Come in MeshLab, Agisoft Metashape"
+
+msgid "Right Mouse Button"
+msgstr "Pulsante destro del mouse"
+
+msgid "As in Rhino, Geomagic Design X"
+msgstr "Come in Rhino, Geomagic Design X"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr ""
@@ -1089,6 +1101,9 @@ msgstr "Aggiungi freccia"
 msgid "Add Prism"
 msgstr "Aggiungi prisma"
 
+msgid "Add Grid"
+msgstr "Aggiungi griglia"
+
 msgid "Add Cube feature"
 msgstr "Aggiungi caratteristica cubo"
 
@@ -1109,6 +1124,12 @@ msgstr "Aggiungi caratteristica freccia"
 
 msgid "Add Prism feature"
 msgstr "Aggiungi caratteristica prisma"
+
+msgid "Add Grid feature"
+msgstr "Aggiungi caratteristica griglia"
+
+msgid "Grid"
+msgstr "Griglia"
 
 msgid "Parallelepiped"
 msgstr "Parallelepipedo"
@@ -1207,6 +1228,24 @@ msgstr "Angolo destro"
 
 msgid "Height"
 msgstr "Altezza"
+
+msgid "Hole Size X"
+msgstr "Dimensione foro X"
+
+msgid "Hole Size Y"
+msgstr "Dimensione foro Y"
+
+msgid "Wall Thickness X"
+msgstr "Spessore parete X"
+
+msgid "Wall Thickness Y"
+msgstr "Spessore parete Y"
+
+msgid "Number of Holes X"
+msgstr "Numero di fori X"
+
+msgid "Number of Holes Y"
+msgstr "Numero di fori Y"
 
 msgid "Bounding Box Type"
 msgstr "Tipo di riquadro di delimitazione"
@@ -2433,6 +2472,13 @@ msgstr ""
 "componenti che si intersecano vengono unite.\n"
 "Richiede contorni del corpo chiusi e una traiettoria chiusa oppure Riempi "
 "fori."
+
+msgid ""
+"Show the resulting mesh in the scene. Self-intersections are fixed only on "
+"Apply."
+msgstr ""
+"Mostra la mesh risultante nella scena. Le auto-intersezioni vengono corrette "
+"solo con Applica."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -7803,9 +7849,6 @@ msgstr "Il raggio di ciascun vicinato locale."
 msgid "Uniform"
 msgstr "Uniforme"
 
-msgid "Grid"
-msgstr "Griglia"
-
 msgid "Iterative"
 msgstr "Iterativo"
 
@@ -9247,6 +9290,13 @@ msgstr ""
 "vedere il loop che forma con gli spigoli dell'albero. Disponibile dopo "
 "Applica."
 
+msgid ""
+"Id of the hovered edge not from the tree, directed to have the region on its "
+"left."
+msgstr ""
+"Id dello spigolo sotto il mouse non appartenente all'albero, orientato in modo "
+"da avere la regione alla sua sinistra."
+
 msgid "Loop Length"
 msgstr "Lunghezza loop"
 
@@ -9256,6 +9306,33 @@ msgid ""
 msgstr ""
 "Lunghezza del loop formato dallo spigolo sotto il mouse non appartenente "
 "all'albero e dal percorso nell'albero tra le sue estremità."
+
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgid "Region Area"
+msgstr "Area regione"
+
+msgid ""
+"Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"Area della parte più piccola della mesh delimitata dal loop. Sconosciuta se il "
+"loop non separa in due parti la mesh con i fori riempiti, o se entrambe le "
+"parti hanno maniglie."
+
+msgid "Outside Area"
+msgstr "Area esterna"
+
+msgid ""
+"Area of the rest of the mesh outside of the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"Area del resto della mesh all'esterno del loop. Sconosciuta se il loop non "
+"separa in due parti la mesh con i fori riempiti, o se entrambe le parti hanno "
+"maniglie."
 
 msgid "Select Spanning Tree"
 msgstr "Seleziona albero ricoprente"
@@ -9974,6 +10051,10 @@ msgstr "Salva sezione corrente"
 
 msgid "Save all slices"
 msgstr "Salva tutte le sezioni"
+
+#, c++-format
+msgid "{}+LMB on the slice: measure distance"
+msgstr "{}+tasto sinistro del mouse sulla sezione: misura distanza"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Applica filtro gaussiano per il volume"

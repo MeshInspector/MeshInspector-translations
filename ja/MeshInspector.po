@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 04:41+0000\n"
+"POT-Creation-Date: 2026-12-03 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -196,8 +196,20 @@ msgstr "カラーテーマ"
 msgid "Middle Mouse Button"
 msgstr "中ボタン"
 
+msgid "As in Blender, 3ds Max, Geomagic Wrap"
+msgstr "Blender、3ds Max、Geomagic Wrap と同様"
+
 msgid "Left Mouse Button / Press and Drag"
 msgstr "左ボタン / 押してドラッグ"
+
+msgid "As in MeshLab, Agisoft Metashape"
+msgstr "MeshLab、Agisoft Metashape と同様"
+
+msgid "Right Mouse Button"
+msgstr "右ボタン"
+
+msgid "As in Rhino, Geomagic Design X"
+msgstr "Rhino、Geomagic Design X と同様"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr "設定はいつでも設定ダイアログで変更できます"
@@ -1060,6 +1072,9 @@ msgstr "矢印を追加"
 msgid "Add Prism"
 msgstr "角柱を追加"
 
+msgid "Add Grid"
+msgstr "グリッドを追加"
+
 msgid "Add Cube feature"
 msgstr "立方体フィーチャーを追加"
 
@@ -1080,6 +1095,12 @@ msgstr "矢印フィーチャーを追加"
 
 msgid "Add Prism feature"
 msgstr "角柱フィーチャーを追加"
+
+msgid "Add Grid feature"
+msgstr "グリッドフィーチャーを追加"
+
+msgid "Grid"
+msgstr "グリッド"
 
 msgid "Parallelepiped"
 msgstr "平行六面体"
@@ -1175,6 +1196,24 @@ msgstr "右角度"
 
 msgid "Height"
 msgstr "高さ"
+
+msgid "Hole Size X"
+msgstr "穴のサイズX"
+
+msgid "Hole Size Y"
+msgstr "穴のサイズY"
+
+msgid "Wall Thickness X"
+msgstr "壁の厚さX"
+
+msgid "Wall Thickness Y"
+msgstr "壁の厚さY"
+
+msgid "Number of Holes X"
+msgstr "穴の数X"
+
+msgid "Number of Holes Y"
+msgstr "穴の数Y"
 
 msgid "Bounding Box Type"
 msgstr "バウンディングボックスタイプ"
@@ -2345,6 +2384,12 @@ msgstr ""
 "押し出しボディを自己交差に沿ってカットし（実験的な自己ブール演算）、各連結コ"
 "ンポーネントで最大の部分を残します。交差するコンポーネントは統合されます。\n"
 "閉じたボディ輪郭に加え、閉じた軌跡または「穴を埋める」の有効化が必要です。"
+
+msgid ""
+"Show the resulting mesh in the scene. Self-intersections are fixed only on "
+"Apply."
+msgstr ""
+"結果のメッシュをシーンに表示します。自己交差は適用時にのみ修正されます。"
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -7441,9 +7486,6 @@ msgstr "各ローカル近傍の半径。"
 msgid "Uniform"
 msgstr "均一"
 
-msgid "Grid"
-msgstr "グリッド"
-
 msgid "Iterative"
 msgstr "反復"
 
@@ -8821,8 +8863,15 @@ msgid ""
 "Hover a mesh edge not from the tree to see the loop it forms with the tree "
 "edges. Available after Apply."
 msgstr ""
-"ツリーに属さないメッシュエッジにカーソルを合わせると、そのエッジとツリーのエ"
-"ッジが形成するループが表示されます。適用後に使用可能です。"
+"ツリーに属さないメッシュエッジにカーソルを合わせると、そのエッジとツリーの"
+"エッジが形成するループが表示されます。適用後に使用可能です。"
+
+msgid ""
+"Id of the hovered edge not from the tree, directed to have the region on its "
+"left."
+msgstr ""
+"カーソルを合わせたツリー外のエッジのID。領域が左側になるように向き付けられて"
+"います。"
 
 msgid "Loop Length"
 msgstr "ループ長"
@@ -8833,6 +8882,33 @@ msgid ""
 msgstr ""
 "カーソルを合わせたツリー外のエッジと、その両端間のツリーパスによって形成され"
 "るループの長さ。"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Region Area"
+msgstr "領域の面積"
+
+msgid ""
+"Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"ループで囲まれたメッシュの小さい方の部分の面積。穴を埋めたメッシュがループに"
+"よって2つの部分に分割されない場合、または両方の部分にハンドルがある場合は不"
+"明です。"
+
+msgid "Outside Area"
+msgstr "外側の面積"
+
+msgid ""
+"Area of the rest of the mesh outside of the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"ループの外側にあるメッシュの残りの部分の面積。穴を埋めたメッシュがループによ"
+"って2つの部分に分割されない場合、または両方の部分にハンドルがある場合は不明"
+"です。"
 
 msgid "Select Spanning Tree"
 msgstr "全域木を選択"
@@ -9536,6 +9612,10 @@ msgstr "現在のスライスを保存"
 
 msgid "Save all slices"
 msgstr "すべてのスライスを保存"
+
+#, c++-format
+msgid "{}+LMB on the slice: measure distance"
+msgstr "スライス上で {}+左クリック: 距離を測定"
 
 msgid "Applies gaussian filter for volume"
 msgstr "ボリュームにガウスフィルターを適用します"

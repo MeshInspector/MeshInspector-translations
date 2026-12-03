@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 04:41+0000\n"
+"POT-Creation-Date: 2026-12-03 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -196,8 +196,20 @@ msgstr "색상 테마"
 msgid "Middle Mouse Button"
 msgstr "마우스 가운데 버튼"
 
+msgid "As in Blender, 3ds Max, Geomagic Wrap"
+msgstr "Blender, 3ds Max, Geomagic Wrap과 같은 방식"
+
 msgid "Left Mouse Button / Press and Drag"
 msgstr "마우스 왼쪽 버튼 / 누르고 드래그"
+
+msgid "As in MeshLab, Agisoft Metashape"
+msgstr "MeshLab, Agisoft Metashape와 같은 방식"
+
+msgid "Right Mouse Button"
+msgstr "마우스 오른쪽 버튼"
+
+msgid "As in Rhino, Geomagic Design X"
+msgstr "Rhino, Geomagic Design X와 같은 방식"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr "설정은 언제든지 설정 대화 상자에서 변경할 수 있습니다"
@@ -1060,6 +1072,9 @@ msgstr "화살표 추가"
 msgid "Add Prism"
 msgstr "각기둥 추가"
 
+msgid "Add Grid"
+msgstr "그리드 추가"
+
 msgid "Add Cube feature"
 msgstr "정육면체 피처 추가"
 
@@ -1080,6 +1095,12 @@ msgstr "화살표 피처 추가"
 
 msgid "Add Prism feature"
 msgstr "각기둥 피처 추가"
+
+msgid "Add Grid feature"
+msgstr "그리드 피처 추가"
+
+msgid "Grid"
+msgstr "그리드"
 
 msgid "Parallelepiped"
 msgstr "평행육면체"
@@ -1175,6 +1196,24 @@ msgstr "오른쪽 각도"
 
 msgid "Height"
 msgstr "높이"
+
+msgid "Hole Size X"
+msgstr "구멍 크기 X"
+
+msgid "Hole Size Y"
+msgstr "구멍 크기 Y"
+
+msgid "Wall Thickness X"
+msgstr "벽 두께 X"
+
+msgid "Wall Thickness Y"
+msgstr "벽 두께 Y"
+
+msgid "Number of Holes X"
+msgstr "구멍 수 X"
+
+msgid "Number of Holes Y"
+msgstr "구멍 수 Y"
 
 msgid "Bounding Box Type"
 msgstr "경계 상자 유형"
@@ -2344,6 +2383,12 @@ msgstr ""
 "에서 가장 큰 부분을 유지합니다. 교차하는 구성요소는 결합됩니다.\n"
 "닫힌 본체 윤곽선이 필요하며, 경로가 닫혀 있거나 구멍 채우기가 활성화되어 있어"
 "야 합니다."
+
+msgid ""
+"Show the resulting mesh in the scene. Self-intersections are fixed only on "
+"Apply."
+msgstr ""
+"결과 메시를 장면에 표시합니다. 자체 교차는 적용 시에만 수정됩니다."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -7401,9 +7446,6 @@ msgstr "각 로컬 이웃의 반경입니다."
 msgid "Uniform"
 msgstr "균일"
 
-msgid "Grid"
-msgstr "그리드"
-
 msgid "Iterative"
 msgstr "반복적"
 
@@ -8779,6 +8821,13 @@ msgstr ""
 "트리에 속하지 않은 메시 가장자리에 마우스를 올리면 해당 가장자리가 트리 가장"
 "자리와 함께 형성하는 루프를 볼 수 있습니다. 적용 후 사용할 수 있습니다."
 
+msgid ""
+"Id of the hovered edge not from the tree, directed to have the region on its "
+"left."
+msgstr ""
+"마우스를 올린 트리 외부 가장자리의 ID이며, 영역이 왼쪽에 오도록 방향이 지정됩"
+"니다."
+
 msgid "Loop Length"
 msgstr "루프 길이"
 
@@ -8788,6 +8837,32 @@ msgid ""
 msgstr ""
 "마우스를 올린 트리 외부 가장자리와 그 양 끝점 사이의 트리 경로로 형성된 루프"
 "의 길이입니다."
+
+msgid "Unknown"
+msgstr "알 수 없음"
+
+msgid "Region Area"
+msgstr "영역 면적"
+
+msgid ""
+"Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"루프로 둘러싸인 메시 부분 중 더 작은 부분의 면적입니다. 구멍을 채운 메시를 루"
+"프가 두 부분으로 나누지 않거나 두 부분 모두에 핸들이 있으면 알 수 없음으로 표"
+"시됩니다."
+
+msgid "Outside Area"
+msgstr "외부 면적"
+
+msgid ""
+"Area of the rest of the mesh outside of the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"루프 외부에 있는 나머지 메시의 면적입니다. 구멍을 채운 메시를 루프가 두 부분"
+"으로 나누지 않거나 두 부분 모두에 핸들이 있으면 알 수 없음으로 표시됩니다."
 
 msgid "Select Spanning Tree"
 msgstr "신장 트리 선택"
@@ -9485,6 +9560,10 @@ msgstr "현재 슬라이스 저장"
 
 msgid "Save all slices"
 msgstr "모든 슬라이스 저장"
+
+#, c++-format
+msgid "{}+LMB on the slice: measure distance"
+msgstr "슬라이스에서 {}+LMB: 거리 측정"
 
 msgid "Applies gaussian filter for volume"
 msgstr "볼륨에 가우시안 필터를 적용합니다"

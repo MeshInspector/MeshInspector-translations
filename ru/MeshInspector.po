@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 04:41+0000\n"
+"POT-Creation-Date: 2026-12-03 04:41+0000\n"
 "PO-Revision-Date: 2026-03-19 10:34+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -198,8 +198,20 @@ msgstr "Цветовая тема"
 msgid "Middle Mouse Button"
 msgstr "Средняя кнопка мыши"
 
+msgid "As in Blender, 3ds Max, Geomagic Wrap"
+msgstr "Как в Blender, 3ds Max, Geomagic Wrap"
+
 msgid "Left Mouse Button / Press and Drag"
 msgstr "Левая кнопка мыши / Нажать и перетащить"
+
+msgid "As in MeshLab, Agisoft Metashape"
+msgstr "Как в MeshLab, Agisoft Metashape"
+
+msgid "Right Mouse Button"
+msgstr "Правая кнопка мыши"
+
+msgid "As in Rhino, Geomagic Design X"
+msgstr "Как в Rhino, Geomagic Design X"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr "Настройки можно изменить в любое время в диалоге настроек"
@@ -1083,6 +1095,9 @@ msgstr "Добавить стрелку"
 msgid "Add Prism"
 msgstr "Добавить призму"
 
+msgid "Add Grid"
+msgstr "Добавить сетку"
+
 msgid "Add Cube feature"
 msgstr "Добавить куб-характеристику"
 
@@ -1103,6 +1118,12 @@ msgstr "Добавить стрелку-характеристику"
 
 msgid "Add Prism feature"
 msgstr "Добавить призму-характеристику"
+
+msgid "Add Grid feature"
+msgstr "Добавить сетку-характеристику"
+
+msgid "Grid"
+msgstr "Сетка"
 
 msgid "Parallelepiped"
 msgstr "Параллелепипед"
@@ -1199,6 +1220,24 @@ msgstr "Правый угол"
 
 msgid "Height"
 msgstr "Высота"
+
+msgid "Hole Size X"
+msgstr "Размер отверстия X"
+
+msgid "Hole Size Y"
+msgstr "Размер отверстия Y"
+
+msgid "Wall Thickness X"
+msgstr "Толщина стенки X"
+
+msgid "Wall Thickness Y"
+msgstr "Толщина стенки Y"
+
+msgid "Number of Holes X"
+msgstr "Количество отверстий X"
+
+msgid "Number of Holes Y"
+msgstr "Количество отверстий Y"
 
 msgid "Bounding Box Type"
 msgstr "Тип ограничивающего прямоугольника"
@@ -2408,6 +2447,13 @@ msgstr ""
 "компонента; пересекающиеся компоненты объединяются.\n"
 "Требуются замкнутые контуры тела и либо замкнутая траектория, либо "
 "включённый параметр «Заполнить отверстия»."
+
+msgid ""
+"Show the resulting mesh in the scene. Self-intersections are fixed only on "
+"Apply."
+msgstr ""
+"Показывать результирующий меш в сцене. Самопересечения исправляются только "
+"при применении."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -7722,9 +7768,6 @@ msgstr "Радиус каждой локальной окрестности."
 msgid "Uniform"
 msgstr "Равномерный"
 
-msgid "Grid"
-msgstr "Сетка"
-
 msgid "Iterative"
 msgstr "Итеративный"
 
@@ -9152,6 +9195,13 @@ msgstr ""
 "Наведите курсор на ребро меша, не входящее в дерево, чтобы увидеть петлю, "
 "которую оно образует с рёбрами дерева. Доступно после применения."
 
+msgid ""
+"Id of the hovered edge not from the tree, directed to have the region on its "
+"left."
+msgstr ""
+"Id ребра под курсором, не входящего в дерево, направленного так, чтобы "
+"область была слева от него."
+
 msgid "Loop Length"
 msgstr "Длина петли"
 
@@ -9161,6 +9211,32 @@ msgid ""
 msgstr ""
 "Длина петли, образованной ребром под курсором, не входящим в дерево, и путём "
 "по дереву между его концами."
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Region Area"
+msgstr "Площадь области"
+
+msgid ""
+"Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"Площадь меньшей части меша, ограниченной петлёй. Неизвестна, если петля не "
+"разделяет меш с заполненными отверстиями на две части или если обе части "
+"имеют ручки."
+
+msgid "Outside Area"
+msgstr "Площадь снаружи"
+
+msgid ""
+"Area of the rest of the mesh outside of the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"Площадь остальной части меша вне петли. Неизвестна, если петля не разделяет "
+"меш с заполненными отверстиями на две части или если обе части имеют ручки."
 
 msgid "Select Spanning Tree"
 msgstr "Выбрать остовное дерево"
@@ -9873,6 +9949,10 @@ msgstr "Сохранить текущий срез"
 
 msgid "Save all slices"
 msgstr "Сохранить все срезы"
+
+#, c++-format
+msgid "{}+LMB on the slice: measure distance"
+msgstr "{}+ЛКМ по срезу: измерить расстояние"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Применяет гауссов фильтр к объёму"

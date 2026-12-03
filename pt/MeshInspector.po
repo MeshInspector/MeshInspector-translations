@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 04:41+0000\n"
+"POT-Creation-Date: 2026-12-03 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -197,8 +197,20 @@ msgstr "Tema de Cores"
 msgid "Middle Mouse Button"
 msgstr "Botão do Meio do Rato"
 
+msgid "As in Blender, 3ds Max, Geomagic Wrap"
+msgstr "Como no Blender, 3ds Max, Geomagic Wrap"
+
 msgid "Left Mouse Button / Press and Drag"
 msgstr "Botão Esquerdo do Rato / Premir e Arrastar"
+
+msgid "As in MeshLab, Agisoft Metashape"
+msgstr "Como no MeshLab, Agisoft Metashape"
+
+msgid "Right Mouse Button"
+msgstr "Botão Direito do Rato"
+
+msgid "As in Rhino, Geomagic Design X"
+msgstr "Como no Rhino, Geomagic Design X"
 
 msgid "The settings can be changed at any time in the the Settings dialog"
 msgstr ""
@@ -1084,6 +1096,9 @@ msgstr "Adicionar seta"
 msgid "Add Prism"
 msgstr "Adicionar prisma"
 
+msgid "Add Grid"
+msgstr "Adicionar grelha"
+
 msgid "Add Cube feature"
 msgstr "Adicionar característica de cubo"
 
@@ -1104,6 +1119,12 @@ msgstr "Adicionar característica de seta"
 
 msgid "Add Prism feature"
 msgstr "Adicionar característica de prisma"
+
+msgid "Add Grid feature"
+msgstr "Adicionar característica de grelha"
+
+msgid "Grid"
+msgstr "Grelha"
 
 msgid "Parallelepiped"
 msgstr "Paralelepípedo"
@@ -1201,6 +1222,24 @@ msgstr "Ângulo Direito"
 
 msgid "Height"
 msgstr "Altura"
+
+msgid "Hole Size X"
+msgstr "Tamanho do Buraco X"
+
+msgid "Hole Size Y"
+msgstr "Tamanho do Buraco Y"
+
+msgid "Wall Thickness X"
+msgstr "Espessura da Parede X"
+
+msgid "Wall Thickness Y"
+msgstr "Espessura da Parede Y"
+
+msgid "Number of Holes X"
+msgstr "Número de Buracos X"
+
+msgid "Number of Holes Y"
+msgstr "Número de Buracos Y"
 
 msgid "Bounding Box Type"
 msgstr "Tipo de Caixa Delimitadora"
@@ -2422,6 +2461,13 @@ msgstr ""
 "componentes que se intersetam são unidos.\n"
 "Requer contornos fechados do corpo e uma trajetória fechada ou Preencher "
 "Buracos."
+
+msgid ""
+"Show the resulting mesh in the scene. Self-intersections are fixed only on "
+"Apply."
+msgstr ""
+"Mostrar a malha resultante na cena. As auto-interseções só são corrigidas "
+"ao Aplicar."
 
 #, c++-format
 msgid "Self-intersections are not fixed: {}"
@@ -7760,9 +7806,6 @@ msgstr "O raio de cada vizinhança local."
 msgid "Uniform"
 msgstr "Uniforme"
 
-msgid "Grid"
-msgstr "Grelha"
-
 msgid "Iterative"
 msgstr "Iterativo"
 
@@ -9207,6 +9250,13 @@ msgstr ""
 "Passe o cursor sobre uma aresta da malha que não pertença à árvore para ver "
 "o ciclo que forma com as arestas da árvore. Disponível após Aplicar."
 
+msgid ""
+"Id of the hovered edge not from the tree, directed to have the region on its "
+"left."
+msgstr ""
+"Id da aresta sob o cursor que não pertence à árvore, orientada de modo a "
+"ter a região à sua esquerda."
+
 msgid "Loop Length"
 msgstr "Comprimento do Ciclo"
 
@@ -9216,6 +9266,33 @@ msgid ""
 msgstr ""
 "Comprimento do ciclo formado pela aresta sob o cursor que não pertence à "
 "árvore e pelo caminho na árvore entre as suas extremidades."
+
+msgid "Unknown"
+msgstr "Desconhecido"
+
+msgid "Region Area"
+msgstr "Área da Região"
+
+msgid ""
+"Area of the smaller mesh part bounded by the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"Área da parte mais pequena da malha delimitada pelo ciclo. Desconhecida se "
+"o ciclo não separar a malha, com os buracos preenchidos, em duas partes, ou "
+"se ambas as partes tiverem alças."
+
+msgid "Outside Area"
+msgstr "Área Exterior"
+
+msgid ""
+"Area of the rest of the mesh outside of the loop. Unknown if the loop does "
+"not separate the mesh with its holes filled in two parts, or if both parts "
+"have handles."
+msgstr ""
+"Área do resto da malha fora do ciclo. Desconhecida se o ciclo não separar a "
+"malha, com os buracos preenchidos, em duas partes, ou se ambas as partes "
+"tiverem alças."
 
 msgid "Select Spanning Tree"
 msgstr "Selecionar Árvore Geradora"
@@ -9934,6 +10011,10 @@ msgstr "Guardar fatia atual"
 
 msgid "Save all slices"
 msgstr "Guardar todas as fatias"
+
+#, c++-format
+msgid "{}+LMB on the slice: measure distance"
+msgstr "{}+BER na fatia: medir distância"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Aplica filtro gaussiano ao volume"
