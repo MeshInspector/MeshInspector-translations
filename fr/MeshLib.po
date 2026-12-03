@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 04:36+0000\n"
+"POT-Creation-Date: 2026-12-03 04:41+0000\n"
 "PO-Revision-Date: 2026-04-15 10:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -322,7 +322,7 @@ msgstr "Rotation automatique"
 
 #: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:794
 #: source/MRMesh/MRAngleMeasurementObject.h:21
-#: source/MRViewer/ImGuiMenu.cpp:1843
+#: source/MRViewer/ImGuiMenu.cpp:1847
 msgid "Angle"
 msgstr "Angle"
 
@@ -1246,8 +1246,8 @@ msgid "Surface opacity"
 msgstr "Opacité de la surface"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:849
-#: source/MRViewer/ImGuiMenu.cpp:2068 source/MRViewer/ImGuiMenu.cpp:2139
-#: source/MRViewer/ImGuiMenu.cpp:2265 source/MRViewer/ImGuiMenu.cpp:2276
+#: source/MRViewer/ImGuiMenu.cpp:2072 source/MRViewer/ImGuiMenu.cpp:2143
+#: source/MRViewer/ImGuiMenu.cpp:2269 source/MRViewer/ImGuiMenu.cpp:2280
 msgid "Point size"
 msgstr "Taille de point"
 
@@ -1256,7 +1256,7 @@ msgid "Point size (subfeatures)"
 msgstr "Taille de point (sous-fonctionnalités)"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:857
-#: source/MRViewer/ImGuiMenu.cpp:2142 source/MRViewer/ImGuiMenu.cpp:2258
+#: source/MRViewer/ImGuiMenu.cpp:2146 source/MRViewer/ImGuiMenu.cpp:2262
 msgid "Line width"
 msgstr "Largeur de ligne"
 
@@ -1715,7 +1715,7 @@ msgid "Open Voxels"
 msgstr "Ouvrir des voxels"
 
 #: source/MRCommonPlugins/Voxels/MROpenVoxelsFromTiffPlugin.cpp:57
-#: source/MRViewer/ImGuiMenu.cpp:1812
+#: source/MRViewer/ImGuiMenu.cpp:1816
 msgid "Voxel Size"
 msgstr "Taille du voxel"
 
@@ -1854,13 +1854,13 @@ msgstr "Points de mesure"
 msgid "Point"
 msgstr "Point"
 
-#: source/MRMesh/MRPointObject.h:30 source/MRViewer/ImGuiMenu.cpp:1763
-#: source/MRViewer/ImGuiMenu.cpp:2234 source/MRViewer/ImGuiMenu.cpp:2255
+#: source/MRMesh/MRPointObject.h:30 source/MRViewer/ImGuiMenu.cpp:1767
+#: source/MRViewer/ImGuiMenu.cpp:2238 source/MRViewer/ImGuiMenu.cpp:2259
 msgid "Points"
 msgstr "Points"
 
 #: source/MRMesh/MRRadiusMeasurementObject.h:22
-#: source/MRViewer/ImGuiMenu.cpp:1845
+#: source/MRViewer/ImGuiMenu.cpp:1849
 msgid "Radius"
 msgstr "Rayon"
 
@@ -2414,7 +2414,7 @@ msgstr "Renommer l'objet"
 
 #: source/MRViewer/ImGuiMenu.cpp:1000 source/MRViewer/ImGuiMenu.cpp:1001
 #: source/MRViewer/ImGuiMenu.cpp:1041 source/MRViewer/ImGuiMenu.cpp:1042
-#: source/MRViewer/ImGuiMenu.cpp:2296 source/MRViewer/MRToolsLibrary.cpp:133
+#: source/MRViewer/ImGuiMenu.cpp:2300 source/MRViewer/MRToolsLibrary.cpp:133
 msgid "Name"
 msgstr "Nom"
 
@@ -2506,18 +2506,18 @@ msgstr "Type d'objet"
 msgid "Local Box Size"
 msgstr "Taille de la boîte locale"
 
-#: source/MRViewer/ImGuiMenu.cpp:1729
+#: source/MRViewer/ImGuiMenu.cpp:1730
 msgid ""
 "The edges of the tight axis-aligned bounding box in the local object space."
 msgstr ""
 "Les arêtes de la boîte englobante serrée alignée sur les axes dans l'espace "
 "local de l'objet."
 
-#: source/MRViewer/ImGuiMenu.cpp:1731
+#: source/MRViewer/ImGuiMenu.cpp:1732
 msgid "Local Box Min"
 msgstr "Boîte locale Min"
 
-#: source/MRViewer/ImGuiMenu.cpp:1732
+#: source/MRViewer/ImGuiMenu.cpp:1733
 msgid ""
 "Lower left corner of the tight axis-aligned bounding box in the local object "
 "space."
@@ -2525,11 +2525,11 @@ msgstr ""
 "Coin inférieur gauche de la boîte englobante serrée alignée sur les axes "
 "dans l'espace local de l'objet."
 
-#: source/MRViewer/ImGuiMenu.cpp:1734
+#: source/MRViewer/ImGuiMenu.cpp:1735
 msgid "Local Box Max"
 msgstr "Boîte locale Max"
 
-#: source/MRViewer/ImGuiMenu.cpp:1735
+#: source/MRViewer/ImGuiMenu.cpp:1736
 msgid ""
 "Upper right corner of the tight axis-aligned bounding box in the local "
 "object space."
@@ -2537,406 +2537,406 @@ msgstr ""
 "Coin supérieur droit de la boîte englobante serrée alignée sur les axes dans "
 "l'espace local de l'objet."
 
-#: source/MRViewer/ImGuiMenu.cpp:1741
+#: source/MRViewer/ImGuiMenu.cpp:1743
 msgid "World Box Size"
 msgstr "Taille de la boîte monde"
 
-#: source/MRViewer/ImGuiMenu.cpp:1743
+#: source/MRViewer/ImGuiMenu.cpp:1746
 msgid "The edges of the tight axis-aligned bounding box in the world space."
 msgstr ""
 "Les arêtes de la boîte englobante serrée alignée sur les axes dans l'espace "
 "monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1745
+#: source/MRViewer/ImGuiMenu.cpp:1748
 msgid "World Box Min"
 msgstr "Boîte monde Min"
 
-#: source/MRViewer/ImGuiMenu.cpp:1746
+#: source/MRViewer/ImGuiMenu.cpp:1749
 msgid ""
 "Lower left corner of the tight axis-aligned bounding box in the world space."
 msgstr ""
 "Coin inférieur gauche de la boîte englobante serrée alignée sur les axes "
 "dans l'espace monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1748
+#: source/MRViewer/ImGuiMenu.cpp:1751
 msgid "World Box Max"
 msgstr "Boîte monde Max"
 
-#: source/MRViewer/ImGuiMenu.cpp:1749
+#: source/MRViewer/ImGuiMenu.cpp:1752
 msgid ""
 "Upper right corner of the tight axis-aligned bounding box in the world space."
 msgstr ""
 "Coin supérieur droit de la boîte englobante serrée alignée sur les axes dans "
 "l'espace monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1760 source/MRViewer/ImGuiMenu.cpp:2238
+#: source/MRViewer/ImGuiMenu.cpp:1764 source/MRViewer/ImGuiMenu.cpp:2242
 msgid "Triangles"
 msgstr "Triangles"
 
-#: source/MRViewer/ImGuiMenu.cpp:1761
+#: source/MRViewer/ImGuiMenu.cpp:1765
 msgid "Vertices"
 msgstr "Sommets"
 
-#: source/MRViewer/ImGuiMenu.cpp:1762 source/MRViewer/ImGuiMenu.cpp:2233
+#: source/MRViewer/ImGuiMenu.cpp:1766 source/MRViewer/ImGuiMenu.cpp:2237
 msgid "Edges"
 msgstr "Arêtes"
 
-#: source/MRViewer/ImGuiMenu.cpp:1767
+#: source/MRViewer/ImGuiMenu.cpp:1771
 msgid "Point Normals"
 msgstr "Normales des points"
 
-#: source/MRViewer/ImGuiMenu.cpp:1767
+#: source/MRViewer/ImGuiMenu.cpp:1771
 msgid "Yes"
 msgstr "Oui"
 
-#: source/MRViewer/ImGuiMenu.cpp:1767
+#: source/MRViewer/ImGuiMenu.cpp:1771
 msgid "No"
 msgstr "Non"
 
-#: source/MRViewer/ImGuiMenu.cpp:1771
+#: source/MRViewer/ImGuiMenu.cpp:1775
 msgid "Volume"
 msgstr "Volume"
 
-#: source/MRViewer/ImGuiMenu.cpp:1772
+#: source/MRViewer/ImGuiMenu.cpp:1776
 msgid "The volume surrounded by the mesh(es) in the world space."
 msgstr "Volume entouré par le ou les maillages dans l'espace monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1777 source/MRViewer/ImGuiMenu.cpp:1783
+#: source/MRViewer/ImGuiMenu.cpp:1781 source/MRViewer/ImGuiMenu.cpp:1787
 msgid "Area"
 msgstr "Aire"
 
-#: source/MRViewer/ImGuiMenu.cpp:1779
+#: source/MRViewer/ImGuiMenu.cpp:1783
 msgid "Selected / Total surface area in the world space."
 msgstr "Aire de surface sélectionnée / totale dans l'espace monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1784
+#: source/MRViewer/ImGuiMenu.cpp:1788
 msgid "Total surface area in the world space."
 msgstr "Aire de surface totale dans l'espace monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1790 source/MRViewer/MRToolsLibrary.cpp:148
+#: source/MRViewer/ImGuiMenu.cpp:1794 source/MRViewer/MRToolsLibrary.cpp:148
 msgid "Length"
 msgstr "Longueur"
 
-#: source/MRViewer/ImGuiMenu.cpp:1791
+#: source/MRViewer/ImGuiMenu.cpp:1795
 msgid "The length of the lines in the world space."
 msgstr "Longueur des lignes dans l'espace monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1796
+#: source/MRViewer/ImGuiMenu.cpp:1800
 msgid "Avg Edge Length"
 msgstr "Longueur moyenne des arêtes"
 
-#: source/MRViewer/ImGuiMenu.cpp:1797
+#: source/MRViewer/ImGuiMenu.cpp:1801
 msgid "Average edge length of the object(s) in the world space."
 msgstr "Longueur moyenne des arêtes du ou des objets dans l'espace monde."
 
-#: source/MRViewer/ImGuiMenu.cpp:1800
+#: source/MRViewer/ImGuiMenu.cpp:1804
 msgid "Holes"
 msgstr "Trous"
 
-#: source/MRViewer/ImGuiMenu.cpp:1801
+#: source/MRViewer/ImGuiMenu.cpp:1805
 msgid "Components"
 msgstr "Composants"
 
-#: source/MRViewer/ImGuiMenu.cpp:1810
+#: source/MRViewer/ImGuiMenu.cpp:1814
 msgid "Voxels Dims"
 msgstr "Dimensions des voxels"
 
-#: source/MRViewer/ImGuiMenu.cpp:1817
+#: source/MRViewer/ImGuiMenu.cpp:1821
 msgid "Active Box Min"
 msgstr "Boîte active Min"
 
-#: source/MRViewer/ImGuiMenu.cpp:1818
+#: source/MRViewer/ImGuiMenu.cpp:1822
 msgid "Active Box Max"
 msgstr "Boîte active Max"
 
-#: source/MRViewer/ImGuiMenu.cpp:1823
+#: source/MRViewer/ImGuiMenu.cpp:1827
 msgid "Min,Iso,Max"
 msgstr "Min, Iso, Max"
 
-#: source/MRViewer/ImGuiMenu.cpp:1840
+#: source/MRViewer/ImGuiMenu.cpp:1844
 msgid "X/Y/Z Distance"
 msgstr "Distance X/Y/Z"
 
-#: source/MRViewer/ImGuiMenu.cpp:1845 source/MRViewer/MRToolsLibrary.cpp:149
+#: source/MRViewer/ImGuiMenu.cpp:1849 source/MRViewer/MRToolsLibrary.cpp:149
 msgid "Diameter"
 msgstr "Diamètre"
 
-#: source/MRViewer/ImGuiMenu.cpp:1935
+#: source/MRViewer/ImGuiMenu.cpp:1939
 msgid "Change Feature Transform"
 msgstr "Modifier la transformation de la fonctionnalité"
 
-#: source/MRViewer/ImGuiMenu.cpp:1984
+#: source/MRViewer/ImGuiMenu.cpp:1988
 msgid "Tolerance"
 msgstr "Tolérance"
 
-#: source/MRViewer/ImGuiMenu.cpp:1986
+#: source/MRViewer/ImGuiMenu.cpp:1990
 msgid "tolerance"
 msgstr "tolérance"
 
-#: source/MRViewer/ImGuiMenu.cpp:2011
+#: source/MRViewer/ImGuiMenu.cpp:2015
 msgid "Visibility"
 msgstr "Visibilité"
 
-#: source/MRViewer/ImGuiMenu.cpp:2031
+#: source/MRViewer/ImGuiMenu.cpp:2035
 msgid "Lock Transform"
 msgstr "Verrouiller la transformation"
 
-#: source/MRViewer/ImGuiMenu.cpp:2046
+#: source/MRViewer/ImGuiMenu.cpp:2050
 msgid "Advanced"
 msgstr "Avancé"
 
-#: source/MRViewer/ImGuiMenu.cpp:2066
+#: source/MRViewer/ImGuiMenu.cpp:2070
 msgid "Polygon Offset"
 msgstr "Décalage de polygone"
 
-#: source/MRViewer/ImGuiMenu.cpp:2067
+#: source/MRViewer/ImGuiMenu.cpp:2071
 msgid "Cull Back Tri-s"
 msgstr "Éliminer les triangles arrière"
 
-#: source/MRViewer/ImGuiMenu.cpp:2080
+#: source/MRViewer/ImGuiMenu.cpp:2084
 msgid "Dash"
 msgstr "Pointillé"
 
-#: source/MRViewer/ImGuiMenu.cpp:2089
+#: source/MRViewer/ImGuiMenu.cpp:2093
 msgid "Shininess"
 msgstr "Brillance"
 
-#: source/MRViewer/ImGuiMenu.cpp:2097
+#: source/MRViewer/ImGuiMenu.cpp:2101
 msgid "Ambient Strength"
 msgstr "Intensité ambiante"
 
-#: source/MRViewer/ImGuiMenu.cpp:2105
+#: source/MRViewer/ImGuiMenu.cpp:2109
 msgid "Specular Strength"
 msgstr "Intensité spéculaire"
 
-#: source/MRViewer/ImGuiMenu.cpp:2117
+#: source/MRViewer/ImGuiMenu.cpp:2121
 msgid "Visual Sampling"
 msgstr "Échantillonnage visuel"
 
-#: source/MRViewer/ImGuiMenu.cpp:2146
+#: source/MRViewer/ImGuiMenu.cpp:2150
 msgid "Point subfeatures size"
 msgstr "Taille des sous-fonctionnalités des points"
 
-#: source/MRViewer/ImGuiMenu.cpp:2149
+#: source/MRViewer/ImGuiMenu.cpp:2153
 msgid "Line subfeatures width"
 msgstr "Largeur des sous-fonctionnalités des lignes"
 
-#: source/MRViewer/ImGuiMenu.cpp:2153
+#: source/MRViewer/ImGuiMenu.cpp:2157
 msgid "Main component alpha"
 msgstr "Alpha de la composante principale"
 
-#: source/MRViewer/ImGuiMenu.cpp:2156
+#: source/MRViewer/ImGuiMenu.cpp:2160
 msgid "Point subfeatures alpha"
 msgstr "Alpha des sous-fonctionnalités des points"
 
-#: source/MRViewer/ImGuiMenu.cpp:2159
+#: source/MRViewer/ImGuiMenu.cpp:2163
 msgid "Line subfeatures alpha"
 msgstr "Alpha des sous-fonctionnalités des lignes"
 
-#: source/MRViewer/ImGuiMenu.cpp:2162
+#: source/MRViewer/ImGuiMenu.cpp:2166
 msgid "Mesh subfeatures alpha"
 msgstr "Alpha des sous-fonctionnalités du maillage"
 
-#: source/MRViewer/ImGuiMenu.cpp:2185 source/MRViewer/ImGuiMenu.cpp:2186
+#: source/MRViewer/ImGuiMenu.cpp:2189 source/MRViewer/ImGuiMenu.cpp:2190
 #: source/MRViewer/MRToolsLibrary.cpp:103
 #: source/MRViewer/MRToolsLibrary.cpp:108
 msgid "Remove"
 msgstr "Supprimer"
 
-#: source/MRViewer/ImGuiMenu.cpp:2192
+#: source/MRViewer/ImGuiMenu.cpp:2196
 msgid "Remove Objects (context)"
 msgstr "Supprimer des objets (contexte)"
 
-#: source/MRViewer/ImGuiMenu.cpp:2231
+#: source/MRViewer/ImGuiMenu.cpp:2235
 msgid "Shading"
 msgstr "Ombrage"
 
-#: source/MRViewer/ImGuiMenu.cpp:2232
+#: source/MRViewer/ImGuiMenu.cpp:2236
 msgid "Flat Shading"
 msgstr "Ombrage plat"
 
-#: source/MRViewer/ImGuiMenu.cpp:2235
+#: source/MRViewer/ImGuiMenu.cpp:2239
 msgid "Selected Edges"
 msgstr "Arêtes sélectionnées"
 
-#: source/MRViewer/ImGuiMenu.cpp:2236
+#: source/MRViewer/ImGuiMenu.cpp:2240
 msgid "Selected Tri-s"
 msgstr "Triangles sélectionnés"
 
-#: source/MRViewer/ImGuiMenu.cpp:2237
+#: source/MRViewer/ImGuiMenu.cpp:2241
 msgid "Borders"
 msgstr "Bordures"
 
-#: source/MRViewer/ImGuiMenu.cpp:2239
+#: source/MRViewer/ImGuiMenu.cpp:2243
 msgid "Transparency"
 msgstr "Transparence"
 
-#: source/MRViewer/ImGuiMenu.cpp:2251
+#: source/MRViewer/ImGuiMenu.cpp:2255
 msgid "Texture"
 msgstr "Texture"
 
-#: source/MRViewer/ImGuiMenu.cpp:2256
+#: source/MRViewer/ImGuiMenu.cpp:2260
 msgid "Smooth corners"
 msgstr "Coins arrondis"
 
-#: source/MRViewer/ImGuiMenu.cpp:2257
+#: source/MRViewer/ImGuiMenu.cpp:2261
 msgid "Dashed"
 msgstr "En pointillés"
 
-#: source/MRViewer/ImGuiMenu.cpp:2275
+#: source/MRViewer/ImGuiMenu.cpp:2279
 msgid "Selected Points"
 msgstr "Points sélectionnés"
 
-#: source/MRViewer/ImGuiMenu.cpp:2286
+#: source/MRViewer/ImGuiMenu.cpp:2290
 msgid "Always on top"
 msgstr "Toujours au-dessus"
 
-#: source/MRViewer/ImGuiMenu.cpp:2287
+#: source/MRViewer/ImGuiMenu.cpp:2291
 msgid "Source point"
 msgstr "Point source"
 
-#: source/MRViewer/ImGuiMenu.cpp:2288
+#: source/MRViewer/ImGuiMenu.cpp:2292
 msgid "Background"
 msgstr "Arrière-plan"
 
-#: source/MRViewer/ImGuiMenu.cpp:2289
+#: source/MRViewer/ImGuiMenu.cpp:2293
 msgid "Contour"
 msgstr "Contour"
 
-#: source/MRViewer/ImGuiMenu.cpp:2290
+#: source/MRViewer/ImGuiMenu.cpp:2294
 msgid "Leader line"
 msgstr "Ligne de repère"
 
-#: source/MRViewer/ImGuiMenu.cpp:2294
+#: source/MRViewer/ImGuiMenu.cpp:2298
 msgid "Subfeatures"
 msgstr "Sous-fonctionnalités"
 
-#: source/MRViewer/ImGuiMenu.cpp:2298
+#: source/MRViewer/ImGuiMenu.cpp:2302
 msgid "Extra information next to name"
 msgstr "Informations supplémentaires à côté du nom"
 
-#: source/MRViewer/ImGuiMenu.cpp:2300
+#: source/MRViewer/ImGuiMenu.cpp:2304
 msgid "Clipping"
 msgstr "Plan de coupe"
 
-#: source/MRViewer/ImGuiMenu.cpp:2357
+#: source/MRViewer/ImGuiMenu.cpp:2361
 msgid "Viewport Id"
 msgstr "ID de fenêtre d'affichage"
 
-#: source/MRViewer/ImGuiMenu.cpp:2358 source/MRViewer/ImGuiMenu.cpp:2361
+#: source/MRViewer/ImGuiMenu.cpp:2362 source/MRViewer/ImGuiMenu.cpp:2365
 msgid "Default"
 msgstr "Par défaut"
 
-#: source/MRViewer/ImGuiMenu.cpp:2374
+#: source/MRViewer/ImGuiMenu.cpp:2378
 msgid "Selected color"
 msgstr "Couleur sélectionnée"
 
-#: source/MRViewer/ImGuiMenu.cpp:2381
+#: source/MRViewer/ImGuiMenu.cpp:2385
 msgid "Unselected color"
 msgstr "Couleur non sélectionnée"
 
-#: source/MRViewer/ImGuiMenu.cpp:2388
+#: source/MRViewer/ImGuiMenu.cpp:2392
 msgid "Back Triangles color"
 msgstr "Couleur des triangles arrière"
 
-#: source/MRViewer/ImGuiMenu.cpp:2398
+#: source/MRViewer/ImGuiMenu.cpp:2402
 msgid "Edges color"
 msgstr "Couleur des arêtes"
 
-#: source/MRViewer/ImGuiMenu.cpp:2405
+#: source/MRViewer/ImGuiMenu.cpp:2409
 msgid "Points color"
 msgstr "Couleur des points"
 
-#: source/MRViewer/ImGuiMenu.cpp:2412
+#: source/MRViewer/ImGuiMenu.cpp:2416
 msgid "Selected Tri-s color"
 msgstr "Couleur des triangles sélectionnés"
 
-#: source/MRViewer/ImGuiMenu.cpp:2419
+#: source/MRViewer/ImGuiMenu.cpp:2423
 msgid "Selected Edges color"
 msgstr "Couleur des arêtes sélectionnées"
 
-#: source/MRViewer/ImGuiMenu.cpp:2426
+#: source/MRViewer/ImGuiMenu.cpp:2430
 msgid "Borders color"
 msgstr "Couleur des bordures"
 
-#: source/MRViewer/ImGuiMenu.cpp:2436
+#: source/MRViewer/ImGuiMenu.cpp:2440
 msgid "Selected Points color"
 msgstr "Couleur des points sélectionnés"
 
-#: source/MRViewer/ImGuiMenu.cpp:2446
+#: source/MRViewer/ImGuiMenu.cpp:2450
 msgid "Source point color"
 msgstr "Couleur du point source"
 
-#: source/MRViewer/ImGuiMenu.cpp:2453
+#: source/MRViewer/ImGuiMenu.cpp:2457
 msgid "Leader line color"
 msgstr "Couleur de la ligne de repère"
 
-#: source/MRViewer/ImGuiMenu.cpp:2460
+#: source/MRViewer/ImGuiMenu.cpp:2464
 msgid "Contour color"
 msgstr "Couleur du contour"
 
-#: source/MRViewer/ImGuiMenu.cpp:2471
+#: source/MRViewer/ImGuiMenu.cpp:2475
 msgid "Decorations color (selected)"
 msgstr "Couleur des décorations (sélectionné)"
 
-#: source/MRViewer/ImGuiMenu.cpp:2479
+#: source/MRViewer/ImGuiMenu.cpp:2483
 msgid "Decorations color (unselected)"
 msgstr "Couleur des décorations (non sélectionné)"
 
-#: source/MRViewer/ImGuiMenu.cpp:2490
+#: source/MRViewer/ImGuiMenu.cpp:2494
 msgid "Opacity"
 msgstr "Opacité"
 
-#: source/MRViewer/ImGuiMenu.cpp:2557
+#: source/MRViewer/ImGuiMenu.cpp:2561
 #, c++-format
 msgid "{} uncommon tag"
 msgid_plural "{} uncommon tags"
 msgstr[0] "{} étiquette peu commune"
 msgstr[1] "{} étiquettes peu communes"
 
-#: source/MRViewer/ImGuiMenu.cpp:2579
+#: source/MRViewer/ImGuiMenu.cpp:2583
 msgid "Tags"
 msgstr "Étiquettes"
 
-#: source/MRViewer/ImGuiMenu.cpp:2747
+#: source/MRViewer/ImGuiMenu.cpp:2751
 msgid "Type to add new tag..."
 msgstr "Saisissez pour ajouter une nouvelle étiquette..."
 
-#: source/MRViewer/ImGuiMenu.cpp:2911
+#: source/MRViewer/ImGuiMenu.cpp:2915
 msgid "Uni-scale"
 msgstr "Échelle uniforme"
 
-#: source/MRViewer/ImGuiMenu.cpp:2913
+#: source/MRViewer/ImGuiMenu.cpp:2917
 msgid "Selects between uniform scaling or separate scaling along each axis"
 msgstr ""
 "Choisit entre une mise à l'échelle uniforme ou séparée selon chaque axe"
 
-#: source/MRViewer/ImGuiMenu.cpp:2918 source/MRViewer/ImGuiMenu.cpp:2923
+#: source/MRViewer/ImGuiMenu.cpp:2922 source/MRViewer/ImGuiMenu.cpp:2927
 msgid "Rotation XYZ"
 msgstr "Rotation XYZ"
 
-#: source/MRViewer/ImGuiMenu.cpp:2925
+#: source/MRViewer/ImGuiMenu.cpp:2929
 msgid "Rotation round [X, Y, Z] axes respectively."
 msgstr "Rotation autour des axes [X, Y, Z] respectivement."
 
-#: source/MRViewer/ImGuiMenu.cpp:2931
+#: source/MRViewer/ImGuiMenu.cpp:2935
 msgid "Sequential intrinsic rotations around Oz, Oy and Ox axes."
 msgstr "Rotations intrinsèques séquentielles autour des axes Oz, Oy et Ox."
 
-#: source/MRViewer/ImGuiMenu.cpp:2958 source/MRViewer/ImGuiMenu.cpp:2970
+#: source/MRViewer/ImGuiMenu.cpp:2962 source/MRViewer/ImGuiMenu.cpp:2974
 #: source/MRViewer/MRMouse.h:34
 msgid "Translation"
 msgstr "Translation"
 
-#: source/MRViewer/ImGuiMenu.cpp:2983
+#: source/MRViewer/ImGuiMenu.cpp:2987
 msgid "Manual Change Transform"
 msgstr "Modifier la transformation manuellement"
 
-#: source/MRViewer/ImGuiMenu.cpp:3005 source/MRViewer/MRRibbonMenu.cpp:1891
+#: source/MRViewer/ImGuiMenu.cpp:3009 source/MRViewer/MRRibbonMenu.cpp:1891
 msgid "Transform"
 msgstr "Transformer"
 
-#: source/MRViewer/ImGuiMenu.cpp:3227
+#: source/MRViewer/ImGuiMenu.cpp:3231
 msgid "Hot Key List"
 msgstr "Liste des raccourcis"
 
