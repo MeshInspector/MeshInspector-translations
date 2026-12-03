@@ -10054,7 +10054,7 @@ msgstr "Salva tutte le sezioni"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr "{}+LMB sulla sezione: misura distanza"
+msgstr "{}+tasto sinistro del mouse sulla sezione: misura distanza"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Applica filtro gaussiano per il volume"

@@ -10128,7 +10128,7 @@ msgstr "Enregistrer toutes les coupes"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr "{}+BG sur la coupe : mesurer la distance"
+msgstr "{}+BGS sur la coupe : mesurer la distance"
 
 msgid "Applies gaussian filter for volume"
 msgstr "Applique un filtre gaussien au volume"

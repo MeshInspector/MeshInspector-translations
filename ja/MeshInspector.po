@@ -9615,7 +9615,7 @@ msgstr "すべてのスライスを保存"
 
 #, c++-format
 msgid "{}+LMB on the slice: measure distance"
-msgstr "スライス上で {}+LMB: 距離を測定"
+msgstr "スライス上で {}+左クリック: 距離を測定"
 
 msgid "Applies gaussian filter for volume"
 msgstr "ボリュームにガウスフィルターを適用します"
