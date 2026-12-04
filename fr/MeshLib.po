@@ -2179,8 +2179,8 @@ msgstr "Objets visuels"
 #, c++-format
 msgid "Menu"
 msgid_plural "Open {}"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Menu"
+msgstr[1] "Ouvrir {}"
 
 #: source/MRViewer/ImGuiHelpers.cpp:98
 #, c-format

@@ -2143,7 +2143,7 @@ msgstr "ビジュアルオブジェクト"
 #, c++-format
 msgid "Menu"
 msgid_plural "Open {}"
-msgstr[0] ""
+msgstr[0] "{}を開く"
 
 #: source/MRViewer/ImGuiHelpers.cpp:98
 #, c-format
