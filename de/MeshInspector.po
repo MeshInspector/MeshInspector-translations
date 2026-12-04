@@ -6269,8 +6269,6 @@ msgid "Iterations number when fixing defects by moving points"
 msgstr ""
 "Anzahl der Iterationen beim Beheben von Defekten durch Verschieben von "
 "Punkten"
-"Anzahl der Iterationen beim Beheben von Defekten durch Verschieben von "
-"Punkten"
 
 msgid "Max Triangles Expansion"
 msgstr "Max. Dreieckserweiterung"
