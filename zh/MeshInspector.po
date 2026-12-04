@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 04:41+0000\n"
+"POT-Creation-Date: 2026-12-04 04:33+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -5718,6 +5718,14 @@ msgstr "如果已加载的网格中存在潜在问题，建议使用网格修复
 msgid "Skip"
 msgstr "跳过"
 
+msgid "Initial Self-Boolean"
+msgstr ""
+
+msgid ""
+"On the first repair try, cuts each component along its self-intersections "
+"and keeps its largest part before the fix below"
+msgstr ""
+
 msgid "Iterations number when fixing defects by moving points"
 msgstr "通过移动点修复缺陷时的迭代次数"
 
@@ -8536,16 +8544,32 @@ msgstr ""
 msgid "Select Spanning Tree"
 msgstr "选择生成树"
 
+msgid ""
+"The boundary of a part tends to pass along concave or convex edges (but not "
+"edges inside planar regions)."
+msgstr ""
+
+msgid "The boundary of a part tends to pass along concave edges."
+msgstr ""
+
+msgid "The boundary of a part tends to pass along convex edges."
+msgstr ""
+
 msgid "Max Neck Length"
 msgstr "最大颈部长度"
 
 msgid ""
 "A part of the mesh is selected if its connection (neck) with the main "
-"surface is shorter than this value, and shorter than the part's own open "
-"boundary."
+"surface is shorter than this value."
 msgstr ""
-"如果网格的某个部分与主表面的连接处（颈部）短于此值，且短于该部分自身的开放边"
-"界，则选中该部分。"
+
+msgid "Min Area Factor"
+msgstr ""
+
+msgid ""
+"A part of the mesh is selected only if its area is larger than this factor "
+"multiplied by the square of its neck length."
+msgstr ""
 
 msgid "Select Weakly Attached Parts"
 msgstr "选择弱连接部分"
@@ -9455,6 +9479,14 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid 采集设置 (.yml)"
+
+#~ msgid ""
+#~ "A part of the mesh is selected if its connection (neck) with the main "
+#~ "surface is shorter than this value, and shorter than the part's own open "
+#~ "boundary."
+#~ msgstr ""
+#~ "如果网格的某个部分与主表面的连接处（颈部）短于此值，且短于该部分自身的开放"
+#~ "边界，则选中该部分。"
 
 #~ msgid "Mesh cannot be cut because path has intersection."
 #~ msgstr "由于路径存在交点，无法切割网格。"

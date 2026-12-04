@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 04:41+0000\n"
+"POT-Creation-Date: 2026-12-04 04:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -5530,6 +5530,14 @@ msgstr ""
 msgid "Skip"
 msgstr ""
 
+msgid "Initial Self-Boolean"
+msgstr ""
+
+msgid ""
+"On the first repair try, cuts each component along its self-intersections "
+"and keeps its largest part before the fix below"
+msgstr ""
+
 msgid "Iterations number when fixing defects by moving points"
 msgstr ""
 
@@ -8229,13 +8237,31 @@ msgstr ""
 msgid "Select Spanning Tree"
 msgstr ""
 
+msgid ""
+"The boundary of a part tends to pass along concave or convex edges (but not "
+"edges inside planar regions)."
+msgstr ""
+
+msgid "The boundary of a part tends to pass along concave edges."
+msgstr ""
+
+msgid "The boundary of a part tends to pass along convex edges."
+msgstr ""
+
 msgid "Max Neck Length"
 msgstr ""
 
 msgid ""
 "A part of the mesh is selected if its connection (neck) with the main "
-"surface is shorter than this value, and shorter than the part's own open "
-"boundary."
+"surface is shorter than this value."
+msgstr ""
+
+msgid "Min Area Factor"
+msgstr ""
+
+msgid ""
+"A part of the mesh is selected only if its area is larger than this factor "
+"multiplied by the square of its neck length."
 msgstr ""
 
 msgid "Select Weakly Attached Parts"
