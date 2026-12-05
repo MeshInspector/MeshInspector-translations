@@ -8994,7 +8994,7 @@ msgstr ""
 "ручку."
 
 msgid "Min Neighborhoods"
-msgstr "Мин. окрестностей"
+msgstr "Мин. число окрестностей"
 
 msgid ""
 "A triangle is selected only if it belongs to at least this number of such "
