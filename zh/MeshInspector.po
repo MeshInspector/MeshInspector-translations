@@ -936,7 +936,7 @@ msgid "Segments"
 msgstr "线段"
 
 msgid "Closed Contour"
-msgstr ""
+msgstr "闭合轮廓"
 
 msgid "Labels"
 msgstr "标签"
@@ -1039,16 +1039,16 @@ msgid "Convert to Points"
 msgstr "转换为点"
 
 msgid "Shape"
-msgstr ""
+msgstr "形状"
 
 msgid "Rectangle"
-msgstr ""
+msgstr "矩形"
 
 msgid "Trapezoid"
-msgstr ""
+msgstr "梯形"
 
 msgid "Circle"
-msgstr ""
+msgstr "圆形"
 
 msgid "Center"
 msgstr "中心"
@@ -1057,21 +1057,21 @@ msgid "Width"
 msgstr "宽度"
 
 msgid "Bottom Length"
-msgstr ""
+msgstr "底边长度"
 
 msgid "Top Length"
-msgstr ""
+msgstr "顶边长度"
 
 msgid "Height"
 msgstr "高度"
 
 msgid "Create Contour"
-msgstr ""
+msgstr "创建轮廓"
 
 msgid ""
 "Create a lines object with one closed contour of the selected shape in the "
 "XY plane."
-msgstr ""
+msgstr "在 XY 平面中创建一个线条对象，其中包含一个所选形状的闭合轮廓。"
 
 msgid "Add Lines"
 msgstr "添加线条"
@@ -8336,34 +8336,40 @@ msgid ""
 "Selects the surface within this distance from a vertex if it connects larger "
 "parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
+"如果距顶点此距离以内的表面连接了网格中较大的部分，则选中该表面：它环绕着狭窄"
+"的隧道或柄。"
 
 msgid "Find Between Holes"
-msgstr ""
+msgstr "查找孔洞之间"
 
 msgid ""
 "If on, narrow parts between mesh holes are selected as well, e.g. a thin "
 "strip of an open mesh or a bridge between two holes."
 msgstr ""
+"若开启，网格孔洞之间的狭窄部分也会被选中，例如开放网格的细条或两个孔洞之间的"
+"桥接部分。"
 
 msgid "Min Area Behind"
-msgstr ""
+msgstr "后方最小面积"
 
 msgid ""
 "A part of the mesh is counted as larger if its area is more than this value "
 "multiplied by the radius squared."
-msgstr ""
+msgstr "若网格某部分的面积大于此值乘以半径的平方，则将其视为较大部分。"
 
 msgid "Sample Distance"
-msgstr ""
+msgstr "采样距离"
 
 msgid ""
 "The surface is checked only around the vertices sampled with this distance "
 "between them, multiplied by the radius. Larger values are faster but can "
 "miss wider narrow parts; 0 checks around every vertex."
 msgstr ""
+"仅在按此间距（乘以半径）采样的顶点周围检查表面。值越大速度越快，但可能遗漏较"
+"宽的狭窄部分；0 表示检查每个顶点周围。"
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "选择狭窄连接"
 
 msgid "Min Angle"
 msgstr "最小角度"

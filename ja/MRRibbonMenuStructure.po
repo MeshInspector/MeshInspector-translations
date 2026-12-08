@@ -1312,12 +1312,14 @@ msgstr ""
 "択します。"
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "細い接続部を選択"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"アクティブメッシュのうち、大きな部分同士をつなぐ細い部分（細いハンドルやトン"
+"ネルなど）にある三角形を選択します。"
 
 msgid "Select Spanning Tree"
 msgstr "全域木を選択"

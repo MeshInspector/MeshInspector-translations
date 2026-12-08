@@ -1208,12 +1208,12 @@ msgid ""
 msgstr "选择活动网格中仅通过狭窄颈部与其主表面相连的部分。"
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "选择狭窄连接"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
-msgstr ""
+msgstr "选择活动网格中连接其较大部分的狭窄部分内的三角形,例如细环柄和隧道。"
 
 msgid "Select Spanning Tree"
 msgstr "选择生成树"

@@ -1345,12 +1345,14 @@ msgstr ""
 "узким перешейком."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "Выделить узкие соединения"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"Выделяет треугольники активного меша в узких частях, соединяющих его более "
+"крупные части, например тонкие ручки и туннели."
 
 msgid "Select Spanning Tree"
 msgstr "Выделить остовное дерево"

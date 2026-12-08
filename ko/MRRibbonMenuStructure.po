@@ -1285,12 +1285,14 @@ msgid ""
 msgstr "활성 메시에서 좁은 목을 통해서만 주 표면에 연결된 부분을 선택합니다."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "좁은 연결부 선택"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"활성 메시에서 더 큰 부분들을 연결하는 좁은 부분(예: 얇은 핸들과 터널)의 삼각형"
+"을 선택합니다."
 
 msgid "Select Spanning Tree"
 msgstr "신장 트리 선택"

@@ -1394,12 +1394,14 @@ msgstr ""
 "solo por un cuello estrecho."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "Seleccionar conexiones estrechas"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"Selecciona los triángulos de la malla activa en las partes estrechas que "
+"conectan sus partes más grandes, p. ej., asas finas y túneles."
 
 msgid "Select Spanning Tree"
 msgstr "Seleccionar árbol de expansión"

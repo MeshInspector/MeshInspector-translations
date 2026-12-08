@@ -1394,12 +1394,14 @@ msgstr ""
 "seiner Hauptoberfläche verbunden sind."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "Schmale Verbindungen auswählen"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"Wählt die Dreiecke des aktiven Meshes in schmalen Bereichen aus, die seine "
+"größeren Teile verbinden, z. B. dünne Henkel und Tunnel."
 
 msgid "Select Spanning Tree"
 msgstr "Spannbaum auswählen"

@@ -1382,12 +1382,14 @@ msgstr ""
 "por um gargalo estreito."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "Selecionar ligações estreitas"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"Seleciona os triângulos da malha ativa nas partes estreitas que ligam as suas "
+"partes maiores, p. ex. alças e túneis finos."
 
 msgid "Select Spanning Tree"
 msgstr "Selecionar árvore geradora"

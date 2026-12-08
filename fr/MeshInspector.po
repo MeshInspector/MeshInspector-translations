@@ -981,7 +981,7 @@ msgid "Segments"
 msgstr "Segments"
 
 msgid "Closed Contour"
-msgstr ""
+msgstr "Contour fermé"
 
 msgid "Labels"
 msgstr "Étiquettes"
@@ -1085,16 +1085,16 @@ msgid "Convert to Points"
 msgstr "Convertir en points"
 
 msgid "Shape"
-msgstr ""
+msgstr "Forme"
 
 msgid "Rectangle"
-msgstr ""
+msgstr "Rectangle"
 
 msgid "Trapezoid"
-msgstr ""
+msgstr "Trapèze"
 
 msgid "Circle"
-msgstr ""
+msgstr "Cercle"
 
 msgid "Center"
 msgstr "Centre"
@@ -1103,21 +1103,23 @@ msgid "Width"
 msgstr "Largeur"
 
 msgid "Bottom Length"
-msgstr ""
+msgstr "Longueur inférieure"
 
 msgid "Top Length"
-msgstr ""
+msgstr "Longueur supérieure"
 
 msgid "Height"
 msgstr "Hauteur"
 
 msgid "Create Contour"
-msgstr ""
+msgstr "Créer un contour"
 
 msgid ""
 "Create a lines object with one closed contour of the selected shape in the "
 "XY plane."
 msgstr ""
+"Crée un objet lignes avec un contour fermé de la forme sélectionnée dans le "
+"plan XY."
 
 msgid "Add Lines"
 msgstr "Ajouter des lignes"
@@ -9174,34 +9176,45 @@ msgid ""
 "Selects the surface within this distance from a vertex if it connects larger "
 "parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
+"Sélectionne la surface à cette distance d'un sommet si elle relie des parties "
+"plus grandes du maillage : elle entoure un tunnel ou une anse étroite."
 
 msgid "Find Between Holes"
-msgstr ""
+msgstr "Rechercher entre les trous"
 
 msgid ""
 "If on, narrow parts between mesh holes are selected as well, e.g. a thin "
 "strip of an open mesh or a bridge between two holes."
 msgstr ""
+"Si activé, les parties étroites entre les trous du maillage sont également "
+"sélectionnées, par ex. une fine bande d'un maillage ouvert ou un pont entre "
+"deux trous."
 
 msgid "Min Area Behind"
-msgstr ""
+msgstr "Aire min derrière"
 
 msgid ""
 "A part of the mesh is counted as larger if its area is more than this value "
 "multiplied by the radius squared."
 msgstr ""
+"Une partie du maillage est considérée comme plus grande si son aire dépasse "
+"cette valeur multipliée par le carré du rayon."
 
 msgid "Sample Distance"
-msgstr ""
+msgstr "Distance d'échantillonnage"
 
 msgid ""
 "The surface is checked only around the vertices sampled with this distance "
 "between them, multiplied by the radius. Larger values are faster but can "
 "miss wider narrow parts; 0 checks around every vertex."
 msgstr ""
+"La surface est vérifiée uniquement autour des sommets échantillonnés avec cette "
+"distance entre eux, multipliée par le rayon. Des valeurs plus grandes sont plus "
+"rapides mais peuvent manquer des parties étroites plus larges ; 0 vérifie autour "
+"de chaque sommet."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "Sélectionner les connexions étroites"
 
 msgid "Min Angle"
 msgstr "Angle min"

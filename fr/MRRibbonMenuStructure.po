@@ -1407,12 +1407,14 @@ msgstr ""
 "uniquement par un col étroit."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "Sélectionner les connexions étroites"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"Sélectionne les triangles du maillage actif situés dans les parties étroites "
+"reliant ses parties plus larges, par exemple les anses fines et les tunnels."
 
 msgid "Select Spanning Tree"
 msgstr "Sélectionner l'arbre couvrant"

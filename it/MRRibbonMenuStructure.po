@@ -1380,12 +1380,14 @@ msgstr ""
 "principale solo da un collo stretto."
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "Seleziona connessioni strette"
 
 msgid ""
 "Select the triangles of the active mesh in narrow parts connecting its "
 "larger parts, e.g. thin handles and tunnels."
 msgstr ""
+"Seleziona i triangoli della mesh attiva nelle parti strette che collegano "
+"le sue parti più grandi, ad es. manici sottili e tunnel."
 
 msgid "Select Spanning Tree"
 msgstr "Seleziona albero ricoprente"

@@ -2127,7 +2127,7 @@ msgstr "시각 객체"
 #, c++-format
 msgid "Menu"
 msgid_plural "Open {}"
-msgstr[0] ""
+msgstr[0] "{} 열기"
 
 #: source/MRViewer/ImGuiHelpers.cpp:98
 #, c-format

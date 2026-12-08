@@ -946,7 +946,7 @@ msgid "Segments"
 msgstr "セグメント"
 
 msgid "Closed Contour"
-msgstr ""
+msgstr "閉じた輪郭"
 
 msgid "Labels"
 msgstr "ラベル"
@@ -1049,16 +1049,16 @@ msgid "Convert to Points"
 msgstr "ポイントに変換"
 
 msgid "Shape"
-msgstr ""
+msgstr "形状"
 
 msgid "Rectangle"
-msgstr ""
+msgstr "長方形"
 
 msgid "Trapezoid"
-msgstr ""
+msgstr "台形"
 
 msgid "Circle"
-msgstr ""
+msgstr "円"
 
 msgid "Center"
 msgstr "中心"
@@ -1067,21 +1067,23 @@ msgid "Width"
 msgstr "幅"
 
 msgid "Bottom Length"
-msgstr ""
+msgstr "下辺の長さ"
 
 msgid "Top Length"
-msgstr ""
+msgstr "上辺の長さ"
 
 msgid "Height"
 msgstr "高さ"
 
 msgid "Create Contour"
-msgstr ""
+msgstr "輪郭を作成"
 
 msgid ""
 "Create a lines object with one closed contour of the selected shape in the "
 "XY plane."
 msgstr ""
+"XY平面上に、選択した形状の閉じた輪郭を1つ持つラインオブジェクトを作成しま"
+"す。"
 
 msgid "Add Lines"
 msgstr "ラインを追加"
@@ -8699,34 +8701,43 @@ msgid ""
 "Selects the surface within this distance from a vertex if it connects larger "
 "parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
+"頂点からこの距離以内の表面が、メッシュのより大きな部分同士をつないでいる場合"
+"（細いトンネルやハンドルを囲んでいる場合）に選択します。"
 
 msgid "Find Between Holes"
-msgstr ""
+msgstr "穴の間を検出"
 
 msgid ""
 "If on, narrow parts between mesh holes are selected as well, e.g. a thin "
 "strip of an open mesh or a bridge between two holes."
 msgstr ""
+"オンにすると、メッシュの穴の間の細い部分も選択されます（例：開いたメッシュの"
+"細い帯や、2つの穴の間のブリッジ）。"
 
 msgid "Min Area Behind"
-msgstr ""
+msgstr "背後の最小面積"
 
 msgid ""
 "A part of the mesh is counted as larger if its area is more than this value "
 "multiplied by the radius squared."
 msgstr ""
+"メッシュの部分は、その面積がこの値に半径の2乗を掛けた値より大きい場合に、よ"
+"り大きな部分とみなされます。"
 
 msgid "Sample Distance"
-msgstr ""
+msgstr "サンプル距離"
 
 msgid ""
 "The surface is checked only around the vertices sampled with this distance "
 "between them, multiplied by the radius. Larger values are faster but can "
 "miss wider narrow parts; 0 checks around every vertex."
 msgstr ""
+"表面は、この距離に半径を掛けた間隔でサンプリングされた頂点の周囲でのみチェッ"
+"クされます。値を大きくすると高速になりますが、幅の広い細い部分を見逃す可能性"
+"があります。0にするとすべての頂点の周囲をチェックします。"
 
 msgid "Select Narrow Connections"
-msgstr ""
+msgstr "細い接続部を選択"
 
 msgid "Min Angle"
 msgstr "最小角度"
