@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 04:33+0000\n"
+"POT-Creation-Date: 2026-12-08 04:33+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -945,6 +945,9 @@ msgstr "ポイント"
 msgid "Segments"
 msgstr "セグメント"
 
+msgid "Closed Contour"
+msgstr "閉じた輪郭"
+
 msgid "Labels"
 msgstr "ラベル"
 
@@ -1045,6 +1048,46 @@ msgstr "点群を追加"
 msgid "Convert to Points"
 msgstr "ポイントに変換"
 
+msgid "Shape"
+msgstr "形状"
+
+msgid "Rectangle"
+msgstr "長方形"
+
+msgid "Trapezoid"
+msgstr "台形"
+
+msgid "Circle"
+msgstr "円"
+
+msgid "Center"
+msgstr "中心"
+
+msgid "Width"
+msgstr "幅"
+
+msgid "Bottom Length"
+msgstr "下辺の長さ"
+
+msgid "Top Length"
+msgstr "上辺の長さ"
+
+msgid "Height"
+msgstr "高さ"
+
+msgid "Create Contour"
+msgstr "輪郭を作成"
+
+msgid ""
+"Create a lines object with one closed contour of the selected shape in the "
+"XY plane."
+msgstr ""
+"XY平面上に、選択した形状の閉じた輪郭を1つ持つラインオブジェクトを作成しま"
+"す。"
+
+msgid "Add Lines"
+msgstr "ラインを追加"
+
 msgid "Set Method"
 msgstr "メソッドを設定"
 
@@ -1056,9 +1099,6 @@ msgstr "方向"
 
 msgid "Origin"
 msgstr "原点"
-
-msgid "Add Lines"
-msgstr "ラインを追加"
 
 msgid "Add Parallelepiped"
 msgstr "平行六面体を追加"
@@ -1104,9 +1144,6 @@ msgstr "グリッド"
 
 msgid "Parallelepiped"
 msgstr "平行六面体"
-
-msgid "Center"
-msgstr "中心"
 
 msgid "Rotation"
 msgstr "回転"
@@ -1193,9 +1230,6 @@ msgstr "左角度"
 
 msgid "Right Angle"
 msgstr "右角度"
-
-msgid "Height"
-msgstr "高さ"
 
 msgid "Hole Size X"
 msgstr "穴のサイズX"
@@ -2170,9 +2204,6 @@ msgid ""
 msgstr ""
 "充填の品質。サーフェス近似の解像度を決定します。このパラメーターを増加する"
 "と、実行時間が長くなる代わりに品質が向上します。"
-
-msgid "Width"
-msgstr "幅"
 
 msgid "Spheres"
 msgstr "球"
@@ -8667,36 +8698,46 @@ msgid "Multiple Edges Selection: select"
 msgstr "複数エッジ選択: 選択"
 
 msgid ""
-"Selects the surface within this distance from each vertex if that surface "
-"has more than one boundary: it wraps around a narrow tunnel or handle."
+"Selects the surface within this distance from a vertex if it connects larger "
+"parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
-"各頂点からこの距離内の表面に複数の境界がある場合、その表面を選択します。これは"
-"表面が細いトンネルやハンドルを取り巻いている場合です。"
+"頂点からこの距離以内の表面が、メッシュのより大きな部分同士をつないでいる場合"
+"（細いトンネルやハンドルを囲んでいる場合）に選択します。"
 
-msgid "Min Neighborhoods"
-msgstr "最小近傍数"
+msgid "Find Between Holes"
+msgstr "穴の間を検出"
 
 msgid ""
-"A triangle is selected only if it belongs to at least this number of such "
-"surfaces around different vertices."
+"If on, narrow parts between mesh holes are selected as well, e.g. a thin "
+"strip of an open mesh or a bridge between two holes."
 msgstr ""
-"三角形は、異なる頂点の周囲にあるこのような表面の少なくともこの数に属する場合に"
-"のみ選択されます。"
+"オンにすると、メッシュの穴の間の細い部分も選択されます（例：開いたメッシュの"
+"細い帯や、2つの穴の間のブリッジ）。"
 
-msgid "Ignore Hole Boundaries"
-msgstr "穴の境界を無視"
+msgid "Min Area Behind"
+msgstr "背後の最小面積"
 
 msgid ""
-"If off, the boundaries along mesh holes are counted too, so a surface around "
-"a hole is selected. If on, only the boundaries with the rest of the mesh are "
-"counted, so a surface across a narrow strip is selected."
+"A part of the mesh is counted as larger if its area is more than this value "
+"multiplied by the radius squared."
 msgstr ""
-"オフの場合、メッシュの穴に沿った境界もカウントされるため、穴の周囲の表面が選択"
-"されます。オンの場合、メッシュの残りの部分との境界のみがカウントされるため、細"
-"い帯状部分を横切る表面が選択されます。"
+"メッシュの部分は、その面積がこの値に半径の2乗を掛けた値より大きい場合に、よ"
+"り大きな部分とみなされます。"
 
-msgid "Select Narrow Tunnels"
-msgstr "細いトンネルを選択"
+msgid "Sample Distance"
+msgstr "サンプル距離"
+
+msgid ""
+"The surface is checked only around the vertices sampled with this distance "
+"between them, multiplied by the radius. Larger values are faster but can "
+"miss wider narrow parts; 0 checks around every vertex."
+msgstr ""
+"表面は、この距離に半径を掛けた間隔でサンプリングされた頂点の周囲でのみチェッ"
+"クされます。値を大きくすると高速になりますが、幅の広い細い部分を見逃す可能性"
+"があります。0にするとすべての頂点の周囲をチェックします。"
+
+msgid "Select Narrow Connections"
+msgstr "細い接続部を選択"
 
 msgid "Min Angle"
 msgstr "最小角度"
@@ -8942,39 +8983,6 @@ msgstr ""
 
 msgid "Select Spanning Tree"
 msgstr "全域木を選択"
-
-msgid ""
-"The boundary of a part tends to pass along concave or convex edges (but not "
-"edges inside planar regions)."
-msgstr ""
-"部分の境界は凹または凸のエッジに沿う傾向があります（平面領域内のエッジは除"
-"く）。"
-
-msgid "The boundary of a part tends to pass along concave edges."
-msgstr "部分の境界は凹エッジに沿う傾向があります。"
-
-msgid "The boundary of a part tends to pass along convex edges."
-msgstr "部分の境界は凸エッジに沿う傾向があります。"
-
-msgid "Max Neck Length"
-msgstr "最大くびれ長"
-
-msgid ""
-"A part of the mesh is selected if its connection (neck) with the main "
-"surface is shorter than this value."
-msgstr ""
-"メイン表面との接続部（くびれ）がこの値より短い場合、メッシュの部分が選択され"
-"ます。"
-
-msgid "Min Area Factor"
-msgstr "最小面積係数"
-
-msgid ""
-"A part of the mesh is selected only if its area is larger than this factor "
-"multiplied by the square of its neck length."
-msgstr ""
-"メッシュの部分は、その面積がくびれ長の2乗にこの係数を掛けた値より大きい場合に"
-"のみ選択されます。"
 
 msgid "Select Weakly Attached Parts"
 msgstr "弱く接続された部分を選択"
@@ -9910,6 +9918,71 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zividキャプチャ設定 (.yml)"
+
+#~ msgid ""
+#~ "Selects the surface within this distance from each vertex if that surface "
+#~ "has more than one boundary: it wraps around a narrow tunnel or handle."
+#~ msgstr ""
+#~ "各頂点からこの距離内の表面に複数の境界がある場合、その表面を選択します。こ"
+#~ "れは表面が細いトンネルやハンドルを取り巻いている場合です。"
+
+#~ msgid "Min Neighborhoods"
+#~ msgstr "最小近傍数"
+
+#~ msgid ""
+#~ "A triangle is selected only if it belongs to at least this number of such "
+#~ "surfaces around different vertices."
+#~ msgstr ""
+#~ "三角形は、異なる頂点の周囲にあるこのような表面の少なくともこの数に属する場"
+#~ "合にのみ選択されます。"
+
+#~ msgid "Ignore Hole Boundaries"
+#~ msgstr "穴の境界を無視"
+
+#~ msgid ""
+#~ "If off, the boundaries along mesh holes are counted too, so a surface "
+#~ "around a hole is selected. If on, only the boundaries with the rest of "
+#~ "the mesh are counted, so a surface across a narrow strip is selected."
+#~ msgstr ""
+#~ "オフの場合、メッシュの穴に沿った境界もカウントされるため、穴の周囲の表面が"
+#~ "選択されます。オンの場合、メッシュの残りの部分との境界のみがカウントされる"
+#~ "ため、細い帯状部分を横切る表面が選択されます。"
+
+#~ msgid "Select Narrow Tunnels"
+#~ msgstr "細いトンネルを選択"
+
+#~ msgid ""
+#~ "The boundary of a part tends to pass along concave or convex edges (but "
+#~ "not edges inside planar regions)."
+#~ msgstr ""
+#~ "部分の境界は凹または凸のエッジに沿う傾向があります（平面領域内のエッジは除"
+#~ "く）。"
+
+#~ msgid "The boundary of a part tends to pass along concave edges."
+#~ msgstr "部分の境界は凹エッジに沿う傾向があります。"
+
+#~ msgid "The boundary of a part tends to pass along convex edges."
+#~ msgstr "部分の境界は凸エッジに沿う傾向があります。"
+
+#~ msgid "Max Neck Length"
+#~ msgstr "最大くびれ長"
+
+#~ msgid ""
+#~ "A part of the mesh is selected if its connection (neck) with the main "
+#~ "surface is shorter than this value."
+#~ msgstr ""
+#~ "メイン表面との接続部（くびれ）がこの値より短い場合、メッシュの部分が選択さ"
+#~ "れます。"
+
+#~ msgid "Min Area Factor"
+#~ msgstr "最小面積係数"
+
+#~ msgid ""
+#~ "A part of the mesh is selected only if its area is larger than this "
+#~ "factor multiplied by the square of its neck length."
+#~ msgstr ""
+#~ "メッシュの部分は、その面積がくびれ長の2乗にこの係数を掛けた値より大きい場"
+#~ "合にのみ選択されます。"
 
 #~ msgid ""
 #~ "A vertex is selected with its triangles if the surface within this "

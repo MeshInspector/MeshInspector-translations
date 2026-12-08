@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 04:33+0000\n"
+"POT-Creation-Date: 2026-12-08 04:33+0000\n"
 "PO-Revision-Date: 2026-03-19 10:34+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -968,6 +968,9 @@ msgstr "Точки"
 msgid "Segments"
 msgstr "Сегменты"
 
+msgid "Closed Contour"
+msgstr "Замкнутый контур"
+
 msgid "Labels"
 msgstr "Метки"
 
@@ -1068,6 +1071,46 @@ msgstr "Добавить облако точек"
 msgid "Convert to Points"
 msgstr "Преобразовать в точки"
 
+msgid "Shape"
+msgstr "Форма"
+
+msgid "Rectangle"
+msgstr "Прямоугольник"
+
+msgid "Trapezoid"
+msgstr "Трапеция"
+
+msgid "Circle"
+msgstr "Окружность"
+
+msgid "Center"
+msgstr "Центр"
+
+msgid "Width"
+msgstr "Ширина"
+
+msgid "Bottom Length"
+msgstr "Длина нижней стороны"
+
+msgid "Top Length"
+msgstr "Длина верхней стороны"
+
+msgid "Height"
+msgstr "Высота"
+
+msgid "Create Contour"
+msgstr "Создать контур"
+
+msgid ""
+"Create a lines object with one closed contour of the selected shape in the "
+"XY plane."
+msgstr ""
+"Создать объект-линии с одним замкнутым контуром выбранной формы в "
+"плоскости XY."
+
+msgid "Add Lines"
+msgstr "Добавить линии"
+
 msgid "Set Method"
 msgstr "Задать метод"
 
@@ -1079,9 +1122,6 @@ msgstr "Направление"
 
 msgid "Origin"
 msgstr "Начало"
-
-msgid "Add Lines"
-msgstr "Добавить линии"
 
 msgid "Add Parallelepiped"
 msgstr "Добавить параллелепипед"
@@ -1127,9 +1167,6 @@ msgstr "Сетка"
 
 msgid "Parallelepiped"
 msgstr "Параллелепипед"
-
-msgid "Center"
-msgstr "Центр"
 
 msgid "Rotation"
 msgstr "Поворот"
@@ -1217,9 +1254,6 @@ msgstr "Левый угол"
 
 msgid "Right Angle"
 msgstr "Правый угол"
-
-msgid "Height"
-msgstr "Высота"
 
 msgid "Hole Size X"
 msgstr "Размер отверстия X"
@@ -2219,9 +2253,6 @@ msgstr ""
 "Качество заполнения. Определяет разрешение аппроксимации поверхности. "
 "Увеличение этого параметра всегда повышает качество за счёт увеличения "
 "времени выполнения."
-
-msgid "Width"
-msgstr "Ширина"
 
 msgid "Spheres"
 msgstr "Сферы"
@@ -8986,38 +9017,48 @@ msgid "Multiple Edges Selection: select"
 msgstr "Выбор нескольких рёбер: выбрать"
 
 msgid ""
-"Selects the surface within this distance from each vertex if that surface "
-"has more than one boundary: it wraps around a narrow tunnel or handle."
+"Selects the surface within this distance from a vertex if it connects larger "
+"parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
-"Выделяет поверхность в пределах этого расстояния от каждой вершины, если у "
-"этой поверхности более одной границы: она охватывает узкий туннель или "
-"ручку."
+"Выделяет поверхность в пределах этого расстояния от вершины, если она "
+"соединяет более крупные части меша: она огибает узкий туннель или ручку."
 
-msgid "Min Neighborhoods"
-msgstr "Мин. число окрестностей"
+msgid "Find Between Holes"
+msgstr "Искать между отверстиями"
 
 msgid ""
-"A triangle is selected only if it belongs to at least this number of such "
-"surfaces around different vertices."
+"If on, narrow parts between mesh holes are selected as well, e.g. a thin "
+"strip of an open mesh or a bridge between two holes."
 msgstr ""
-"Треугольник выделяется, только если он принадлежит как минимум такому "
-"количеству подобных поверхностей вокруг разных вершин."
+"Если включено, узкие части между отверстиями меша также выделяются, "
+"например тонкая полоска открытого меша или перемычка между двумя "
+"отверстиями."
 
-msgid "Ignore Hole Boundaries"
-msgstr "Игнорировать границы отверстий"
+msgid "Min Area Behind"
+msgstr "Мин. площадь позади"
 
 msgid ""
-"If off, the boundaries along mesh holes are counted too, so a surface around "
-"a hole is selected. If on, only the boundaries with the rest of the mesh are "
-"counted, so a surface across a narrow strip is selected."
+"A part of the mesh is counted as larger if its area is more than this value "
+"multiplied by the radius squared."
 msgstr ""
-"Если выключено, границы вдоль отверстий меша также учитываются, поэтому "
-"выделяется поверхность вокруг отверстия. Если включено, учитываются только "
-"границы с остальной частью меша, поэтому выделяется поверхность поперёк "
-"узкой полосы."
+"Часть меша считается более крупной, если её площадь больше этого "
+"значения, умноженного на квадрат радиуса."
 
-msgid "Select Narrow Tunnels"
-msgstr "Выбрать узкие туннели"
+msgid "Sample Distance"
+msgstr "Шаг выборки"
+
+msgid ""
+"The surface is checked only around the vertices sampled with this distance "
+"between them, multiplied by the radius. Larger values are faster but can "
+"miss wider narrow parts; 0 checks around every vertex."
+msgstr ""
+"Поверхность проверяется только вокруг вершин, выбранных с этим "
+"расстоянием между ними, умноженным на радиус. Большие значения работают "
+"быстрее, но могут пропустить более широкие узкие части; 0 — проверка "
+"вокруг каждой вершины."
+
+msgid "Select Narrow Connections"
+msgstr "Выбрать узкие соединения"
 
 msgid "Min Angle"
 msgstr "Мин. угол"
@@ -9272,39 +9313,6 @@ msgstr ""
 
 msgid "Select Spanning Tree"
 msgstr "Выбрать остовное дерево"
-
-msgid ""
-"The boundary of a part tends to pass along concave or convex edges (but not "
-"edges inside planar regions)."
-msgstr ""
-"Граница части стремится проходить вдоль вогнутых или выпуклых рёбер (но не "
-"рёбер внутри плоских областей)."
-
-msgid "The boundary of a part tends to pass along concave edges."
-msgstr "Граница части стремится проходить вдоль вогнутых рёбер."
-
-msgid "The boundary of a part tends to pass along convex edges."
-msgstr "Граница части стремится проходить вдоль выпуклых рёбер."
-
-msgid "Max Neck Length"
-msgstr "Максимальная длина перешейка"
-
-msgid ""
-"A part of the mesh is selected if its connection (neck) with the main "
-"surface is shorter than this value."
-msgstr ""
-"Часть меша выбирается, если её соединение (перешеек) с основной поверхностью "
-"короче этого значения."
-
-msgid "Min Area Factor"
-msgstr "Минимальный коэффициент площади"
-
-msgid ""
-"A part of the mesh is selected only if its area is larger than this factor "
-"multiplied by the square of its neck length."
-msgstr ""
-"Часть меша выбирается, только если её площадь больше этого коэффициента, "
-"умноженного на квадрат длины её перешейка."
 
 msgid "Select Weakly Attached Parts"
 msgstr "Выбрать слабо прикреплённые части"
@@ -10249,6 +10257,73 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Настройки съёмки Zivid (.yml)"
+
+#~ msgid ""
+#~ "Selects the surface within this distance from each vertex if that surface "
+#~ "has more than one boundary: it wraps around a narrow tunnel or handle."
+#~ msgstr ""
+#~ "Выделяет поверхность в пределах этого расстояния от каждой вершины, если "
+#~ "у этой поверхности более одной границы: она охватывает узкий туннель или "
+#~ "ручку."
+
+#~ msgid "Min Neighborhoods"
+#~ msgstr "Мин. число окрестностей"
+
+#~ msgid ""
+#~ "A triangle is selected only if it belongs to at least this number of such "
+#~ "surfaces around different vertices."
+#~ msgstr ""
+#~ "Треугольник выделяется, только если он принадлежит как минимум такому "
+#~ "количеству подобных поверхностей вокруг разных вершин."
+
+#~ msgid "Ignore Hole Boundaries"
+#~ msgstr "Игнорировать границы отверстий"
+
+#~ msgid ""
+#~ "If off, the boundaries along mesh holes are counted too, so a surface "
+#~ "around a hole is selected. If on, only the boundaries with the rest of "
+#~ "the mesh are counted, so a surface across a narrow strip is selected."
+#~ msgstr ""
+#~ "Если выключено, границы вдоль отверстий меша также учитываются, поэтому "
+#~ "выделяется поверхность вокруг отверстия. Если включено, учитываются "
+#~ "только границы с остальной частью меша, поэтому выделяется поверхность "
+#~ "поперёк узкой полосы."
+
+#~ msgid "Select Narrow Tunnels"
+#~ msgstr "Выбрать узкие туннели"
+
+#~ msgid ""
+#~ "The boundary of a part tends to pass along concave or convex edges (but "
+#~ "not edges inside planar regions)."
+#~ msgstr ""
+#~ "Граница части стремится проходить вдоль вогнутых или выпуклых рёбер (но "
+#~ "не рёбер внутри плоских областей)."
+
+#~ msgid "The boundary of a part tends to pass along concave edges."
+#~ msgstr "Граница части стремится проходить вдоль вогнутых рёбер."
+
+#~ msgid "The boundary of a part tends to pass along convex edges."
+#~ msgstr "Граница части стремится проходить вдоль выпуклых рёбер."
+
+#~ msgid "Max Neck Length"
+#~ msgstr "Максимальная длина перешейка"
+
+#~ msgid ""
+#~ "A part of the mesh is selected if its connection (neck) with the main "
+#~ "surface is shorter than this value."
+#~ msgstr ""
+#~ "Часть меша выбирается, если её соединение (перешеек) с основной "
+#~ "поверхностью короче этого значения."
+
+#~ msgid "Min Area Factor"
+#~ msgstr "Минимальный коэффициент площади"
+
+#~ msgid ""
+#~ "A part of the mesh is selected only if its area is larger than this "
+#~ "factor multiplied by the square of its neck length."
+#~ msgstr ""
+#~ "Часть меша выбирается, только если её площадь больше этого коэффициента, "
+#~ "умноженного на квадрат длины её перешейка."
 
 #~ msgid ""
 #~ "A vertex is selected with its triangles if the surface within this "

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 04:33+0000\n"
+"POT-Creation-Date: 2026-12-08 04:33+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -973,6 +973,9 @@ msgstr "Punkte"
 msgid "Segments"
 msgstr "Segmente"
 
+msgid "Closed Contour"
+msgstr "Geschlossene Kontur"
+
 msgid "Labels"
 msgstr "Beschriftungen"
 
@@ -1074,6 +1077,46 @@ msgstr "Punktwolke hinzufügen"
 msgid "Convert to Points"
 msgstr "In Punkte umwandeln"
 
+msgid "Shape"
+msgstr "Form"
+
+msgid "Rectangle"
+msgstr "Rechteck"
+
+msgid "Trapezoid"
+msgstr "Trapez"
+
+msgid "Circle"
+msgstr "Kreis"
+
+msgid "Center"
+msgstr "Mitte"
+
+msgid "Width"
+msgstr "Breite"
+
+msgid "Bottom Length"
+msgstr "Untere Länge"
+
+msgid "Top Length"
+msgstr "Obere Länge"
+
+msgid "Height"
+msgstr "Höhe"
+
+msgid "Create Contour"
+msgstr "Kontur erstellen"
+
+msgid ""
+"Create a lines object with one closed contour of the selected shape in the "
+"XY plane."
+msgstr ""
+"Ein Linienobjekt mit einer geschlossenen Kontur der ausgewählten Form in der "
+"XY-Ebene erstellen."
+
+msgid "Add Lines"
+msgstr "Linien hinzufügen"
+
 msgid "Set Method"
 msgstr "Methode festlegen"
 
@@ -1085,9 +1128,6 @@ msgstr "Richtung"
 
 msgid "Origin"
 msgstr "Ursprung"
-
-msgid "Add Lines"
-msgstr "Linien hinzufügen"
 
 msgid "Add Parallelepiped"
 msgstr "Parallelepiped hinzufügen"
@@ -1133,9 +1173,6 @@ msgstr "Raster"
 
 msgid "Parallelepiped"
 msgstr "Parallelepiped"
-
-msgid "Center"
-msgstr "Mitte"
 
 msgid "Rotation"
 msgstr "Rotation"
@@ -1224,9 +1261,6 @@ msgstr "Linker Winkel"
 
 msgid "Right Angle"
 msgstr "Rechter Winkel"
-
-msgid "Height"
-msgstr "Höhe"
 
 msgid "Hole Size X"
 msgstr "Lochgröße X"
@@ -2239,9 +2273,6 @@ msgstr ""
 "Füllqualität. Bestimmt die Auflösung der Oberflächenapproximation. Eine "
 "Erhöhung dieses Parameters führt immer zu besserer Qualität bei höherer "
 "Ausführungszeit."
-
-msgid "Width"
-msgstr "Breite"
 
 msgid "Spheres"
 msgstr "Kugeln"
@@ -9084,38 +9115,49 @@ msgid "Multiple Edges Selection: select"
 msgstr "Mehrfachkantenauswahl: auswählen"
 
 msgid ""
-"Selects the surface within this distance from each vertex if that surface "
-"has more than one boundary: it wraps around a narrow tunnel or handle."
+"Selects the surface within this distance from a vertex if it connects larger "
+"parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
-"Wählt die Oberfläche innerhalb dieses Abstands von jedem Vertex aus, wenn "
-"diese Oberfläche mehr als einen Rand hat: Sie umschließt einen schmalen "
-"Tunnel oder Henkel."
+"Wählt die Oberfläche innerhalb dieses Abstands von einem Vertex aus, wenn sie "
+"größere Teile des Mesh verbindet: Sie umschließt einen schmalen Tunnel oder "
+"Henkel."
 
-msgid "Min Neighborhoods"
-msgstr "Min. Nachbarschaften"
+msgid "Find Between Holes"
+msgstr "Zwischen Löchern suchen"
 
 msgid ""
-"A triangle is selected only if it belongs to at least this number of such "
-"surfaces around different vertices."
+"If on, narrow parts between mesh holes are selected as well, e.g. a thin "
+"strip of an open mesh or a bridge between two holes."
 msgstr ""
-"Ein Dreieck wird nur ausgewählt, wenn es zu mindestens dieser Anzahl solcher "
-"Oberflächen um verschiedene Vertices gehört."
+"Wenn aktiviert, werden auch schmale Teile zwischen Mesh-Löchern ausgewählt, "
+"z. B. ein dünner Streifen eines offenen Mesh oder eine Brücke zwischen zwei "
+"Löchern."
 
-msgid "Ignore Hole Boundaries"
-msgstr "Lochränder ignorieren"
+msgid "Min Area Behind"
+msgstr "Min. Fläche dahinter"
 
 msgid ""
-"If off, the boundaries along mesh holes are counted too, so a surface around "
-"a hole is selected. If on, only the boundaries with the rest of the mesh are "
-"counted, so a surface across a narrow strip is selected."
+"A part of the mesh is counted as larger if its area is more than this value "
+"multiplied by the radius squared."
 msgstr ""
-"Wenn deaktiviert, werden auch die Ränder entlang von Mesh-Löchern gezählt, "
-"sodass eine Oberfläche um ein Loch ausgewählt wird. Wenn aktiviert, werden "
-"nur die Ränder zum Rest des Meshes gezählt, sodass eine Oberfläche über einen "
-"schmalen Streifen ausgewählt wird."
+"Ein Teil des Mesh gilt als größer, wenn seine Fläche größer ist als dieser "
+"Wert multipliziert mit dem Quadrat des Radius."
 
-msgid "Select Narrow Tunnels"
-msgstr "Schmale Tunnel auswählen"
+msgid "Sample Distance"
+msgstr "Abtastabstand"
+
+msgid ""
+"The surface is checked only around the vertices sampled with this distance "
+"between them, multiplied by the radius. Larger values are faster but can "
+"miss wider narrow parts; 0 checks around every vertex."
+msgstr ""
+"Die Oberfläche wird nur um die Vertices herum geprüft, die mit diesem Abstand "
+"zueinander, multipliziert mit dem Radius, abgetastet werden. Größere Werte "
+"sind schneller, können aber breitere schmale Teile übersehen; 0 prüft um "
+"jeden Vertex herum."
+
+msgid "Select Narrow Connections"
+msgstr "Schmale Verbindungen auswählen"
 
 msgid "Min Angle"
 msgstr "Min. Winkel"
@@ -9380,39 +9422,6 @@ msgstr ""
 
 msgid "Select Spanning Tree"
 msgstr "Spannbaum auswählen"
-
-msgid ""
-"The boundary of a part tends to pass along concave or convex edges (but not "
-"edges inside planar regions)."
-msgstr ""
-"Die Grenze eines Teils verläuft bevorzugt entlang konkaver oder konvexer "
-"Kanten (jedoch nicht entlang von Kanten innerhalb planarer Bereiche)."
-
-msgid "The boundary of a part tends to pass along concave edges."
-msgstr "Die Grenze eines Teils verläuft bevorzugt entlang konkaver Kanten."
-
-msgid "The boundary of a part tends to pass along convex edges."
-msgstr "Die Grenze eines Teils verläuft bevorzugt entlang konvexer Kanten."
-
-msgid "Max Neck Length"
-msgstr "Max. Halslänge"
-
-msgid ""
-"A part of the mesh is selected if its connection (neck) with the main "
-"surface is shorter than this value."
-msgstr ""
-"Ein Teil des Mesh wird ausgewählt, wenn seine Verbindung (Hals) mit der "
-"Hauptoberfläche kürzer als dieser Wert ist."
-
-msgid "Min Area Factor"
-msgstr "Min. Flächenfaktor"
-
-msgid ""
-"A part of the mesh is selected only if its area is larger than this factor "
-"multiplied by the square of its neck length."
-msgstr ""
-"Ein Teil des Mesh wird nur ausgewählt, wenn seine Fläche größer ist als "
-"dieser Faktor multipliziert mit dem Quadrat seiner Halslänge."
 
 msgid "Select Weakly Attached Parts"
 msgstr "Schwach verbundene Teile auswählen"
@@ -10363,6 +10372,73 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid-Aufnahmeeinstellungen (.yml)"
+
+#~ msgid ""
+#~ "Selects the surface within this distance from each vertex if that surface "
+#~ "has more than one boundary: it wraps around a narrow tunnel or handle."
+#~ msgstr ""
+#~ "Wählt die Oberfläche innerhalb dieses Abstands von jedem Vertex aus, wenn "
+#~ "diese Oberfläche mehr als einen Rand hat: Sie umschließt einen schmalen "
+#~ "Tunnel oder Henkel."
+
+#~ msgid "Min Neighborhoods"
+#~ msgstr "Min. Nachbarschaften"
+
+#~ msgid ""
+#~ "A triangle is selected only if it belongs to at least this number of such "
+#~ "surfaces around different vertices."
+#~ msgstr ""
+#~ "Ein Dreieck wird nur ausgewählt, wenn es zu mindestens dieser Anzahl "
+#~ "solcher Oberflächen um verschiedene Vertices gehört."
+
+#~ msgid "Ignore Hole Boundaries"
+#~ msgstr "Lochränder ignorieren"
+
+#~ msgid ""
+#~ "If off, the boundaries along mesh holes are counted too, so a surface "
+#~ "around a hole is selected. If on, only the boundaries with the rest of "
+#~ "the mesh are counted, so a surface across a narrow strip is selected."
+#~ msgstr ""
+#~ "Wenn deaktiviert, werden auch die Ränder entlang von Mesh-Löchern "
+#~ "gezählt, sodass eine Oberfläche um ein Loch ausgewählt wird. Wenn "
+#~ "aktiviert, werden nur die Ränder zum Rest des Meshes gezählt, sodass eine "
+#~ "Oberfläche über einen schmalen Streifen ausgewählt wird."
+
+#~ msgid "Select Narrow Tunnels"
+#~ msgstr "Schmale Tunnel auswählen"
+
+#~ msgid ""
+#~ "The boundary of a part tends to pass along concave or convex edges (but "
+#~ "not edges inside planar regions)."
+#~ msgstr ""
+#~ "Die Grenze eines Teils verläuft bevorzugt entlang konkaver oder konvexer "
+#~ "Kanten (jedoch nicht entlang von Kanten innerhalb planarer Bereiche)."
+
+#~ msgid "The boundary of a part tends to pass along concave edges."
+#~ msgstr "Die Grenze eines Teils verläuft bevorzugt entlang konkaver Kanten."
+
+#~ msgid "The boundary of a part tends to pass along convex edges."
+#~ msgstr "Die Grenze eines Teils verläuft bevorzugt entlang konvexer Kanten."
+
+#~ msgid "Max Neck Length"
+#~ msgstr "Max. Halslänge"
+
+#~ msgid ""
+#~ "A part of the mesh is selected if its connection (neck) with the main "
+#~ "surface is shorter than this value."
+#~ msgstr ""
+#~ "Ein Teil des Mesh wird ausgewählt, wenn seine Verbindung (Hals) mit der "
+#~ "Hauptoberfläche kürzer als dieser Wert ist."
+
+#~ msgid "Min Area Factor"
+#~ msgstr "Min. Flächenfaktor"
+
+#~ msgid ""
+#~ "A part of the mesh is selected only if its area is larger than this "
+#~ "factor multiplied by the square of its neck length."
+#~ msgstr ""
+#~ "Ein Teil des Mesh wird nur ausgewählt, wenn seine Fläche größer ist als "
+#~ "dieser Faktor multipliziert mit dem Quadrat seiner Halslänge."
 
 #~ msgid ""
 #~ "A vertex is selected with its triangles if the surface within this "

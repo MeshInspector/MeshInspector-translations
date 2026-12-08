@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 04:33+0000\n"
+"POT-Creation-Date: 2026-12-08 04:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -923,6 +923,9 @@ msgstr ""
 msgid "Segments"
 msgstr ""
 
+msgid "Closed Contour"
+msgstr ""
+
 msgid "Labels"
 msgstr ""
 
@@ -1017,6 +1020,44 @@ msgstr ""
 msgid "Convert to Points"
 msgstr ""
 
+msgid "Shape"
+msgstr ""
+
+msgid "Rectangle"
+msgstr ""
+
+msgid "Trapezoid"
+msgstr ""
+
+msgid "Circle"
+msgstr ""
+
+msgid "Center"
+msgstr ""
+
+msgid "Width"
+msgstr ""
+
+msgid "Bottom Length"
+msgstr ""
+
+msgid "Top Length"
+msgstr ""
+
+msgid "Height"
+msgstr ""
+
+msgid "Create Contour"
+msgstr ""
+
+msgid ""
+"Create a lines object with one closed contour of the selected shape in the "
+"XY plane."
+msgstr ""
+
+msgid "Add Lines"
+msgstr ""
+
 msgid "Set Method"
 msgstr ""
 
@@ -1027,9 +1068,6 @@ msgid "Direction"
 msgstr ""
 
 msgid "Origin"
-msgstr ""
-
-msgid "Add Lines"
 msgstr ""
 
 msgid "Add Parallelepiped"
@@ -1075,9 +1113,6 @@ msgid "Grid"
 msgstr ""
 
 msgid "Parallelepiped"
-msgstr ""
-
-msgid "Center"
 msgstr ""
 
 msgid "Rotation"
@@ -1162,9 +1197,6 @@ msgid "Left Angle"
 msgstr ""
 
 msgid "Right Angle"
-msgstr ""
-
-msgid "Height"
 msgstr ""
 
 msgid "Hole Size X"
@@ -2093,9 +2125,6 @@ msgid ""
 "Quality of the filling. Determines the resolution of the approximation of "
 "the surface. Increasing this parameter always produces better quality at the "
 "cost of longer execution time."
-msgstr ""
-
-msgid "Width"
 msgstr ""
 
 msgid "Spheres"
@@ -8004,28 +8033,36 @@ msgid "Multiple Edges Selection: select"
 msgstr ""
 
 msgid ""
-"Selects the surface within this distance from each vertex if that surface "
-"has more than one boundary: it wraps around a narrow tunnel or handle."
+"Selects the surface within this distance from a vertex if it connects larger "
+"parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
 
-msgid "Min Neighborhoods"
-msgstr ""
-
-msgid ""
-"A triangle is selected only if it belongs to at least this number of such "
-"surfaces around different vertices."
-msgstr ""
-
-msgid "Ignore Hole Boundaries"
+msgid "Find Between Holes"
 msgstr ""
 
 msgid ""
-"If off, the boundaries along mesh holes are counted too, so a surface around "
-"a hole is selected. If on, only the boundaries with the rest of the mesh are "
-"counted, so a surface across a narrow strip is selected."
+"If on, narrow parts between mesh holes are selected as well, e.g. a thin "
+"strip of an open mesh or a bridge between two holes."
 msgstr ""
 
-msgid "Select Narrow Tunnels"
+msgid "Min Area Behind"
+msgstr ""
+
+msgid ""
+"A part of the mesh is counted as larger if its area is more than this value "
+"multiplied by the radius squared."
+msgstr ""
+
+msgid "Sample Distance"
+msgstr ""
+
+msgid ""
+"The surface is checked only around the vertices sampled with this distance "
+"between them, multiplied by the radius. Larger values are faster but can "
+"miss wider narrow parts; 0 checks around every vertex."
+msgstr ""
+
+msgid "Select Narrow Connections"
 msgstr ""
 
 msgid "Min Angle"
@@ -8251,33 +8288,6 @@ msgid ""
 msgstr ""
 
 msgid "Select Spanning Tree"
-msgstr ""
-
-msgid ""
-"The boundary of a part tends to pass along concave or convex edges (but not "
-"edges inside planar regions)."
-msgstr ""
-
-msgid "The boundary of a part tends to pass along concave edges."
-msgstr ""
-
-msgid "The boundary of a part tends to pass along convex edges."
-msgstr ""
-
-msgid "Max Neck Length"
-msgstr ""
-
-msgid ""
-"A part of the mesh is selected if its connection (neck) with the main "
-"surface is shorter than this value."
-msgstr ""
-
-msgid "Min Area Factor"
-msgstr ""
-
-msgid ""
-"A part of the mesh is selected only if its area is larger than this factor "
-"multiplied by the square of its neck length."
 msgstr ""
 
 msgid "Select Weakly Attached Parts"
