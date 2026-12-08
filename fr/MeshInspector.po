@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 04:33+0000\n"
+"POT-Creation-Date: 2026-12-08 04:33+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -980,6 +980,9 @@ msgstr "Points"
 msgid "Segments"
 msgstr "Segments"
 
+msgid "Closed Contour"
+msgstr ""
+
 msgid "Labels"
 msgstr "Étiquettes"
 
@@ -1081,6 +1084,44 @@ msgstr "Ajouter un nuage de points"
 msgid "Convert to Points"
 msgstr "Convertir en points"
 
+msgid "Shape"
+msgstr ""
+
+msgid "Rectangle"
+msgstr ""
+
+msgid "Trapezoid"
+msgstr ""
+
+msgid "Circle"
+msgstr ""
+
+msgid "Center"
+msgstr "Centre"
+
+msgid "Width"
+msgstr "Largeur"
+
+msgid "Bottom Length"
+msgstr ""
+
+msgid "Top Length"
+msgstr ""
+
+msgid "Height"
+msgstr "Hauteur"
+
+msgid "Create Contour"
+msgstr ""
+
+msgid ""
+"Create a lines object with one closed contour of the selected shape in the "
+"XY plane."
+msgstr ""
+
+msgid "Add Lines"
+msgstr "Ajouter des lignes"
+
 msgid "Set Method"
 msgstr "Méthode de définition"
 
@@ -1092,9 +1133,6 @@ msgstr "Direction"
 
 msgid "Origin"
 msgstr "Origine"
-
-msgid "Add Lines"
-msgstr "Ajouter des lignes"
 
 msgid "Add Parallelepiped"
 msgstr "Ajouter parallélépipède"
@@ -1140,9 +1178,6 @@ msgstr "Grille"
 
 msgid "Parallelepiped"
 msgstr "Parallélépipède"
-
-msgid "Center"
-msgstr "Centre"
 
 msgid "Rotation"
 msgstr "Rotation"
@@ -1231,9 +1266,6 @@ msgstr "Angle gauche"
 
 msgid "Right Angle"
 msgstr "Angle droit"
-
-msgid "Height"
-msgstr "Hauteur"
 
 msgid "Hole Size X"
 msgstr "Taille des trous X"
@@ -2247,9 +2279,6 @@ msgstr ""
 "Qualité du remplissage. Détermine la résolution de l'approximation de la "
 "surface. L'augmentation de ce paramètre produit toujours une meilleure "
 "qualité au prix d'un temps d'exécution plus long."
-
-msgid "Width"
-msgstr "Largeur"
 
 msgid "Spheres"
 msgstr "Sphères"
@@ -9142,37 +9171,37 @@ msgid "Multiple Edges Selection: select"
 msgstr "Sélection d'arêtes multiples : sélectionner"
 
 msgid ""
-"Selects the surface within this distance from each vertex if that surface "
-"has more than one boundary: it wraps around a narrow tunnel or handle."
+"Selects the surface within this distance from a vertex if it connects larger "
+"parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
-"Sélectionne la surface située à cette distance de chaque sommet si cette "
-"surface a plus d'une frontière : elle entoure un tunnel étroit ou une anse."
 
-msgid "Min Neighborhoods"
-msgstr "Voisinages min"
+msgid "Find Between Holes"
+msgstr ""
 
 msgid ""
-"A triangle is selected only if it belongs to at least this number of such "
-"surfaces around different vertices."
+"If on, narrow parts between mesh holes are selected as well, e.g. a thin "
+"strip of an open mesh or a bridge between two holes."
 msgstr ""
-"Un triangle n'est sélectionné que s'il appartient à au moins ce nombre de "
-"telles surfaces autour de sommets différents."
 
-msgid "Ignore Hole Boundaries"
-msgstr "Ignorer les frontières des trous"
+msgid "Min Area Behind"
+msgstr ""
 
 msgid ""
-"If off, the boundaries along mesh holes are counted too, so a surface around "
-"a hole is selected. If on, only the boundaries with the rest of the mesh are "
-"counted, so a surface across a narrow strip is selected."
+"A part of the mesh is counted as larger if its area is more than this value "
+"multiplied by the radius squared."
 msgstr ""
-"Si désactivé, les frontières le long des trous du maillage sont aussi "
-"comptées, de sorte qu'une surface autour d'un trou est sélectionnée. Si "
-"activé, seules les frontières avec le reste du maillage sont comptées, de "
-"sorte qu'une surface traversant une bande étroite est sélectionnée."
 
-msgid "Select Narrow Tunnels"
-msgstr "Sélectionner les tunnels étroits"
+msgid "Sample Distance"
+msgstr ""
+
+msgid ""
+"The surface is checked only around the vertices sampled with this distance "
+"between them, multiplied by the radius. Larger values are faster but can "
+"miss wider narrow parts; 0 checks around every vertex."
+msgstr ""
+
+msgid "Select Narrow Connections"
+msgstr ""
 
 msgid "Min Angle"
 msgstr "Angle min"
@@ -9435,39 +9464,6 @@ msgstr ""
 
 msgid "Select Spanning Tree"
 msgstr "Sélectionner l'arbre couvrant"
-
-msgid ""
-"The boundary of a part tends to pass along concave or convex edges (but not "
-"edges inside planar regions)."
-msgstr ""
-"La frontière d'une partie tend à passer le long des arêtes concaves ou "
-"convexes (mais pas des arêtes à l'intérieur des régions planes)."
-
-msgid "The boundary of a part tends to pass along concave edges."
-msgstr "La frontière d'une partie tend à passer le long des arêtes concaves."
-
-msgid "The boundary of a part tends to pass along convex edges."
-msgstr "La frontière d'une partie tend à passer le long des arêtes convexes."
-
-msgid "Max Neck Length"
-msgstr "Longueur max de col"
-
-msgid ""
-"A part of the mesh is selected if its connection (neck) with the main "
-"surface is shorter than this value."
-msgstr ""
-"Une partie du maillage est sélectionnée si sa connexion (col) avec la "
-"surface principale est plus courte que cette valeur."
-
-msgid "Min Area Factor"
-msgstr "Facteur d'aire min"
-
-msgid ""
-"A part of the mesh is selected only if its area is larger than this factor "
-"multiplied by the square of its neck length."
-msgstr ""
-"Une partie du maillage n'est sélectionnée que si son aire est supérieure à "
-"ce facteur multiplié par le carré de la longueur de son col."
 
 msgid "Select Weakly Attached Parts"
 msgstr "Sélectionner les parties faiblement rattachées"
@@ -10428,6 +10424,75 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Paramètres de capture Zivid (.yml)"
+
+#~ msgid ""
+#~ "Selects the surface within this distance from each vertex if that surface "
+#~ "has more than one boundary: it wraps around a narrow tunnel or handle."
+#~ msgstr ""
+#~ "Sélectionne la surface située à cette distance de chaque sommet si cette "
+#~ "surface a plus d'une frontière : elle entoure un tunnel étroit ou une "
+#~ "anse."
+
+#~ msgid "Min Neighborhoods"
+#~ msgstr "Voisinages min"
+
+#~ msgid ""
+#~ "A triangle is selected only if it belongs to at least this number of such "
+#~ "surfaces around different vertices."
+#~ msgstr ""
+#~ "Un triangle n'est sélectionné que s'il appartient à au moins ce nombre de "
+#~ "telles surfaces autour de sommets différents."
+
+#~ msgid "Ignore Hole Boundaries"
+#~ msgstr "Ignorer les frontières des trous"
+
+#~ msgid ""
+#~ "If off, the boundaries along mesh holes are counted too, so a surface "
+#~ "around a hole is selected. If on, only the boundaries with the rest of "
+#~ "the mesh are counted, so a surface across a narrow strip is selected."
+#~ msgstr ""
+#~ "Si désactivé, les frontières le long des trous du maillage sont aussi "
+#~ "comptées, de sorte qu'une surface autour d'un trou est sélectionnée. Si "
+#~ "activé, seules les frontières avec le reste du maillage sont comptées, de "
+#~ "sorte qu'une surface traversant une bande étroite est sélectionnée."
+
+#~ msgid "Select Narrow Tunnels"
+#~ msgstr "Sélectionner les tunnels étroits"
+
+#~ msgid ""
+#~ "The boundary of a part tends to pass along concave or convex edges (but "
+#~ "not edges inside planar regions)."
+#~ msgstr ""
+#~ "La frontière d'une partie tend à passer le long des arêtes concaves ou "
+#~ "convexes (mais pas des arêtes à l'intérieur des régions planes)."
+
+#~ msgid "The boundary of a part tends to pass along concave edges."
+#~ msgstr ""
+#~ "La frontière d'une partie tend à passer le long des arêtes concaves."
+
+#~ msgid "The boundary of a part tends to pass along convex edges."
+#~ msgstr ""
+#~ "La frontière d'une partie tend à passer le long des arêtes convexes."
+
+#~ msgid "Max Neck Length"
+#~ msgstr "Longueur max de col"
+
+#~ msgid ""
+#~ "A part of the mesh is selected if its connection (neck) with the main "
+#~ "surface is shorter than this value."
+#~ msgstr ""
+#~ "Une partie du maillage est sélectionnée si sa connexion (col) avec la "
+#~ "surface principale est plus courte que cette valeur."
+
+#~ msgid "Min Area Factor"
+#~ msgstr "Facteur d'aire min"
+
+#~ msgid ""
+#~ "A part of the mesh is selected only if its area is larger than this "
+#~ "factor multiplied by the square of its neck length."
+#~ msgstr ""
+#~ "Une partie du maillage n'est sélectionnée que si son aire est supérieure "
+#~ "à ce facteur multiplié par le carré de la longueur de son col."
 
 #~ msgid ""
 #~ "A vertex is selected with its triangles if the surface within this "
