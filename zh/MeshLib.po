@@ -2095,7 +2095,7 @@ msgstr "可视对象"
 #, c++-format
 msgid "Menu"
 msgid_plural "Open {}"
-msgstr[0] "打开 {}"
+msgstr[0] ""
 
 #: source/MRViewer/ImGuiHelpers.cpp:98
 #, c-format

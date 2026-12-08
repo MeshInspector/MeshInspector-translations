@@ -8689,7 +8689,7 @@ msgstr ""
 "주변을 검사합니다."
 
 msgid "Select Narrow Connections"
-msgstr "좁은 연결 선택"
+msgstr "좁은 연결부 선택"
 
 msgid "Min Angle"
 msgstr "최소 각도"
