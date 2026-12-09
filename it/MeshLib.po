@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 04:33+0000\n"
+"POT-Creation-Date: 2026-12-09 04:39+0000\n"
 "PO-Revision-Date: 2026-04-15 10:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -546,7 +546,7 @@ msgstr "Esiste già un tema con il nome {}, sovrascriverlo?"
 #: source/MRCommonPlugins/ViewerButtons/MRAddCustomTheme.cpp:130
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1098
 #: source/MRViewer/ImGuiMenu.cpp:1031 source/MRViewer/ImGuiMenu.cpp:1130
-#: source/MRViewer/MRProgressBar.cpp:222
+#: source/MRViewer/MRProgressBar.cpp:248
 #: source/MRViewer/MRUISaveChangesPopup.cpp:91
 #: source/MRViewer/MRUISaveChangesPopup.h:24
 msgid "Cancel"
@@ -2161,14 +2161,6 @@ msgstr "Oggetto visivo"
 msgid "Visual Objects"
 msgstr "Oggetti visivi"
 
-#: source/MRTest/MRTranslationFormatTests.cpp:200
-#: source/MRTest/MRTranslationFormatTests.cpp:206
-#, c++-format
-msgid "Menu"
-msgid_plural "Open {}"
-msgstr[0] ""
-msgstr[1] ""
-
 #: source/MRViewer/ImGuiHelpers.cpp:98
 #, c-format
 msgid "Drag with Shift - faster, %s - slower"
@@ -3158,11 +3150,11 @@ msgstr "MMB"
 msgid "Move Object"
 msgstr "Sposta oggetto"
 
-#: source/MRViewer/MRProgressBar.cpp:231
+#: source/MRViewer/MRProgressBar.cpp:257
 msgid "Canceling..."
 msgstr "Annullamento in corso..."
 
-#: source/MRViewer/MRProgressBar.cpp:235 source/MRViewer/MRProgressBar.cpp:237
+#: source/MRViewer/MRProgressBar.cpp:261 source/MRViewer/MRProgressBar.cpp:263
 msgid "Operation is in progress, please wait..."
 msgstr "Operazione in corso, attendere..."
 
@@ -3605,7 +3597,7 @@ msgid "Degrees, minutes, seconds"
 msgstr "Gradi, minuti, secondi"
 
 #. TRANSLATORS: example string: Open .SVG as Polyline
-#: source/MRViewer/MRViewer.cpp:1426
+#: source/MRViewer/MRViewer.cpp:1427
 #, c++-format
 msgid "{} as {}"
 msgstr "{} come {}"
