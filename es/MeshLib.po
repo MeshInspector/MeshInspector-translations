@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 04:39+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: 2026-06-04 12:17+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -616,51 +616,51 @@ msgstr ""
 "volúmenes)"
 
 #: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:683
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:825
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:840
 msgid "File name is not set"
 msgstr "El nombre del archivo no está establecido"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:789
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:808
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:804
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:823
 msgid "Error saving selected:"
 msgstr "Error al guardar la selección:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:838
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:853
 msgid "Error saving scene:"
 msgstr "Error al guardar la escena:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:873
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:888
 msgid "Scene is empty - nothing to save"
 msgstr "La escena está vacía: nada que guardar"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:907
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:922
 msgid "Width"
 msgstr "Anchura"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:908
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:923
 msgid "Height"
 msgstr "Altura"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:909
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:924
 msgid "Transparent Background"
 msgstr "Fondo transparente"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:910
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:925
 msgid "Hide scene overlays"
 msgstr "Ocultar superposiciones de la escena"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:911
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:926
 #: source/MRViewer/MRScannerSchemaUi.cpp:208
 #: source/MRViewer/MRScannerSchemaUi.cpp:211
 msgid "Capture"
 msgstr "Capturar"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1002
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1029
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1017
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1044
 msgid "Error saving screenshot:"
 msgstr "Error al guardar la captura de pantalla:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1043
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1058
 msgid "This function is not currently supported in web edition"
 msgstr "Esta función no es compatible actualmente con la edición web"
 
@@ -3599,7 +3599,7 @@ msgid "Degrees, minutes, seconds"
 msgstr "Grados, minutos, segundos"
 
 #. TRANSLATORS: example string: Open .SVG as Polyline
-#: source/MRViewer/MRViewer.cpp:1427
+#: source/MRViewer/MRViewer.cpp:1441
 #, c++-format
 msgid "{} as {}"
 msgstr "{} como {}"

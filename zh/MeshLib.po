@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 04:39+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: 2026-04-15 10:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -596,51 +596,51 @@ msgid "Select objects of the same type (e.g. Meshes, Point Clouds or Volumes)"
 msgstr "请选择相同类型的对象(例如网格、点云或体积)"
 
 #: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:683
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:825
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:840
 msgid "File name is not set"
 msgstr "未设置文件名"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:789
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:808
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:804
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:823
 msgid "Error saving selected:"
 msgstr "保存所选项时出错:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:838
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:853
 msgid "Error saving scene:"
 msgstr "保存场景时出错:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:873
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:888
 msgid "Scene is empty - nothing to save"
 msgstr "场景为空 - 无内容可保存"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:907
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:922
 msgid "Width"
 msgstr "宽度"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:908
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:923
 msgid "Height"
 msgstr "高度"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:909
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:924
 msgid "Transparent Background"
 msgstr "透明背景"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:910
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:925
 msgid "Hide scene overlays"
 msgstr "隐藏场景叠加层"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:911
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:926
 #: source/MRViewer/MRScannerSchemaUi.cpp:208
 #: source/MRViewer/MRScannerSchemaUi.cpp:211
 msgid "Capture"
 msgstr "截取"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1002
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1029
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1017
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1044
 msgid "Error saving screenshot:"
 msgstr "保存截图时出错:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1043
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1058
 msgid "This function is not currently supported in web edition"
 msgstr "Web 版本目前不支持此功能"
 
@@ -3479,7 +3479,7 @@ msgid "Degrees, minutes, seconds"
 msgstr "度、分、秒"
 
 #. TRANSLATORS: example string: Open .SVG as Polyline
-#: source/MRViewer/MRViewer.cpp:1427
+#: source/MRViewer/MRViewer.cpp:1441
 #, c++-format
 msgid "{} as {}"
 msgstr "{} 作为 {}"

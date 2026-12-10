@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 04:33+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -568,11 +568,14 @@ msgstr "顶点标签"
 msgid "Neighbor labels"
 msgstr "邻居标签"
 
-msgid "Next / Prev"
-msgstr "下一个 / 上一个"
+msgid "Sym.Next"
+msgstr "对称.下一个"
 
 msgid "Sym"
 msgstr "对称"
+
+msgid "Length"
+msgstr "长度"
 
 msgid "VertId: "
 msgstr "顶点 ID： "
@@ -633,9 +636,6 @@ msgstr "顶点 ID"
 
 msgid "Edge Id"
 msgstr "边 ID"
-
-msgid "Length"
-msgstr "长度"
 
 #, c++-format
 msgid "{} degrees"
@@ -9510,6 +9510,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid 采集设置 (.yml)"
+
+#~ msgid "Next / Prev"
+#~ msgstr "下一个 / 上一个"
 
 #~ msgid ""
 #~ "Selects the surface within this distance from each vertex if that surface "

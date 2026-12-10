@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 04:33+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -574,11 +574,14 @@ msgstr "頂点ラベル"
 msgid "Neighbor labels"
 msgstr "隣接ラベル"
 
-msgid "Next / Prev"
-msgstr "次 / 前"
+msgid "Sym.Next"
+msgstr "対称.次"
 
 msgid "Sym"
 msgstr "対称"
+
+msgid "Length"
+msgstr "長さ"
 
 msgid "VertId: "
 msgstr "頂点ID: "
@@ -639,9 +642,6 @@ msgstr "頂点ID"
 
 msgid "Edge Id"
 msgstr "エッジID"
-
-msgid "Length"
-msgstr "長さ"
 
 #, c++-format
 msgid "{} degrees"
@@ -1082,8 +1082,7 @@ msgid ""
 "Create a lines object with one closed contour of the selected shape in the "
 "XY plane."
 msgstr ""
-"XY平面上に、選択した形状の閉じた輪郭を1つ持つラインオブジェクトを作成しま"
-"す。"
+"XY平面上に、選択した形状の閉じた輪郭を1つ持つラインオブジェクトを作成します。"
 
 msgid "Add Lines"
 msgstr "ラインを追加"
@@ -8721,8 +8720,8 @@ msgid ""
 "A part of the mesh is counted as larger if its area is more than this value "
 "multiplied by the radius squared."
 msgstr ""
-"メッシュの部分は、その面積がこの値に半径の2乗を掛けた値より大きい場合に、よ"
-"り大きな部分とみなされます。"
+"メッシュの部分は、その面積がこの値に半径の2乗を掛けた値より大きい場合に、より"
+"大きな部分とみなされます。"
 
 msgid "Sample Distance"
 msgstr "サンプル距離"
@@ -9918,6 +9917,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zividキャプチャ設定 (.yml)"
+
+#~ msgid "Next / Prev"
+#~ msgstr "次 / 前"
 
 #~ msgid ""
 #~ "Selects the surface within this distance from each vertex if that surface "

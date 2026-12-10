@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 04:39+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -557,10 +557,13 @@ msgstr ""
 msgid "Neighbor labels"
 msgstr ""
 
-msgid "Next / Prev"
+msgid "Sym.Next"
 msgstr ""
 
 msgid "Sym"
+msgstr ""
+
+msgid "Length"
 msgstr ""
 
 msgid "VertId: "
@@ -621,9 +624,6 @@ msgid "Vertex Id"
 msgstr ""
 
 msgid "Edge Id"
-msgstr ""
-
-msgid "Length"
 msgstr ""
 
 #, c++-format
