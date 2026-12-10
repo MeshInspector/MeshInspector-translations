@@ -590,7 +590,7 @@ msgid "Neighbor labels"
 msgstr "Метки соседей"
 
 msgid "Sym.Next"
-msgstr ""
+msgstr "Сим.След."
 
 msgid "Sym"
 msgstr "Сим."

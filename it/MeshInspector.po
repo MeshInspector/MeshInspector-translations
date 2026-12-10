@@ -594,7 +594,7 @@ msgid "Neighbor labels"
 msgstr "Etichette vicini"
 
 msgid "Sym.Next"
-msgstr ""
+msgstr "Sim.Succ."
 
 msgid "Sym"
 msgstr "Sim"

@@ -595,7 +595,7 @@ msgid "Neighbor labels"
 msgstr "Nachbarbeschriftungen"
 
 msgid "Sym.Next"
-msgstr ""
+msgstr "Sym.Nächste"
 
 msgid "Sym"
 msgstr "Sym"

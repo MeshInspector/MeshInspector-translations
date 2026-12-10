@@ -569,7 +569,7 @@ msgid "Neighbor labels"
 msgstr "邻居标签"
 
 msgid "Sym.Next"
-msgstr ""
+msgstr "对称.下一个"
 
 msgid "Sym"
 msgstr "对称"

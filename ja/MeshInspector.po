@@ -575,7 +575,7 @@ msgid "Neighbor labels"
 msgstr "隣接ラベル"
 
 msgid "Sym.Next"
-msgstr ""
+msgstr "対称.次"
 
 msgid "Sym"
 msgstr "対称"

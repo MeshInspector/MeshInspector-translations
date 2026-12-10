@@ -573,7 +573,7 @@ msgid "Neighbor labels"
 msgstr "이웃 레이블"
 
 msgid "Sym.Next"
-msgstr ""
+msgstr "대칭.다음"
 
 msgid "Sym"
 msgstr "대칭"

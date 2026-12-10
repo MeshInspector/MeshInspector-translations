@@ -601,7 +601,7 @@ msgid "Neighbor labels"
 msgstr "Étiquettes de voisins"
 
 msgid "Sym.Next"
-msgstr ""
+msgstr "Sym.Suivant"
 
 msgid "Sym"
 msgstr "Sym"
