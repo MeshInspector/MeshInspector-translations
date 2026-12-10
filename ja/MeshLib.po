@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 04:39+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: 2026-04-15 10:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -618,51 +618,51 @@ msgstr ""
 "同じ種類のオブジェクトを選択してください（例: メッシュ、点群、ボリューム）"
 
 #: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:683
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:825
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:840
 msgid "File name is not set"
 msgstr "ファイル名が設定されていません"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:789
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:808
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:804
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:823
 msgid "Error saving selected:"
 msgstr "選択の保存エラー:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:838
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:853
 msgid "Error saving scene:"
 msgstr "シーンの保存エラー:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:873
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:888
 msgid "Scene is empty - nothing to save"
 msgstr "シーンが空です - 保存するものがありません"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:907
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:922
 msgid "Width"
 msgstr "幅"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:908
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:923
 msgid "Height"
 msgstr "高さ"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:909
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:924
 msgid "Transparent Background"
 msgstr "背景を透明にする"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:910
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:925
 msgid "Hide scene overlays"
 msgstr "シーンのオーバーレイを非表示にする"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:911
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:926
 #: source/MRViewer/MRScannerSchemaUi.cpp:208
 #: source/MRViewer/MRScannerSchemaUi.cpp:211
 msgid "Capture"
 msgstr "キャプチャ"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1002
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1029
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1017
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1044
 msgid "Error saving screenshot:"
 msgstr "スクリーンショットの保存エラー:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1043
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1058
 msgid "This function is not currently supported in web edition"
 msgstr "この機能は現在ウェブ版では対応していません"
 
@@ -3547,7 +3547,7 @@ msgid "Degrees, minutes, seconds"
 msgstr "度、分、秒"
 
 #. TRANSLATORS: example string: Open .SVG as Polyline
-#: source/MRViewer/MRViewer.cpp:1427
+#: source/MRViewer/MRViewer.cpp:1441
 #, c++-format
 msgid "{} as {}"
 msgstr "{}（{}として）"

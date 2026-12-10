@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 04:33+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -593,11 +593,14 @@ msgstr "Etichette vertici"
 msgid "Neighbor labels"
 msgstr "Etichette vicini"
 
-msgid "Next / Prev"
-msgstr "Successivo / Precedente"
+msgid "Sym.Next"
+msgstr ""
 
 msgid "Sym"
 msgstr "Sim"
+
+msgid "Length"
+msgstr "Lunghezza"
 
 msgid "VertId: "
 msgstr "VertId: "
@@ -658,9 +661,6 @@ msgstr "ID vertice"
 
 msgid "Edge Id"
 msgstr "ID spigolo"
-
-msgid "Length"
-msgstr "Lunghezza"
 
 #, c++-format
 msgid "{} degrees"
@@ -9143,10 +9143,10 @@ msgid ""
 "between them, multiplied by the radius. Larger values are faster but can "
 "miss wider narrow parts; 0 checks around every vertex."
 msgstr ""
-"La superficie viene controllata solo attorno ai vertici campionati con questa "
-"distanza tra loro, moltiplicata per il raggio. Valori più grandi sono più "
-"veloci ma possono non rilevare parti strette più ampie; 0 controlla attorno a "
-"ogni vertice."
+"La superficie viene controllata solo attorno ai vertici campionati con "
+"questa distanza tra loro, moltiplicata per il raggio. Valori più grandi sono "
+"più veloci ma possono non rilevare parti strette più ampie; 0 controlla "
+"attorno a ogni vertice."
 
 msgid "Select Narrow Connections"
 msgstr "Seleziona connessioni strette"
@@ -10364,6 +10364,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Impostazioni di acquisizione Zivid (.yml)"
+
+#~ msgid "Next / Prev"
+#~ msgstr "Successivo / Precedente"
 
 #~ msgid ""
 #~ "Selects the surface within this distance from each vertex if that surface "

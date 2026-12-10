@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 04:33+0000\n"
+"POT-Creation-Date: 2026-12-10 04:39+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -590,11 +590,14 @@ msgstr "Etiquetas de vértices"
 msgid "Neighbor labels"
 msgstr "Etiquetas de vecinos"
 
-msgid "Next / Prev"
-msgstr "Siguiente / Anterior"
+msgid "Sym.Next"
+msgstr ""
 
 msgid "Sym"
 msgstr "Sim"
+
+msgid "Length"
+msgstr "Longitud"
 
 msgid "VertId: "
 msgstr "VertId: "
@@ -655,9 +658,6 @@ msgstr "Id de vértice"
 
 msgid "Edge Id"
 msgstr "Id de arista"
-
-msgid "Length"
-msgstr "Longitud"
 
 #, c++-format
 msgid "{} degrees"
@@ -9115,8 +9115,8 @@ msgid ""
 "Selects the surface within this distance from a vertex if it connects larger "
 "parts of the mesh: it wraps around a narrow tunnel or handle."
 msgstr ""
-"Selecciona la superficie dentro de esta distancia desde un vértice si conecta "
-"partes más grandes de la malla: rodea un túnel estrecho o un asa."
+"Selecciona la superficie dentro de esta distancia desde un vértice si "
+"conecta partes más grandes de la malla: rodea un túnel estrecho o un asa."
 
 msgid "Find Between Holes"
 msgstr "Buscar entre agujeros"
@@ -10373,6 +10373,9 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Ajustes de captura de Zivid (.yml)"
+
+#~ msgid "Next / Prev"
+#~ msgstr "Siguiente / Anterior"
 
 #~ msgid ""
 #~ "Selects the surface within this distance from each vertex if that surface "
