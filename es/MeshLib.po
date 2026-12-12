@@ -1104,13 +1104,16 @@ msgstr "Valores predeterminados"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:659
 msgid "Point Size"
-msgstr ""
+msgstr "Tamaño del punto"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:662
 msgid ""
 "Size of points in new point clouds: opened from files or created by tools. "
 "Point size of existing objects is changed in their context menu."
 msgstr ""
+"Tamaño de los puntos en las nuevas nubes de puntos: abiertas desde archivos o "
+"creadas por herramientas. El tamaño de los puntos de los objetos existentes "
+"se cambia en su menú contextual."
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:667
 msgid "Render"

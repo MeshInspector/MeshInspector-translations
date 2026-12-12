@@ -1099,13 +1099,16 @@ msgstr "デフォルト"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:659
 msgid "Point Size"
-msgstr ""
+msgstr "ポイントサイズ"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:662
 msgid ""
 "Size of points in new point clouds: opened from files or created by tools. "
 "Point size of existing objects is changed in their context menu."
 msgstr ""
+"新しい点群（ファイルから開いたもの、またはツールで作成したもの）のポイントサ"
+"イズ。既存のオブジェクトのポイントサイズは、そのコンテキストメニューで変更し"
+"ます。"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:667
 msgid "Render"
