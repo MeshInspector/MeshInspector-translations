@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-12 04:37+0000\n"
 "PO-Revision-Date: 2026-06-04 12:17+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -432,7 +432,7 @@ msgid "Parameters"
 msgstr "Parámetros"
 
 #: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:939
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1092
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1102
 #: source/MRViewer/ImGuiMenu.cpp:982 source/MRViewer/MRRibbonMenu.cpp:2118
 msgid "Reset"
 msgstr "Restablecer"
@@ -546,7 +546,7 @@ msgid "Theme with name {} already exists, override it?"
 msgstr "Ya existe un tema con el nombre {}, ¿sobrescribirlo?"
 
 #: source/MRCommonPlugins/ViewerButtons/MRAddCustomTheme.cpp:130
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1098
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1108
 #: source/MRViewer/ImGuiMenu.cpp:1031 source/MRViewer/ImGuiMenu.cpp:1130
 #: source/MRViewer/MRProgressBar.cpp:248
 #: source/MRViewer/MRUISaveChangesPopup.cpp:91
@@ -763,12 +763,12 @@ msgid "3D View"
 msgstr "Vista 3D"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:56
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:784
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:794
 msgid "Units"
 msgstr "Unidades"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:57
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1413
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1423
 msgid "MCP"
 msgstr "MCP"
 
@@ -1102,29 +1102,42 @@ msgstr "Radio del área bajo el cursor para seleccionar objetos en la escena."
 msgid "Defaults"
 msgstr "Valores predeterminados"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:657
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:659
+msgid "Point Size"
+msgstr "Tamaño del punto"
+
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:662
+msgid ""
+"Size of points in new point clouds: opened from files or created by tools. "
+"Point size of existing objects is changed in their context menu."
+msgstr ""
+"Tamaño de los puntos en las nuevas nubes de puntos: abiertas desde archivos o "
+"creadas por herramientas. El tamaño de los puntos de los objetos existentes "
+"se cambia en su menú contextual."
+
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:667
 msgid "Render"
 msgstr "Renderizar"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:670
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:680
 msgid "Common"
 msgstr "Común"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:676
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:686
 msgid "Leading zero"
 msgstr "Cero a la izquierda"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:678
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:688
 msgid "If disabled, remove the lone zeroes before the decimal point."
 msgstr ""
 "Si está desactivado, se eliminan los ceros aislados antes del separador "
 "decimal."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:690
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:700
 msgid "Thousands Separator"
 msgstr "Separador de miles"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:692
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:702
 msgid ""
 "A symbol used to separate groups of thousands in large numbers to make them "
 "easier to read."
@@ -1132,29 +1145,29 @@ msgstr ""
 "Símbolo utilizado para separar los grupos de miles en los números grandes "
 "para hacerlos más legibles."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:699
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1237
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:709
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1247
 #: source/MRViewer/MRMouse.h:32
 msgid "None"
 msgstr "Ninguno"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:701
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:711
 msgid "Space"
 msgstr "Espacio"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:714
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:724
 msgid "Linear"
 msgstr "Lineal"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:734
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:744
 msgid "No Units"
 msgstr "Sin unidades"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:735
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:745
 msgid "UI Units"
 msgstr "Unidades de la interfaz"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:743
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:753
 msgid ""
 "It selects length units to be show in the user interface. If model units are "
 "different, then stored values will be automatically converted when shown in "
@@ -1164,15 +1177,15 @@ msgstr ""
 "usuario. Si las unidades del modelo son distintas, los valores almacenados "
 "se convierten automáticamente al mostrarse en la interfaz."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:746
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:756
 msgid "Same as UI Units"
 msgstr "Igual que las unidades de la interfaz"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:747
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:757
 msgid "Model Units"
 msgstr "Unidades del modelo"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:755
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:765
 msgid ""
 "It selects length units of model's actual values (e.g. coordinates of points "
 "stored in memory). And it affects on importing and exporting of data."
@@ -1181,29 +1194,29 @@ msgstr ""
 "ejemplo, las coordenadas de puntos en memoria). Afecta a la importación y "
 "exportación de datos."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:759
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:796
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:814
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:769
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:806
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:824
 msgid "Precision"
 msgstr "Precisión"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:761
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:771
 msgid ""
 "The number of digits to be shown after decimal point for length measurements."
 msgstr ""
 "Número de dígitos a mostrar tras el separador decimal para las medidas de "
 "longitud."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:769
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:779
 msgid "Angular"
 msgstr "Angular"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:787
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:797
 msgid "It selects angular units to be show in the user interface."
 msgstr ""
 "Selecciona las unidades angulares que se muestran en la interfaz de usuario."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:798
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:808
 msgid ""
 "The number of digits to be shown after decimal point for angular "
 "measurements."
@@ -1211,11 +1224,11 @@ msgstr ""
 "Número de dígitos a mostrar tras el separador decimal para las medidas "
 "angulares."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:807
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:817
 msgid "Scale and Ratios"
 msgstr "Escala y ratios"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:816
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:826
 msgid ""
 "The number of digits to be shown after decimal point for dimensionless "
 "measurements."
@@ -1223,55 +1236,55 @@ msgstr ""
 "Número de dígitos a mostrar tras el separador decimal para las medidas "
 "adimensionales."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:826
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:836
 msgid "Reset Unit Settings"
 msgstr "Restablecer ajustes de unidades"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:828
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:838
 msgid "Set all settings here to their default values."
 msgstr "Restablece todos los ajustes aquí a sus valores predeterminados."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:842
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:852
 msgid "Visuals"
 msgstr "Visualización"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:845
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:855
 msgid "Surface opacity"
 msgstr "Opacidad de la superficie"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:849
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:859
 #: source/MRViewer/ImGuiMenu.cpp:2089 source/MRViewer/ImGuiMenu.cpp:2160
 #: source/MRViewer/ImGuiMenu.cpp:2286 source/MRViewer/ImGuiMenu.cpp:2297
 msgid "Point size"
 msgstr "Tamaño del punto"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:853
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:863
 msgid "Point size (subfeatures)"
 msgstr "Tamaño del punto (subcaracterísticas)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:857
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:867
 #: source/MRViewer/ImGuiMenu.cpp:2163 source/MRViewer/ImGuiMenu.cpp:2279
 msgid "Line width"
 msgstr "Anchura de línea"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:861
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:871
 msgid "Line width (subfeatures)"
 msgstr "Anchura de línea (subcaracterísticas)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:886
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:896
 msgid "Alpha Sort"
 msgstr "Ordenación alfa"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:894
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:899
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:904
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:909
 msgid "Depth Peeling Passes"
 msgstr "Pasadas de depth peeling"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:910
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:920
 msgid "Multisample anti-aliasing (MSAA):"
 msgstr "Antialiasing multimuestra (MSAA):"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:911
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:921
 msgid ""
 "The number of samples per pixel: more samples - better render quality but "
 "worse performance."
@@ -1279,98 +1292,98 @@ msgstr ""
 "Número de muestras por píxel: más muestras – mejor calidad de renderizado "
 "pero peor rendimiento."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:921
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:931
 msgid "Off"
 msgstr "Desactivado"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:940
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:950
 msgid "GPU multisampling settings override application value."
 msgstr ""
 "Los ajustes de multisampling de la GPU sobrescriben el valor de la "
 "aplicación."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:942
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:952
 msgid "Application requires restart to apply this change"
 msgstr "La aplicación debe reiniciarse para aplicar este cambio"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:954
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:964
 msgid "Shadows"
 msgstr "Sombras"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:962
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:972
 msgid "Enabled"
 msgstr "Activado"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:972
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:982
 msgid "Shadow Color"
 msgstr "Color de la sombra"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:982
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:992
 #: source/MRViewer/ImGuiHelpers.cpp:1593
 msgid "Shift"
 msgstr "Desplazamiento"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:983
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:993
 msgid "X = shift to the left, Y = shift upwards"
 msgstr "X = desplazamiento a la izquierda, Y = desplazamiento hacia arriba"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:984
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:994
 msgid "Blur Radius"
 msgstr "Radio de desenfoque"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:985
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:995
 msgid "Quality"
 msgstr "Calidad"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:988
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:998
 msgid "Blur texture downscaling coefficient"
 msgstr "Coeficiente de reducción de la textura de desenfoque"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1019
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1029
 msgid "Language"
 msgstr "Idioma"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1039
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1049
 msgid "Color Theme"
 msgstr "Tema de colores"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1059
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1069
 msgid "This theme is not valid."
 msgstr "Este tema no es válido."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1066
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1076
 msgid "Add"
 msgstr "Añadir"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1078
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1088
 msgid "Settings reset"
 msgstr "Restablecimiento de ajustes"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1082
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1092
 msgid "Reset all application settings?"
 msgstr "¿Restablecer todos los ajustes de la aplicación?"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1110
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1120
 msgid "Auto Detect"
 msgstr "Detección automática"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1110
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1120
 msgid "Smooth"
 msgstr "Suave"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1110
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1120
 msgid "Flat"
 msgstr "Plano"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1114
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1124
 msgid "Shading Mode"
 msgstr "Modo de sombreado"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1114
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1124
 msgid "Default Shading Mode"
 msgstr "Modo de sombreado predeterminado"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1116
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1126
 msgid ""
 "Shading mode for mesh objects imported from files\n"
 "Detection depends on source format and mesh shape\n"
@@ -1380,63 +1393,63 @@ msgstr ""
 "La detección depende del formato origen y de la forma de la malla\n"
 "Este ajuste afecta también a algunas herramientas"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1128
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1138
 msgid "Orthographic"
 msgstr "Ortográfica"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1128
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1138
 msgid "Perspective"
 msgstr "Perspectiva"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1131
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1141
 msgid "Projection Mode"
 msgstr "Modo de proyección"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1159
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1169
 msgid "Background Color"
 msgstr "Color de fondo"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1175
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1185
 msgid "Mouse"
 msgstr "Ratón"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1179
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1189
 msgid "Zoom Gain"
 msgstr "Ganancia de zoom"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1181
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1191
 msgid "Sensitivity for mouse wheel rotation affecting the speed of zooming."
 msgstr "Sensibilidad de la rueda del ratón que afecta a la velocidad del zoom."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1186
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1196
 msgid "Invert Zoom"
 msgstr "Invertir zoom"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1188
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1198
 msgid "Reverses the mouse wheel zoom direction."
 msgstr "Invierte la dirección del zoom de la rueda del ratón."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1200
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1210
 msgid "Middle Button (as in Blender, 3ds Max)"
 msgstr "Botón central (como en Blender, 3ds Max)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1201
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1211
 msgid "Left Button (as in MeshLab, Metashape)"
 msgstr "Botón izquierdo (como en MeshLab, Metashape)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1202
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1212
 msgid "Right Button (as in Rhino)"
 msgstr "Botón derecho (como en Rhino)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1221
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1231
 msgid "Rotate With"
 msgstr "Girar con"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1221
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1231
 msgid "Custom"
 msgstr "Personalizado"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1228
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1238
 msgid ""
 "Mouse buttons for rotating, moving and rolling the camera, as in other 3D "
 "programs. Each control can also be changed below."
@@ -1444,11 +1457,11 @@ msgstr ""
 "Botones del ratón para girar, mover y alabear la cámara, como en otros "
 "programas 3D. Cada control también puede cambiarse más abajo."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1286
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1296
 msgid "Set other"
 msgstr "Establecer otros"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1291
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1301
 msgid ""
 "Click here with preferred mouse button \n"
 "with/without modifier"
@@ -1456,32 +1469,32 @@ msgstr ""
 "Haga clic aquí con el botón del ratón preferido \n"
 "con/sin modificador"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1328
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1338
 #, c-format
 msgid "Camera controls can also be used with %s"
 msgstr "Los controles de cámara también pueden usarse con %s"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1335
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1345
 msgid "Spacemouse"
 msgstr "Spacemouse"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1347
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1357
 msgid "Inverse"
 msgstr "Inverso"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1355
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1365
 msgid "Translation Sensitivity"
 msgstr "Sensibilidad de traslación"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1367
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1377
 msgid "Rotation Sensitivity"
 msgstr "Sensibilidad de rotación"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1376
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1386
 msgid "Suppress Zoom by Mouse Scroll"
 msgstr "Suprimir zoom con la rueda del ratón"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1377
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1387
 msgid ""
 "This mode is recommended if you have 3Dconnexion driver installed, which "
 "sends fake mouse scroll events resulting in double reaction on SpaceMouse "
@@ -1491,92 +1504,92 @@ msgstr ""
 "envía eventos falsos de rueda del ratón provocando una doble reacción al "
 "movimiento del SpaceMouse y tembleque de la cámara."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1387
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1397
 msgid "Touchpad"
 msgstr "Panel táctil"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1389
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1399
 msgid "Swipe Rotates Camera"
 msgstr "El deslizamiento rota la cámara"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1389
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1399
 msgid "Swipe Moves Camera"
 msgstr "El deslizamiento mueve la cámara"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1389
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1399
 msgid "Swipe Does Nothing"
 msgstr "El deslizamiento no hace nada"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1394
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1404
 msgid "Enable Touchpad Gestures"
 msgstr "Habilitar gestos del panel táctil"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1396
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1406
 msgid "Ignore Kinetic Movements"
 msgstr "Ignorar movimientos cinéticos"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1398
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1408
 msgid "Allow System to Interrupt Gestures"
 msgstr "Permitir que el sistema interrumpa gestos"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1403
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1413
 msgid "Swipe Mode"
 msgstr "Modo de deslizamiento"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1418
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1428
 msgid "Enable in This Session"
 msgstr "Habilitar en esta sesión"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1422
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1432
 msgid "Enable by Default"
 msgstr "Habilitar por defecto"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1428
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1434
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1438
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1444
 msgid "Port"
 msgstr "Puerto"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1429
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1439
 msgid "Port forced by -mcpPort command-line flag"
 msgstr "Puerto forzado por la opción de línea de comandos -mcpPort"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1444
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1454
 msgid "MRU Inner Formats"
 msgstr "Formatos internos MRU"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1450
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1460
 msgid ""
 "Slowest, high memory consumption, but best compression (typically) format"
 msgstr ""
 "Formato más lento, con alto consumo de memoria, pero (típicamente) con la "
 "mejor compresión"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1451
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1461
 msgid "Fast and still relatively small format"
 msgstr "Formato rápido y aún relativamente compacto"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1452
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1462
 msgid "Largest by size, but fastest to load / save and without any losses"
 msgstr ""
 "El más grande en tamaño, pero el más rápido al cargar/guardar y sin pérdidas"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1454
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1464
 msgid "Fast and efficient format for sparse data"
 msgstr "Formato rápido y eficiente para datos dispersos"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1455
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1465
 msgid "Simplest but high disk space consumption format"
 msgstr "Formato más sencillo pero con alto consumo de espacio en disco"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1480
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1490
 msgid "Mesh Format"
 msgstr "Formato de malla"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1498
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1508
 msgid "Points Format"
 msgstr "Formato de puntos"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1513
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1523
 msgid "Voxels Format"
 msgstr "Formato de vóxeles"
 

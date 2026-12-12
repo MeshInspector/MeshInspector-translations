@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-12 04:37+0000\n"
 "PO-Revision-Date: 2026-04-15 10:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -428,7 +428,7 @@ msgid "Parameters"
 msgstr "매개변수"
 
 #: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:939
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1092
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1102
 #: source/MRViewer/ImGuiMenu.cpp:982 source/MRViewer/MRRibbonMenu.cpp:2118
 msgid "Reset"
 msgstr "재설정"
@@ -541,7 +541,7 @@ msgid "Theme with name {} already exists, override it?"
 msgstr "{} 이라는 이름의 테마가 이미 존재합니다. 덮어쓰시겠습니까?"
 
 #: source/MRCommonPlugins/ViewerButtons/MRAddCustomTheme.cpp:130
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1098
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1108
 #: source/MRViewer/ImGuiMenu.cpp:1031 source/MRViewer/ImGuiMenu.cpp:1130
 #: source/MRViewer/MRProgressBar.cpp:248
 #: source/MRViewer/MRUISaveChangesPopup.cpp:91
@@ -754,12 +754,12 @@ msgid "3D View"
 msgstr "3D 뷰"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:56
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:784
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:794
 msgid "Units"
 msgstr "단위"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:57
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1413
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1423
 msgid "MCP"
 msgstr "MCP"
 
@@ -1082,56 +1082,68 @@ msgstr "장면에서 객체를 선택하기 위한 커서 아래 영역의 반�
 msgid "Defaults"
 msgstr "기본값"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:657
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:659
+msgid "Point Size"
+msgstr "포인트 크기"
+
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:662
+msgid ""
+"Size of points in new point clouds: opened from files or created by tools. "
+"Point size of existing objects is changed in their context menu."
+msgstr ""
+"새 포인트 클라우드(파일에서 열거나 도구로 생성한 것)의 포인트 크기입니다. 기"
+"존 객체의 포인트 크기는 해당 객체의 컨텍스트 메뉴에서 변경합니다."
+
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:667
 msgid "Render"
 msgstr "렌더링"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:670
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:680
 msgid "Common"
 msgstr "공통"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:676
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:686
 msgid "Leading zero"
 msgstr "선행 0"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:678
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:688
 msgid "If disabled, remove the lone zeroes before the decimal point."
 msgstr "비활성화하면 소수점 앞의 단독 0을 제거합니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:690
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:700
 msgid "Thousands Separator"
 msgstr "천 단위 구분 기호"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:692
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:702
 msgid ""
 "A symbol used to separate groups of thousands in large numbers to make them "
 "easier to read."
 msgstr ""
 "큰 숫자에서 천 단위 묶음을 구분하여 읽기 쉽게 하는 데 사용되는 기호입니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:699
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1237
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:709
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1247
 #: source/MRViewer/MRMouse.h:32
 msgid "None"
 msgstr "없음"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:701
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:711
 msgid "Space"
 msgstr "공백"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:714
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:724
 msgid "Linear"
 msgstr "선형"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:734
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:744
 msgid "No Units"
 msgstr "단위 없음"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:735
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:745
 msgid "UI Units"
 msgstr "UI 단위"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:743
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:753
 msgid ""
 "It selects length units to be show in the user interface. If model units are "
 "different, then stored values will be automatically converted when shown in "
@@ -1140,15 +1152,15 @@ msgstr ""
 "사용자 인터페이스에 표시할 길이 단위를 선택합니다. 모델 단위가 다른 경우 저장"
 "된 값이 UI에 표시될 때 자동으로 변환됩니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:746
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:756
 msgid "Same as UI Units"
 msgstr "UI 단위와 동일"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:747
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:757
 msgid "Model Units"
 msgstr "모델 단위"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:755
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:765
 msgid ""
 "It selects length units of model's actual values (e.g. coordinates of points "
 "stored in memory). And it affects on importing and exporting of data."
@@ -1156,186 +1168,186 @@ msgstr ""
 "모델의 실제 값(예: 메모리에 저장된 점 좌표)의 길이 단위를 선택합니다. 데이터 "
 "가져오기와 내보내기에 영향을 줍니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:759
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:796
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:814
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:769
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:806
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:824
 msgid "Precision"
 msgstr "정밀도"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:761
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:771
 msgid ""
 "The number of digits to be shown after decimal point for length measurements."
 msgstr "길이 측정에서 소수점 이하에 표시할 자릿수입니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:769
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:779
 msgid "Angular"
 msgstr "각도"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:787
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:797
 msgid "It selects angular units to be show in the user interface."
 msgstr "사용자 인터페이스에 표시할 각도 단위를 선택합니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:798
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:808
 msgid ""
 "The number of digits to be shown after decimal point for angular "
 "measurements."
 msgstr "각도 측정에서 소수점 이하에 표시할 자릿수입니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:807
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:817
 msgid "Scale and Ratios"
 msgstr "스케일 및 비율"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:816
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:826
 msgid ""
 "The number of digits to be shown after decimal point for dimensionless "
 "measurements."
 msgstr "무차원 측정에서 소수점 이하에 표시할 자릿수입니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:826
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:836
 msgid "Reset Unit Settings"
 msgstr "단위 설정 재설정"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:828
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:838
 msgid "Set all settings here to their default values."
 msgstr "여기 있는 모든 설정을 기본값으로 설정합니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:842
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:852
 msgid "Visuals"
 msgstr "시각 요소"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:845
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:855
 msgid "Surface opacity"
 msgstr "표면 불투명도"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:849
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:859
 #: source/MRViewer/ImGuiMenu.cpp:2089 source/MRViewer/ImGuiMenu.cpp:2160
 #: source/MRViewer/ImGuiMenu.cpp:2286 source/MRViewer/ImGuiMenu.cpp:2297
 msgid "Point size"
 msgstr "포인트 크기"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:853
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:863
 msgid "Point size (subfeatures)"
 msgstr "포인트 크기 (서브 피처)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:857
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:867
 #: source/MRViewer/ImGuiMenu.cpp:2163 source/MRViewer/ImGuiMenu.cpp:2279
 msgid "Line width"
 msgstr "선 두께"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:861
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:871
 msgid "Line width (subfeatures)"
 msgstr "선 두께 (서브 피처)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:886
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:896
 msgid "Alpha Sort"
 msgstr "알파 정렬"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:894
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:899
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:904
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:909
 msgid "Depth Peeling Passes"
 msgstr "깊이 박리 패스 수"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:910
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:920
 msgid "Multisample anti-aliasing (MSAA):"
 msgstr "다중 샘플 안티앨리어싱(MSAA):"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:911
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:921
 msgid ""
 "The number of samples per pixel: more samples - better render quality but "
 "worse performance."
 msgstr ""
 "픽셀당 샘플 수: 샘플이 많을수록 - 렌더링 품질이 좋지만 성능은 떨어집니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:921
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:931
 msgid "Off"
 msgstr "꺼짐"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:940
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:950
 msgid "GPU multisampling settings override application value."
 msgstr "GPU 다중 샘플링 설정이 애플리케이션 값을 무시합니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:942
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:952
 msgid "Application requires restart to apply this change"
 msgstr "이 변경 사항을 적용하려면 애플리케이션을 다시 시작해야 합니다"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:954
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:964
 msgid "Shadows"
 msgstr "그림자"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:962
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:972
 msgid "Enabled"
 msgstr "활성화됨"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:972
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:982
 msgid "Shadow Color"
 msgstr "그림자 색상"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:982
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:992
 #: source/MRViewer/ImGuiHelpers.cpp:1593
 msgid "Shift"
 msgstr "이동"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:983
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:993
 msgid "X = shift to the left, Y = shift upwards"
 msgstr "X = 왼쪽 이동, Y = 위쪽 이동"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:984
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:994
 msgid "Blur Radius"
 msgstr "블러 반지름"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:985
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:995
 msgid "Quality"
 msgstr "품질"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:988
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:998
 msgid "Blur texture downscaling coefficient"
 msgstr "블러 텍스처 축소 계수"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1019
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1029
 msgid "Language"
 msgstr "언어"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1039
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1049
 msgid "Color Theme"
 msgstr "색상 테마"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1059
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1069
 msgid "This theme is not valid."
 msgstr "이 테마는 유효하지 않습니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1066
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1076
 msgid "Add"
 msgstr "추가"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1078
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1088
 msgid "Settings reset"
 msgstr "설정 재설정"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1082
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1092
 msgid "Reset all application settings?"
 msgstr "모든 애플리케이션 설정을 재설정할까요?"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1110
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1120
 msgid "Auto Detect"
 msgstr "자동 감지"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1110
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1120
 msgid "Smooth"
 msgstr "부드러움"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1110
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1120
 msgid "Flat"
 msgstr "평면"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1114
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1124
 msgid "Shading Mode"
 msgstr "음영 모드"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1114
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1124
 msgid "Default Shading Mode"
 msgstr "기본 음영 모드"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1116
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1126
 msgid ""
 "Shading mode for mesh objects imported from files\n"
 "Detection depends on source format and mesh shape\n"
@@ -1345,63 +1357,63 @@ msgstr ""
 "감지는 원본 형식과 메시 형태에 따라 다릅니다\n"
 "이 설정은 일부 도구에도 영향을 미칩니다"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1128
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1138
 msgid "Orthographic"
 msgstr "직교"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1128
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1138
 msgid "Perspective"
 msgstr "원근"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1131
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1141
 msgid "Projection Mode"
 msgstr "투영 모드"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1159
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1169
 msgid "Background Color"
 msgstr "배경 색상"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1175
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1185
 msgid "Mouse"
 msgstr "마우스"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1179
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1189
 msgid "Zoom Gain"
 msgstr "확대 배수"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1181
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1191
 msgid "Sensitivity for mouse wheel rotation affecting the speed of zooming."
 msgstr "확대/축소 속도에 영향을 미치는 마우스 휠 회전의 감도입니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1186
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1196
 msgid "Invert Zoom"
 msgstr "확대/축소 반전"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1188
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1198
 msgid "Reverses the mouse wheel zoom direction."
 msgstr "마우스 휠 확대/축소 방향을 반전합니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1200
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1210
 msgid "Middle Button (as in Blender, 3ds Max)"
 msgstr "가운데 버튼 (Blender, 3ds Max 방식)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1201
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1211
 msgid "Left Button (as in MeshLab, Metashape)"
 msgstr "왼쪽 버튼 (MeshLab, Metashape 방식)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1202
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1212
 msgid "Right Button (as in Rhino)"
 msgstr "오른쪽 버튼 (Rhino 방식)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1221
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1231
 msgid "Rotate With"
 msgstr "회전 사용"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1221
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1231
 msgid "Custom"
 msgstr "사용자 지정"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1228
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1238
 msgid ""
 "Mouse buttons for rotating, moving and rolling the camera, as in other 3D "
 "programs. Each control can also be changed below."
@@ -1409,11 +1421,11 @@ msgstr ""
 "다른 3D 프로그램과 같이 카메라 회전, 이동 및 롤에 사용할 마우스 버튼입니다. "
 "각 컨트롤은 아래에서 변경할 수도 있습니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1286
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1296
 msgid "Set other"
 msgstr "기타 설정"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1291
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1301
 msgid ""
 "Click here with preferred mouse button \n"
 "with/without modifier"
@@ -1421,32 +1433,32 @@ msgstr ""
 "원하는 마우스 버튼으로 여기를 클릭하세요 \n"
 "수정자 키 사용 여부에 관계없이"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1328
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1338
 #, c-format
 msgid "Camera controls can also be used with %s"
 msgstr "%s 와(과) 함께 카메라 컨트롤도 사용할 수 있습니다"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1335
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1345
 msgid "Spacemouse"
 msgstr "Spacemouse"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1347
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1357
 msgid "Inverse"
 msgstr "반전"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1355
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1365
 msgid "Translation Sensitivity"
 msgstr "이동 감도"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1367
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1377
 msgid "Rotation Sensitivity"
 msgstr "회전 감도"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1376
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1386
 msgid "Suppress Zoom by Mouse Scroll"
 msgstr "마우스 스크롤에 의한 확대/축소 억제"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1377
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1387
 msgid ""
 "This mode is recommended if you have 3Dconnexion driver installed, which "
 "sends fake mouse scroll events resulting in double reaction on SpaceMouse "
@@ -1456,90 +1468,90 @@ msgstr ""
 "SpaceMouse 동작에 이중 반응이 일어나고 카메라가 흔들릴 수 있으므로 이 모드를 "
 "권장합니다."
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1387
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1397
 msgid "Touchpad"
 msgstr "터치패드"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1389
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1399
 msgid "Swipe Rotates Camera"
 msgstr "스와이프로 카메라 회전"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1389
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1399
 msgid "Swipe Moves Camera"
 msgstr "스와이프로 카메라 이동"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1389
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1399
 msgid "Swipe Does Nothing"
 msgstr "스와이프 시 동작 없음"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1394
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1404
 msgid "Enable Touchpad Gestures"
 msgstr "터치패드 제스처 활성화"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1396
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1406
 msgid "Ignore Kinetic Movements"
 msgstr "관성 동작 무시"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1398
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1408
 msgid "Allow System to Interrupt Gestures"
 msgstr "시스템이 제스처를 중단하도록 허용"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1403
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1413
 msgid "Swipe Mode"
 msgstr "스와이프 모드"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1418
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1428
 msgid "Enable in This Session"
 msgstr "이 세션에서 활성화"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1422
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1432
 msgid "Enable by Default"
 msgstr "기본적으로 활성화"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1428
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1434
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1438
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1444
 msgid "Port"
 msgstr "포트"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1429
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1439
 msgid "Port forced by -mcpPort command-line flag"
 msgstr "-mcpPort 명령줄 플래그로 강제된 포트"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1444
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1454
 msgid "MRU Inner Formats"
 msgstr "MRU 내부 형식"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1450
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1460
 msgid ""
 "Slowest, high memory consumption, but best compression (typically) format"
 msgstr ""
 "가장 느리고 메모리를 많이 사용하지만 (일반적으로) 압축률이 가장 좋은 형식"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1451
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1461
 msgid "Fast and still relatively small format"
 msgstr "빠르면서도 비교적 작은 크기의 형식"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1452
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1462
 msgid "Largest by size, but fastest to load / save and without any losses"
 msgstr "크기가 가장 크지만 불러오기/저장이 가장 빠르고 손실이 없습니다"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1454
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1464
 msgid "Fast and efficient format for sparse data"
 msgstr "희소 데이터에 빠르고 효율적인 형식"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1455
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1465
 msgid "Simplest but high disk space consumption format"
 msgstr "가장 간단하지만 디스크 공간을 많이 사용하는 형식"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1480
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1490
 msgid "Mesh Format"
 msgstr "메시 형식"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1498
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1508
 msgid "Points Format"
 msgstr "포인트 형식"
 
-#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1513
+#: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1523
 msgid "Voxels Format"
 msgstr "복셀 형식"
 
