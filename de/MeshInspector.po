@@ -1900,7 +1900,7 @@ msgstr ""
 "seine Position behält"
 
 msgid "Edge Flips"
-msgstr "Kantenumkehrungen"
+msgstr "Kantenumkehr"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "

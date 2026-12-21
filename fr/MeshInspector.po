@@ -1905,7 +1905,7 @@ msgstr ""
 "l'arête est effondrée sur l'un de ses sommets, qui conserve sa position"
 
 msgid "Edge Flips"
-msgstr "Retournements d'arêtes"
+msgstr "Retourner arêtes"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "

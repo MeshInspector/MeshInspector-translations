@@ -1895,7 +1895,7 @@ msgstr ""
 "arista se colapsa en uno de sus vértices, que mantiene su posición"
 
 msgid "Edge Flips"
-msgstr "Inversiones de aristas"
+msgstr "Invertir aristas"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
@@ -1905,7 +1905,7 @@ msgstr ""
 "Delaunay de la malla"
 
 msgid "Max Angle"
-msgstr "Ángulo máximo"
+msgstr "Ángulo máx."
 
 msgid ""
 "Edge flip is allowed if it changes dihedral angle no more than on this value"

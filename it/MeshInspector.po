@@ -1900,7 +1900,7 @@ msgstr ""
 "mantiene la sua posizione"
 
 msgid "Edge Flips"
-msgstr "Inversioni degli spigoli"
+msgstr "Inverti spigoli"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
@@ -1910,7 +1910,7 @@ msgstr ""
 "Delaunay della mesh"
 
 msgid "Max Angle"
-msgstr "Angolo massimo"
+msgstr "Angolo max"
 
 msgid ""
 "Edge flip is allowed if it changes dihedral angle no more than on this value"

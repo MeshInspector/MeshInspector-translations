@@ -1886,7 +1886,7 @@ msgstr ""
 "ребро схлопывается в одну из своих вершин, сохраняя её позицию"
 
 msgid "Edge Flips"
-msgstr "Перевороты рёбер"
+msgstr "Переворот рёбер"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
@@ -1896,7 +1896,7 @@ msgstr ""
 "качества меша по критерию Делоне"
 
 msgid "Max Angle"
-msgstr "Максимальный угол"
+msgstr "Макс. угол"
 
 msgid ""
 "Edge flip is allowed if it changes dihedral angle no more than on this value"

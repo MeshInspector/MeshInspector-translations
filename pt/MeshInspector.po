@@ -1890,7 +1890,7 @@ msgstr ""
 "posição"
 
 msgid "Edge Flips"
-msgstr "Inversões de Arestas"
+msgstr "Inverter Arestas"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
@@ -1900,7 +1900,7 @@ msgstr ""
 "Delaunay da malha"
 
 msgid "Max Angle"
-msgstr "Ângulo Máximo"
+msgstr "Ângulo Máx."
 
 msgid ""
 "Edge flip is allowed if it changes dihedral angle no more than on this value"
