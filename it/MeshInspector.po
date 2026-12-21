@@ -1900,12 +1900,14 @@ msgstr ""
 "mantiene la sua posizione"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "Inversioni degli spigoli"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"Se invertire gli spigoli oltre a collassarli per migliorare la qualità di "
+"Delaunay della mesh"
 
 msgid "Max Angle"
 msgstr "Angolo massimo"
@@ -1951,7 +1953,7 @@ msgstr ""
 "Se selezionare algoritmi paralleli (più veloci) o sequenziali (più precisi)"
 
 msgid "Parts"
-msgstr ""
+msgstr "Parti"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""

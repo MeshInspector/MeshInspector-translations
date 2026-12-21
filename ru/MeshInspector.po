@@ -1886,12 +1886,14 @@ msgstr ""
 "ребро схлопывается в одну из своих вершин, сохраняя её позицию"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "Перевороты рёбер"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"Переворачивать ли рёбра в дополнение к их схлопыванию для улучшения "
+"качества меша по критерию Делоне"
 
 msgid "Max Angle"
 msgstr "Максимальный угол"
@@ -1936,7 +1938,7 @@ msgstr ""
 "Выбор между параллельным (быстрее) и последовательным (точнее) алгоритмами"
 
 msgid "Parts"
-msgstr ""
+msgstr "Части"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""

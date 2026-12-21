@@ -1900,12 +1900,14 @@ msgstr ""
 "seine Position behält"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "Kantenumkehrungen"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"Ob Kanten zusätzlich zum Kollabieren umgekehrt werden, um die Delaunay-"
+"Qualität des Meshes zu verbessern"
 
 msgid "Max Angle"
 msgstr "Max. Winkel"
@@ -1952,7 +1954,7 @@ msgstr ""
 "ausgewählt werden"
 
 msgid "Parts"
-msgstr ""
+msgstr "Teile"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""

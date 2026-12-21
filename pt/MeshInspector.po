@@ -1890,12 +1890,14 @@ msgstr ""
 "posição"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "Inversões de Arestas"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"Se deve inverter arestas além de colapsá-las para melhorar a qualidade de "
+"Delaunay da malha"
 
 msgid "Max Angle"
 msgstr "Ângulo Máximo"
@@ -1942,7 +1944,7 @@ msgstr ""
 "precisos)"
 
 msgid "Parts"
-msgstr ""
+msgstr "Partes"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""

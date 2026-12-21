@@ -1905,12 +1905,14 @@ msgstr ""
 "l'arête est effondrée sur l'un de ses sommets, qui conserve sa position"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "Retournements d'arêtes"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"Indique s'il faut retourner les arêtes en plus de les effondrer afin "
+"d'améliorer la qualité de Delaunay du maillage"
 
 msgid "Max Angle"
 msgstr "Angle max"
@@ -1957,7 +1959,7 @@ msgstr ""
 "séquentiels (plus précis)"
 
 msgid "Parts"
-msgstr ""
+msgstr "Parties"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""

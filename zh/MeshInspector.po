@@ -1830,12 +1830,12 @@ msgstr ""
 "中，则将边折叠到其中一个顶点上，该顶点保持其位置"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "边翻转"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
-msgstr ""
+msgstr "是否在折叠边的同时翻转边，以提高网格的 Delaunay 质量"
 
 msgid "Max Angle"
 msgstr "最大角度"
@@ -1874,7 +1874,7 @@ msgid ""
 msgstr "选择并行（更快）还是顺序（更精确）算法"
 
 msgid "Parts"
-msgstr ""
+msgstr "部分数"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr "要将网格拆分为多少部分以并行处理"

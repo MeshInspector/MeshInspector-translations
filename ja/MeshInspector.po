@@ -1851,12 +1851,14 @@ msgstr ""
 "されます"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "エッジの反転"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"メッシュのドロネー品質を向上させるため、エッジの折り畳みに加えてエッジの反転"
+"も行うかどうか"
 
 msgid "Max Angle"
 msgstr "最大角度"
@@ -1896,7 +1898,7 @@ msgid ""
 msgstr "並列（高速）または順次（より精密）アルゴリズムを選択するかどうか"
 
 msgid "Parts"
-msgstr ""
+msgstr "パーツ数"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr "並列処理するためにメッシュを分割するパーツ数"

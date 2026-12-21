@@ -1895,12 +1895,14 @@ msgstr ""
 "arista se colapsa en uno de sus vértices, que mantiene su posición"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "Inversiones de aristas"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"Si se invierten aristas además de colapsarlas para mejorar la calidad de "
+"Delaunay de la malla"
 
 msgid "Max Angle"
 msgstr "Ángulo máximo"
@@ -1947,7 +1949,7 @@ msgstr ""
 "precisos)"
 
 msgid "Parts"
-msgstr ""
+msgstr "Partes"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""

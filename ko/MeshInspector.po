@@ -1852,12 +1852,14 @@ msgstr ""
 "의 위치는 유지됩니다"
 
 msgid "Edge Flips"
-msgstr ""
+msgstr "가장자리 뒤집기"
 
 msgid ""
 "Whether to flip edges in addition to collapsing them to improve Delaunay "
 "quality of the mesh"
 msgstr ""
+"메시의 Delaunay 품질을 개선하기 위해 가장자리를 축소하는 것 외에 뒤집기도 "
+"할지 여부"
 
 msgid "Max Angle"
 msgstr "최대 각도"
@@ -1898,7 +1900,7 @@ msgid ""
 msgstr "병렬 (빠른) 또는 순차 (더 정밀한) 알고리즘을 선택할지 여부"
 
 msgid "Parts"
-msgstr ""
+msgstr "파트"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr "메시를 병렬 처리하기 위해 분할할 파트 수"
