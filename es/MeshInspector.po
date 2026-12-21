@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1894,6 +1894,23 @@ msgstr ""
 "restante se optimiza para minimizar el cambio de forma local; si no, la "
 "arista se colapsa en uno de sus vértices, que mantiene su posición"
 
+msgid "Edge Flips"
+msgstr ""
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+
+msgid "Max Angle"
+msgstr "Ángulo máximo"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr ""
+"Se permite invertir una arista si cambia el ángulo diedro no más que este "
+"valor"
+
 msgid "Angle-based Weights"
 msgstr "Pesos basados en ángulos"
 
@@ -1920,8 +1937,8 @@ msgstr ""
 "Si se eliminan los vértices/aristas/triángulos no utilizados de la malla al "
 "final del proceso"
 
-msgid "Parallel Algorithm"
-msgstr "Algoritmo paralelo"
+msgid "Subdivide"
+msgstr "Subdividir"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
@@ -1929,8 +1946,8 @@ msgstr ""
 "Si se seleccionan algoritmos paralelos (más rápidos) o secuenciales (más "
 "precisos)"
 
-msgid "Subdivide Parts"
-msgstr "Subdividir partes"
+msgid "Parts"
+msgstr ""
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""
@@ -4243,12 +4260,6 @@ msgstr "Número de pasadas sobre la malla"
 msgid "Max Angle Change"
 msgstr "Cambio de ángulo máximo"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr ""
-"Se permite invertir una arista si cambia el ángulo diedro no más que este "
-"valor"
-
 msgid "Reduce Total Angle"
 msgstr "Reducir ángulo total"
 
@@ -4348,9 +4359,6 @@ msgstr ""
 "Muestra la curvatura de la superficie calculada como el radio inverso de la "
 "esfera máxima que toca la superficie en cada punto. El signo es positivo si "
 "la esfera inscrita máxima es menor que la esfera máxima exterior a la malla."
-
-msgid "Max Angle"
-msgstr "Ángulo máximo"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5773,9 +5781,6 @@ msgstr "ID del segundo agujero"
 
 msgid "ID of the second hole to stitch"
 msgstr "ID del segundo agujero a coser"
-
-msgid "Subdivide"
-msgstr "Subdividir"
 
 msgid "Max New Vertices"
 msgstr "Máximo de nuevos vértices"
@@ -10373,6 +10378,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Ajustes de captura de Zivid (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "Algoritmo paralelo"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "Subdividir partes"
 
 #~ msgid "Next / Prev"
 #~ msgstr "Siguiente / Anterior"

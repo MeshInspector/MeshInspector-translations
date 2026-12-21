@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 04:37+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1797,6 +1797,21 @@ msgid ""
 "is collapsed in one of its vertices, which keeps its position"
 msgstr ""
 
+msgid "Edge Flips"
+msgstr ""
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+
+msgid "Max Angle"
+msgstr ""
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr ""
+
 msgid "Angle-based Weights"
 msgstr ""
 
@@ -1816,14 +1831,14 @@ msgid ""
 "the process"
 msgstr ""
 
-msgid "Parallel Algorithm"
+msgid "Subdivide"
 msgstr ""
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
 msgstr ""
 
-msgid "Subdivide Parts"
+msgid "Parts"
 msgstr ""
 
 msgid "The number of parts to split the mesh to process them in parallel"
@@ -3817,10 +3832,6 @@ msgstr ""
 msgid "Max Angle Change"
 msgstr ""
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr ""
-
 msgid "Reduce Total Angle"
 msgstr ""
 
@@ -3901,9 +3912,6 @@ msgid ""
 "Present surface curvature computed as inversed radius of the maximal sphere "
 "touching the surface each point. The sign is positive if maximal inscribed "
 "sphere is smaller than the maximal sphere outside the mesh."
-msgstr ""
-
-msgid "Max Angle"
 msgstr ""
 
 msgid ""
@@ -5112,9 +5120,6 @@ msgid "Second Hole ID"
 msgstr ""
 
 msgid "ID of the second hole to stitch"
-msgstr ""
-
-msgid "Subdivide"
 msgstr ""
 
 msgid "Max New Vertices"

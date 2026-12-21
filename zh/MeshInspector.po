@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1829,6 +1829,21 @@ msgstr ""
 "如果选中，则每次边折叠后会优化剩余顶点的位置以最小化局部形状变化；如果不选"
 "中，则将边折叠到其中一个顶点上，该顶点保持其位置"
 
+msgid "Edge Flips"
+msgstr ""
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+
+msgid "Max Angle"
+msgstr "最大角度"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr "如果边翻转改变的二面角不超过此值，则允许翻转"
+
 msgid "Angle-based Weights"
 msgstr "基于角度的权重"
 
@@ -1851,15 +1866,15 @@ msgid ""
 "the process"
 msgstr "在处理结束时是否从网格中移除未使用的顶点/边/三角形"
 
-msgid "Parallel Algorithm"
-msgstr "并行算法"
+msgid "Subdivide"
+msgstr "细分"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
 msgstr "选择并行（更快）还是顺序（更精确）算法"
 
-msgid "Subdivide Parts"
-msgstr "细分部分"
+msgid "Parts"
+msgstr ""
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr "要将网格拆分为多少部分以并行处理"
@@ -3920,10 +3935,6 @@ msgstr "对网格进行的遍数"
 msgid "Max Angle Change"
 msgstr "最大角度变化"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr "如果边翻转改变的二面角不超过此值，则允许翻转"
-
 msgid "Reduce Total Angle"
 msgstr "减小总角度"
 
@@ -4011,9 +4022,6 @@ msgid ""
 msgstr ""
 "显示表面曲率，计算为接触每个点表面的最大球体半径的倒数。如果最大内切球小于网"
 "格外的最大球体，则符号为正。"
-
-msgid "Max Angle"
-msgstr "最大角度"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5283,9 +5291,6 @@ msgstr "第二个孔 ID"
 
 msgid "ID of the second hole to stitch"
 msgstr "要缝合的第二个孔的 ID"
-
-msgid "Subdivide"
-msgstr "细分"
 
 msgid "Max New Vertices"
 msgstr "最大新增顶点数"
@@ -9510,6 +9515,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid 采集设置 (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "并行算法"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "细分部分"
 
 #~ msgid "Next / Prev"
 #~ msgstr "下一个 / 上一个"

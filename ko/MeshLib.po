@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 04:37+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -191,9 +191,9 @@ msgstr ""
 "남은 자유도: {}. 이를 고정하려면 로케이터 또는 클로킹 쌍을 추가하십시오."
 
 #: source/MRCommonPlugins/Basic/MRFeatureAlignment.cpp:140
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:768
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:769
 #: source/MRCommonPlugins/Voxels/MRBinaryOperationsPlugin.cpp:106
-#: source/MRViewer/MRRibbonMenu.cpp:2111
+#: source/MRViewer/MRRibbonMenu.cpp:2112
 msgid "Apply"
 msgstr "적용"
 
@@ -253,142 +253,142 @@ msgstr "선택된 객체"
 msgid "No object selected"
 msgstr "선택된 객체 없음"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:63
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:72
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:64
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:73
 msgid "Clip Scan by Plane"
 msgstr "평면으로 스캔 클립"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:246
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:247
 msgid "No scanner backend is registered"
 msgstr "등록된 스캐너 백엔드가 없습니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:463
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:464
 msgid "Rotate scan"
 msgstr "스캔 회전"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:537
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:538
 msgid "Register scan"
 msgstr "스캔 정합"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:564
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:565
 msgid "Import scan"
 msgstr "스캔 가져오기"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:709
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:710
 msgid "Scanner"
 msgstr "스캐너"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:717
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:718
 #, c++-format
 msgid "{} runtime not loaded:"
 msgstr "{} 런타임을 불러오지 않았습니다:"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:719
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:720
 msgid "Cancelled"
 msgstr "취소됨"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:725
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:726
 msgid "SDK Path"
 msgstr "SDK 경로"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:755
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:756
 msgid "Click and drag to draw the clip plane"
 msgstr "클릭하고 드래그하여 절단 평면을 그립니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:761
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:762
 #: source/MRViewer/ImGuiHelpers.cpp:1608
 msgid "Show Plane"
 msgstr "평면 표시"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:765
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:766
 msgid "Clear"
 msgstr "지우기"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:770
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:771
 msgid "Clip scans by plane"
 msgstr "평면으로 스캔 자르기"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:780
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:781
 #: source/MRViewer/MRMouse.h:33
 msgid "Rotation"
 msgstr "회전"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:781
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:782
 msgid "Auto rotate"
 msgstr "자동 회전"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:794
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:795
 #: source/MRMesh/MRAngleMeasurementObject.h:21
-#: source/MRViewer/ImGuiMenu.cpp:1864
+#: source/MRViewer/ImGuiMenu.cpp:1913
 msgid "Angle"
 msgstr "각도"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:797
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:798
 msgid "Pivot"
 msgstr "피벗"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:803
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:804
 msgid "To center"
 msgstr "중심으로"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:809
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:810
 msgid "Align axis in the scans center"
 msgstr "스캔 중심에 축을 정렬합니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:810
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:811
 msgid "Axis"
 msgstr "축"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:813
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:814
 msgid "To camera"
 msgstr "카메라로"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:822
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:823
 msgid "Orient axis to current camera direction"
 msgstr "현재 카메라 방향으로 축 방향을 설정합니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:825
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:826
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:540
 msgid "Pick"
 msgstr "선택"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:825
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:826
 msgid "Picking..."
 msgstr "선택 중..."
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:827
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:828
 msgid "Pick a point from scene (hold Shift to set direction)"
 msgstr ""
 "장면에서 포인트를 선택합니다 (방향을 설정하려면 Shift 키를 누른 채로 선택)"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:829
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:830
 #: source/MRCommonPlugins/ViewerButtons/MRAddCustomTheme.cpp:121
-#: source/MRViewer/ImGuiMenu.cpp:1074
+#: source/MRViewer/ImGuiMenu.cpp:1123
 #: source/MRViewer/MRUISaveChangesPopup.cpp:47
 msgid "Save"
 msgstr "저장"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:831
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:832
 msgid "Save rotation parameters"
 msgstr "회전 매개변수 저장"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:834
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:835
 msgid "Registration"
 msgstr "정합"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:835
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:836
 msgid "Auto register"
 msgstr "자동 정합"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:836
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:837
 msgid "Automatically align a new scan to previous scans"
 msgstr "새 스캔을 이전 스캔에 자동으로 정렬합니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:837
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:838
 msgid "Try RANSAC initial position"
 msgstr "RANSAC 초기 위치 시도"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:838
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:839
 msgid ""
 "Also align a new scan from any position by matching shape descriptors "
 "(RANSAC), then ICP from that position, and keep that pose if it has more "
@@ -401,55 +401,55 @@ msgstr ""
 "만 수행했을 때보다 4분의 1 이상 많으면 해당 자세를 유지합니다. 법선과 Rigid "
 "Body 또는 Rigid + Scale 변환이 필요합니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:841
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:842
 msgid "ICP Parameters"
 msgstr "ICP 매개변수"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:861
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:862
 msgid "Preview"
 msgstr "미리보기"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:866
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:867
 msgid "Preview window popped out"
 msgstr "미리보기 창이 분리되었습니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:868
-#: source/MRViewer/MRRibbonMenu.cpp:985
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:869
+#: source/MRViewer/MRRibbonMenu.cpp:986
 #: source/MRViewer/MRUISaveChangesPopup.h:18
 msgid "Close"
 msgstr "닫기"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:881
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:882
 msgid "Pop Out"
 msgstr "창 분리"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:933
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:934
 msgid "Parameters"
 msgstr "매개변수"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:939
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:940
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1102
-#: source/MRViewer/ImGuiMenu.cpp:982 source/MRViewer/MRRibbonMenu.cpp:2118
+#: source/MRViewer/ImGuiMenu.cpp:1031 source/MRViewer/MRRibbonMenu.cpp:2119
 msgid "Reset"
 msgstr "재설정"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:946
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:947
 msgid "Save defaults"
 msgstr "기본값 저장"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:951
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:952
 msgid "Save scanner and processing parameters as default"
 msgstr "스캐너 및 처리 매개변수를 기본값으로 저장합니다"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:956
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:957
 msgid "Clip Plane"
 msgstr "클립 평면"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:970
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:971
 msgid "Rot/Reg"
 msgstr "회전/정합"
 
-#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:978
+#: source/MRCommonPlugins/Basic/MRScannerPlugin.cpp:979
 msgid "Current Scan"
 msgstr "현재 스캔"
 
@@ -542,7 +542,7 @@ msgstr "{} 이라는 이름의 테마가 이미 존재합니다. 덮어쓰시겠
 
 #: source/MRCommonPlugins/ViewerButtons/MRAddCustomTheme.cpp:130
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:1108
-#: source/MRViewer/ImGuiMenu.cpp:1031 source/MRViewer/ImGuiMenu.cpp:1130
+#: source/MRViewer/ImGuiMenu.cpp:1080 source/MRViewer/ImGuiMenu.cpp:1179
 #: source/MRViewer/MRProgressBar.cpp:248
 #: source/MRViewer/MRUISaveChangesPopup.cpp:91
 #: source/MRViewer/MRUISaveChangesPopup.h:24
@@ -1220,8 +1220,8 @@ msgid "Surface opacity"
 msgstr "표면 불투명도"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:859
-#: source/MRViewer/ImGuiMenu.cpp:2089 source/MRViewer/ImGuiMenu.cpp:2160
-#: source/MRViewer/ImGuiMenu.cpp:2286 source/MRViewer/ImGuiMenu.cpp:2297
+#: source/MRViewer/ImGuiMenu.cpp:2138 source/MRViewer/ImGuiMenu.cpp:2209
+#: source/MRViewer/ImGuiMenu.cpp:2335 source/MRViewer/ImGuiMenu.cpp:2346
 msgid "Point size"
 msgstr "포인트 크기"
 
@@ -1230,7 +1230,7 @@ msgid "Point size (subfeatures)"
 msgstr "포인트 크기 (서브 피처)"
 
 #: source/MRCommonPlugins/ViewerButtons/MRViewerSettingsPlugin.cpp:867
-#: source/MRViewer/ImGuiMenu.cpp:2163 source/MRViewer/ImGuiMenu.cpp:2279
+#: source/MRViewer/ImGuiMenu.cpp:2212 source/MRViewer/ImGuiMenu.cpp:2328
 msgid "Line width"
 msgstr "선 두께"
 
@@ -1676,7 +1676,7 @@ msgid "Open Voxels"
 msgstr "복셀 열기"
 
 #: source/MRCommonPlugins/Voxels/MROpenVoxelsFromTiffPlugin.cpp:57
-#: source/MRViewer/ImGuiMenu.cpp:1833
+#: source/MRViewer/ImGuiMenu.cpp:1882
 msgid "Voxel Size"
 msgstr "복셀 크기"
 
@@ -1750,7 +1750,7 @@ msgstr "라인"
 msgid "Object"
 msgstr "객체"
 
-#: source/MRMesh/MRObject.h:77 source/MRViewer/ImGuiMenu.cpp:1727
+#: source/MRMesh/MRObject.h:77 source/MRViewer/ImGuiMenu.cpp:1776
 msgid "Objects"
 msgstr "객체"
 
@@ -1814,13 +1814,13 @@ msgstr "측정 포인트"
 msgid "Point"
 msgstr "포인트"
 
-#: source/MRMesh/MRPointObject.h:30 source/MRViewer/ImGuiMenu.cpp:1784
-#: source/MRViewer/ImGuiMenu.cpp:2255 source/MRViewer/ImGuiMenu.cpp:2276
+#: source/MRMesh/MRPointObject.h:30 source/MRViewer/ImGuiMenu.cpp:1833
+#: source/MRViewer/ImGuiMenu.cpp:2304 source/MRViewer/ImGuiMenu.cpp:2325
 msgid "Points"
 msgstr "포인트"
 
 #: source/MRMesh/MRRadiusMeasurementObject.h:22
-#: source/MRViewer/ImGuiMenu.cpp:1866
+#: source/MRViewer/ImGuiMenu.cpp:1915
 msgid "Radius"
 msgstr "반지름"
 
@@ -2286,601 +2286,601 @@ msgstr "장면의 평면 객체를 클릭하여 매개변수를 가져옵니다"
 msgid "Normal"
 msgstr "법선"
 
-#: source/MRViewer/ImGuiMenu.cpp:145
+#: source/MRViewer/ImGuiMenu.cpp:146
 msgid "Point Array Size"
 msgstr "포인트 배열 크기"
 
-#: source/MRViewer/ImGuiMenu.cpp:146
+#: source/MRViewer/ImGuiMenu.cpp:147
 msgid "Line Array Size"
 msgstr "라인 배열 크기"
 
-#: source/MRViewer/ImGuiMenu.cpp:147
+#: source/MRViewer/ImGuiMenu.cpp:148
 msgid "Triangle Array Size"
 msgstr "삼각형 배열 크기"
 
-#: source/MRViewer/ImGuiMenu.cpp:148
+#: source/MRViewer/ImGuiMenu.cpp:149
 msgid "Point Elements Number"
 msgstr "포인트 요소 개수"
 
-#: source/MRViewer/ImGuiMenu.cpp:149
+#: source/MRViewer/ImGuiMenu.cpp:150
 msgid "Line Elements Number"
 msgstr "라인 요소 개수"
 
-#: source/MRViewer/ImGuiMenu.cpp:150
+#: source/MRViewer/ImGuiMenu.cpp:151
 msgid "Triangle Elements Number"
 msgstr "삼각형 요소 개수"
 
-#: source/MRViewer/ImGuiMenu.cpp:155
+#: source/MRViewer/ImGuiMenu.cpp:156
 msgid "Mouse Down"
 msgstr "마우스 누름"
 
-#: source/MRViewer/ImGuiMenu.cpp:156
+#: source/MRViewer/ImGuiMenu.cpp:157
 msgid "Mouse Up"
 msgstr "마우스 뗌"
 
-#: source/MRViewer/ImGuiMenu.cpp:157
+#: source/MRViewer/ImGuiMenu.cpp:158
 msgid "Mouse Move"
 msgstr "마우스 이동"
 
-#: source/MRViewer/ImGuiMenu.cpp:158
+#: source/MRViewer/ImGuiMenu.cpp:159
 msgid "Mouse Scroll"
 msgstr "마우스 스크롤"
 
-#: source/MRViewer/ImGuiMenu.cpp:159
+#: source/MRViewer/ImGuiMenu.cpp:160
 msgid "Key Down"
 msgstr "키 누름"
 
-#: source/MRViewer/ImGuiMenu.cpp:160
+#: source/MRViewer/ImGuiMenu.cpp:161
 msgid "Key Up"
 msgstr "키 뗌"
 
-#: source/MRViewer/ImGuiMenu.cpp:161
+#: source/MRViewer/ImGuiMenu.cpp:162
 msgid "Key Repeat"
 msgstr "키 반복"
 
-#: source/MRViewer/ImGuiMenu.cpp:162
+#: source/MRViewer/ImGuiMenu.cpp:163
 msgid "Char Pressed"
 msgstr "문자 입력"
 
-#: source/MRViewer/ImGuiMenu.cpp:972
+#: source/MRViewer/ImGuiMenu.cpp:1021
 msgid "GL memory buffer"
 msgstr "GL 메모리 버퍼"
 
-#: source/MRViewer/ImGuiMenu.cpp:975 source/MRViewer/ImGuiMenu.cpp:977
+#: source/MRViewer/ImGuiMenu.cpp:1024 source/MRViewer/ImGuiMenu.cpp:1026
 msgid "Previous frame time"
 msgstr "이전 프레임 시간"
 
-#: source/MRViewer/ImGuiMenu.cpp:978
+#: source/MRViewer/ImGuiMenu.cpp:1027
 msgid "Total frames"
 msgstr "총 프레임"
 
-#: source/MRViewer/ImGuiMenu.cpp:979
+#: source/MRViewer/ImGuiMenu.cpp:1028
 msgid "Swapped frames"
 msgstr "스왑된 프레임"
 
-#: source/MRViewer/ImGuiMenu.cpp:980
+#: source/MRViewer/ImGuiMenu.cpp:1029
 msgid "FPS"
 msgstr "FPS"
 
-#: source/MRViewer/ImGuiMenu.cpp:986
+#: source/MRViewer/ImGuiMenu.cpp:1035
 msgid "Print Time to Log"
 msgstr "로그에 시간 출력"
 
-#: source/MRViewer/ImGuiMenu.cpp:1002
+#: source/MRViewer/ImGuiMenu.cpp:1051
 msgid "Rename Object"
 msgstr "객체 이름 바꾸기"
 
-#: source/MRViewer/ImGuiMenu.cpp:1017 source/MRViewer/ImGuiMenu.cpp:1018
-#: source/MRViewer/ImGuiMenu.cpp:1058 source/MRViewer/ImGuiMenu.cpp:1059
-#: source/MRViewer/ImGuiMenu.cpp:2317 source/MRViewer/MRToolsLibrary.cpp:133
+#: source/MRViewer/ImGuiMenu.cpp:1066 source/MRViewer/ImGuiMenu.cpp:1067
+#: source/MRViewer/ImGuiMenu.cpp:1107 source/MRViewer/ImGuiMenu.cpp:1108
+#: source/MRViewer/ImGuiMenu.cpp:2366 source/MRViewer/MRToolsLibrary.cpp:133
 msgid "Name"
 msgstr "이름"
 
-#: source/MRViewer/ImGuiMenu.cpp:1023
+#: source/MRViewer/ImGuiMenu.cpp:1072
 msgid "Ok"
 msgstr "확인"
 
-#: source/MRViewer/ImGuiMenu.cpp:1025
+#: source/MRViewer/ImGuiMenu.cpp:1074
 msgid "Rename object from modal dialog"
 msgstr "객체 이름 변경 (대화상자)"
 
-#: source/MRViewer/ImGuiMenu.cpp:1047
+#: source/MRViewer/ImGuiMenu.cpp:1096
 msgid "Edit Tag"
 msgstr "태그 편집"
 
-#: source/MRViewer/ImGuiMenu.cpp:1063
+#: source/MRViewer/ImGuiMenu.cpp:1112
 msgid "Assign Color"
 msgstr "색상 지정"
 
-#: source/MRViewer/ImGuiMenu.cpp:1068
+#: source/MRViewer/ImGuiMenu.cpp:1117
 msgid "Selected Color"
 msgstr "선택된 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:1069
+#: source/MRViewer/ImGuiMenu.cpp:1118
 msgid "Unselected Color"
 msgstr "선택되지 않은 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:1206 source/MRViewer/MRMouseController.cpp:104
+#: source/MRViewer/ImGuiMenu.cpp:1255 source/MRViewer/MRMouseController.cpp:104
 msgid "Error"
 msgstr "오류"
 
-#: source/MRViewer/ImGuiMenu.cpp:1211
+#: source/MRViewer/ImGuiMenu.cpp:1260
 msgid "Warning"
 msgstr "경고"
 
-#: source/MRViewer/ImGuiMenu.cpp:1216
+#: source/MRViewer/ImGuiMenu.cpp:1265
 msgid "Info"
 msgstr "정보"
 
-#: source/MRViewer/ImGuiMenu.cpp:1236
+#: source/MRViewer/ImGuiMenu.cpp:1285
 msgid "Okay"
 msgstr "확인"
 
-#: source/MRViewer/ImGuiMenu.cpp:1313
+#: source/MRViewer/ImGuiMenu.cpp:1362
 msgid "Selection Properties"
 msgstr "선택 속성"
 
-#: source/MRViewer/ImGuiMenu.cpp:1345
+#: source/MRViewer/ImGuiMenu.cpp:1394
 msgid "Draw Options"
 msgstr "그리기 옵션"
 
-#: source/MRViewer/ImGuiMenu.cpp:1373 source/MRViewer/MRICPDialog.cpp:191
+#: source/MRViewer/ImGuiMenu.cpp:1422 source/MRViewer/MRICPDialog.cpp:191
 msgid "Information"
 msgstr "정보"
 
-#: source/MRViewer/ImGuiMenu.cpp:1386
+#: source/MRViewer/ImGuiMenu.cpp:1435
 msgid "WORLD"
 msgstr "월드"
 
-#: source/MRViewer/ImGuiMenu.cpp:1387
+#: source/MRViewer/ImGuiMenu.cpp:1436
 msgid "LOCAL"
 msgstr "로컬"
 
-#: source/MRViewer/ImGuiMenu.cpp:1608
+#: source/MRViewer/ImGuiMenu.cpp:1657
 msgid "Object Name"
 msgstr "객체 이름"
 
-#: source/MRViewer/ImGuiMenu.cpp:1618
+#: source/MRViewer/ImGuiMenu.cpp:1667
 msgid "Rename object from information"
 msgstr "객체 이름 변경 (정보 패널)"
 
-#: source/MRViewer/ImGuiMenu.cpp:1636
+#: source/MRViewer/ImGuiMenu.cpp:1685
 msgid "Label"
 msgstr "레이블"
 
-#: source/MRViewer/ImGuiMenu.cpp:1641
+#: source/MRViewer/ImGuiMenu.cpp:1690
 msgid "Change label"
 msgstr "레이블 변경"
 
-#: source/MRViewer/ImGuiMenu.cpp:1705
+#: source/MRViewer/ImGuiMenu.cpp:1754
 msgid "Selected / Total"
 msgstr "선택됨 / 전체"
 
-#: source/MRViewer/ImGuiMenu.cpp:1723
+#: source/MRViewer/ImGuiMenu.cpp:1772
 msgid "Object Type"
 msgstr "객체 유형"
 
-#: source/MRViewer/ImGuiMenu.cpp:1744
+#: source/MRViewer/ImGuiMenu.cpp:1793
 msgid "Local Box Size"
 msgstr "로컬 상자 크기"
 
-#: source/MRViewer/ImGuiMenu.cpp:1747
+#: source/MRViewer/ImGuiMenu.cpp:1796
 msgid ""
 "The edges of the tight axis-aligned bounding box in the local object space."
 msgstr "로컬 객체 공간에서 축에 정렬된 빡빡한 경계 상자의 모서리입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1749
+#: source/MRViewer/ImGuiMenu.cpp:1798
 msgid "Local Box Min"
 msgstr "로컬 상자 최소"
 
-#: source/MRViewer/ImGuiMenu.cpp:1750
+#: source/MRViewer/ImGuiMenu.cpp:1799
 msgid ""
 "Lower left corner of the tight axis-aligned bounding box in the local object "
 "space."
 msgstr "로컬 객체 공간에서 축에 정렬된 빡빡한 경계 상자의 좌하단 모서리입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1752
+#: source/MRViewer/ImGuiMenu.cpp:1801
 msgid "Local Box Max"
 msgstr "로컬 상자 최대"
 
-#: source/MRViewer/ImGuiMenu.cpp:1753
+#: source/MRViewer/ImGuiMenu.cpp:1802
 msgid ""
 "Upper right corner of the tight axis-aligned bounding box in the local "
 "object space."
 msgstr "로컬 객체 공간에서 축에 정렬된 빡빡한 경계 상자의 우상단 모서리입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1760
+#: source/MRViewer/ImGuiMenu.cpp:1809
 msgid "World Box Size"
 msgstr "월드 상자 크기"
 
-#: source/MRViewer/ImGuiMenu.cpp:1763
+#: source/MRViewer/ImGuiMenu.cpp:1812
 msgid "The edges of the tight axis-aligned bounding box in the world space."
 msgstr "월드 공간에서 축에 정렬된 빡빡한 경계 상자의 모서리입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1765
+#: source/MRViewer/ImGuiMenu.cpp:1814
 msgid "World Box Min"
 msgstr "월드 상자 최소"
 
-#: source/MRViewer/ImGuiMenu.cpp:1766
+#: source/MRViewer/ImGuiMenu.cpp:1815
 msgid ""
 "Lower left corner of the tight axis-aligned bounding box in the world space."
 msgstr "월드 공간에서 축에 정렬된 빡빡한 경계 상자의 좌하단 모서리입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1768
+#: source/MRViewer/ImGuiMenu.cpp:1817
 msgid "World Box Max"
 msgstr "월드 상자 최대"
 
-#: source/MRViewer/ImGuiMenu.cpp:1769
+#: source/MRViewer/ImGuiMenu.cpp:1818
 msgid ""
 "Upper right corner of the tight axis-aligned bounding box in the world space."
 msgstr "월드 공간에서 축에 정렬된 빡빡한 경계 상자의 우상단 모서리입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1781 source/MRViewer/ImGuiMenu.cpp:2259
+#: source/MRViewer/ImGuiMenu.cpp:1830 source/MRViewer/ImGuiMenu.cpp:2308
 msgid "Triangles"
 msgstr "삼각형"
 
-#: source/MRViewer/ImGuiMenu.cpp:1782
+#: source/MRViewer/ImGuiMenu.cpp:1831
 msgid "Vertices"
 msgstr "정점"
 
-#: source/MRViewer/ImGuiMenu.cpp:1783 source/MRViewer/ImGuiMenu.cpp:2254
+#: source/MRViewer/ImGuiMenu.cpp:1832 source/MRViewer/ImGuiMenu.cpp:2303
 msgid "Edges"
 msgstr "가장자리"
 
-#: source/MRViewer/ImGuiMenu.cpp:1788
+#: source/MRViewer/ImGuiMenu.cpp:1837
 msgid "Point Normals"
 msgstr "포인트 법선"
 
-#: source/MRViewer/ImGuiMenu.cpp:1788
+#: source/MRViewer/ImGuiMenu.cpp:1837
 msgid "Yes"
 msgstr "예"
 
-#: source/MRViewer/ImGuiMenu.cpp:1788
+#: source/MRViewer/ImGuiMenu.cpp:1837
 msgid "No"
 msgstr "아니요"
 
-#: source/MRViewer/ImGuiMenu.cpp:1792
+#: source/MRViewer/ImGuiMenu.cpp:1841
 msgid "Volume"
 msgstr "부피"
 
-#: source/MRViewer/ImGuiMenu.cpp:1793
+#: source/MRViewer/ImGuiMenu.cpp:1842
 msgid "The volume surrounded by the mesh(es) in the world space."
 msgstr "월드 공간에서 메시로 둘러싸인 부피입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1798 source/MRViewer/ImGuiMenu.cpp:1804
+#: source/MRViewer/ImGuiMenu.cpp:1847 source/MRViewer/ImGuiMenu.cpp:1853
 msgid "Area"
 msgstr "면적"
 
-#: source/MRViewer/ImGuiMenu.cpp:1800
+#: source/MRViewer/ImGuiMenu.cpp:1849
 msgid "Selected / Total surface area in the world space."
 msgstr "월드 공간에서 선택된 / 전체 표면적입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1805
+#: source/MRViewer/ImGuiMenu.cpp:1854
 msgid "Total surface area in the world space."
 msgstr "월드 공간에서 전체 표면적입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1811 source/MRViewer/MRToolsLibrary.cpp:148
+#: source/MRViewer/ImGuiMenu.cpp:1860 source/MRViewer/MRToolsLibrary.cpp:148
 msgid "Length"
 msgstr "길이"
 
-#: source/MRViewer/ImGuiMenu.cpp:1812
+#: source/MRViewer/ImGuiMenu.cpp:1861
 msgid "The length of the lines in the world space."
 msgstr "월드 공간에서 라인의 길이입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1817
+#: source/MRViewer/ImGuiMenu.cpp:1866
 msgid "Avg Edge Length"
 msgstr "평균 가장자리 길이"
 
-#: source/MRViewer/ImGuiMenu.cpp:1818
+#: source/MRViewer/ImGuiMenu.cpp:1867
 msgid "Average edge length of the object(s) in the world space."
 msgstr "월드 공간에서 객체의 평균 가장자리 길이입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:1821
+#: source/MRViewer/ImGuiMenu.cpp:1870
 msgid "Holes"
 msgstr "구멍"
 
-#: source/MRViewer/ImGuiMenu.cpp:1822
+#: source/MRViewer/ImGuiMenu.cpp:1871
 msgid "Components"
 msgstr "구성 요소"
 
-#: source/MRViewer/ImGuiMenu.cpp:1831
+#: source/MRViewer/ImGuiMenu.cpp:1880
 msgid "Voxels Dims"
 msgstr "복셀 차원"
 
-#: source/MRViewer/ImGuiMenu.cpp:1838
+#: source/MRViewer/ImGuiMenu.cpp:1887
 msgid "Active Box Min"
 msgstr "활성 상자 최소"
 
-#: source/MRViewer/ImGuiMenu.cpp:1839
+#: source/MRViewer/ImGuiMenu.cpp:1888
 msgid "Active Box Max"
 msgstr "활성 상자 최대"
 
-#: source/MRViewer/ImGuiMenu.cpp:1844
+#: source/MRViewer/ImGuiMenu.cpp:1893
 msgid "Min,Iso,Max"
 msgstr "최소, 등가, 최대"
 
-#: source/MRViewer/ImGuiMenu.cpp:1861
+#: source/MRViewer/ImGuiMenu.cpp:1910
 msgid "X/Y/Z Distance"
 msgstr "X/Y/Z 거리"
 
-#: source/MRViewer/ImGuiMenu.cpp:1866 source/MRViewer/MRToolsLibrary.cpp:149
+#: source/MRViewer/ImGuiMenu.cpp:1915 source/MRViewer/MRToolsLibrary.cpp:149
 msgid "Diameter"
 msgstr "지름"
 
-#: source/MRViewer/ImGuiMenu.cpp:1956
+#: source/MRViewer/ImGuiMenu.cpp:2005
 msgid "Change Feature Transform"
 msgstr "피처 변환 변경"
 
-#: source/MRViewer/ImGuiMenu.cpp:2005
+#: source/MRViewer/ImGuiMenu.cpp:2054
 msgid "Tolerance"
 msgstr "허용 오차"
 
-#: source/MRViewer/ImGuiMenu.cpp:2007
+#: source/MRViewer/ImGuiMenu.cpp:2056
 msgid "tolerance"
 msgstr "허용 오차"
 
-#: source/MRViewer/ImGuiMenu.cpp:2032
+#: source/MRViewer/ImGuiMenu.cpp:2081
 msgid "Visibility"
 msgstr "가시성"
 
-#: source/MRViewer/ImGuiMenu.cpp:2052
+#: source/MRViewer/ImGuiMenu.cpp:2101
 msgid "Lock Transform"
 msgstr "변환 잠금"
 
-#: source/MRViewer/ImGuiMenu.cpp:2067
+#: source/MRViewer/ImGuiMenu.cpp:2116
 msgid "Advanced"
 msgstr "고급"
 
-#: source/MRViewer/ImGuiMenu.cpp:2087
+#: source/MRViewer/ImGuiMenu.cpp:2136
 msgid "Polygon Offset"
 msgstr "다각형 오프셋"
 
-#: source/MRViewer/ImGuiMenu.cpp:2088
+#: source/MRViewer/ImGuiMenu.cpp:2137
 msgid "Cull Back Tri-s"
 msgstr "뒷면 삼각형 컬링"
 
-#: source/MRViewer/ImGuiMenu.cpp:2101
+#: source/MRViewer/ImGuiMenu.cpp:2150
 msgid "Dash"
 msgstr "대시"
 
-#: source/MRViewer/ImGuiMenu.cpp:2110
+#: source/MRViewer/ImGuiMenu.cpp:2159
 msgid "Shininess"
 msgstr "광택"
 
-#: source/MRViewer/ImGuiMenu.cpp:2118
+#: source/MRViewer/ImGuiMenu.cpp:2167
 msgid "Ambient Strength"
 msgstr "주변광 세기"
 
-#: source/MRViewer/ImGuiMenu.cpp:2126
+#: source/MRViewer/ImGuiMenu.cpp:2175
 msgid "Specular Strength"
 msgstr "반사광 세기"
 
-#: source/MRViewer/ImGuiMenu.cpp:2138
+#: source/MRViewer/ImGuiMenu.cpp:2187
 msgid "Visual Sampling"
 msgstr "시각 샘플링"
 
-#: source/MRViewer/ImGuiMenu.cpp:2167
+#: source/MRViewer/ImGuiMenu.cpp:2216
 msgid "Point subfeatures size"
 msgstr "포인트 서브 피처 크기"
 
-#: source/MRViewer/ImGuiMenu.cpp:2170
+#: source/MRViewer/ImGuiMenu.cpp:2219
 msgid "Line subfeatures width"
 msgstr "라인 서브 피처 두께"
 
-#: source/MRViewer/ImGuiMenu.cpp:2174
+#: source/MRViewer/ImGuiMenu.cpp:2223
 msgid "Main component alpha"
 msgstr "주 구성 요소 알파"
 
-#: source/MRViewer/ImGuiMenu.cpp:2177
+#: source/MRViewer/ImGuiMenu.cpp:2226
 msgid "Point subfeatures alpha"
 msgstr "포인트 서브 피처 알파"
 
-#: source/MRViewer/ImGuiMenu.cpp:2180
+#: source/MRViewer/ImGuiMenu.cpp:2229
 msgid "Line subfeatures alpha"
 msgstr "라인 서브 피처 알파"
 
-#: source/MRViewer/ImGuiMenu.cpp:2183
+#: source/MRViewer/ImGuiMenu.cpp:2232
 msgid "Mesh subfeatures alpha"
 msgstr "메시 서브 피처 알파"
 
-#: source/MRViewer/ImGuiMenu.cpp:2206 source/MRViewer/ImGuiMenu.cpp:2207
+#: source/MRViewer/ImGuiMenu.cpp:2255 source/MRViewer/ImGuiMenu.cpp:2256
 #: source/MRViewer/MRToolsLibrary.cpp:103
 #: source/MRViewer/MRToolsLibrary.cpp:108
 msgid "Remove"
 msgstr "제거"
 
-#: source/MRViewer/ImGuiMenu.cpp:2213
+#: source/MRViewer/ImGuiMenu.cpp:2262
 msgid "Remove Objects (context)"
 msgstr "객체 제거 (컨텍스트)"
 
-#: source/MRViewer/ImGuiMenu.cpp:2252
+#: source/MRViewer/ImGuiMenu.cpp:2301
 msgid "Shading"
 msgstr "음영 처리"
 
-#: source/MRViewer/ImGuiMenu.cpp:2253
+#: source/MRViewer/ImGuiMenu.cpp:2302
 msgid "Flat Shading"
 msgstr "평면 음영 처리"
 
-#: source/MRViewer/ImGuiMenu.cpp:2256
+#: source/MRViewer/ImGuiMenu.cpp:2305
 msgid "Selected Edges"
 msgstr "선택된 가장자리"
 
-#: source/MRViewer/ImGuiMenu.cpp:2257
+#: source/MRViewer/ImGuiMenu.cpp:2306
 msgid "Selected Tri-s"
 msgstr "선택된 삼각형"
 
-#: source/MRViewer/ImGuiMenu.cpp:2258
+#: source/MRViewer/ImGuiMenu.cpp:2307
 msgid "Borders"
 msgstr "경계"
 
-#: source/MRViewer/ImGuiMenu.cpp:2260
+#: source/MRViewer/ImGuiMenu.cpp:2309
 msgid "Transparency"
 msgstr "투명도"
 
-#: source/MRViewer/ImGuiMenu.cpp:2272
+#: source/MRViewer/ImGuiMenu.cpp:2321
 msgid "Texture"
 msgstr "텍스처"
 
-#: source/MRViewer/ImGuiMenu.cpp:2277
+#: source/MRViewer/ImGuiMenu.cpp:2326
 msgid "Smooth corners"
 msgstr "부드러운 모서리"
 
-#: source/MRViewer/ImGuiMenu.cpp:2278
+#: source/MRViewer/ImGuiMenu.cpp:2327
 msgid "Dashed"
 msgstr "점선"
 
-#: source/MRViewer/ImGuiMenu.cpp:2296
+#: source/MRViewer/ImGuiMenu.cpp:2345
 msgid "Selected Points"
 msgstr "선택된 포인트"
 
-#: source/MRViewer/ImGuiMenu.cpp:2307
+#: source/MRViewer/ImGuiMenu.cpp:2356
 msgid "Always on top"
 msgstr "항상 위"
 
-#: source/MRViewer/ImGuiMenu.cpp:2308
+#: source/MRViewer/ImGuiMenu.cpp:2357
 msgid "Source point"
 msgstr "원점"
 
-#: source/MRViewer/ImGuiMenu.cpp:2309
+#: source/MRViewer/ImGuiMenu.cpp:2358
 msgid "Background"
 msgstr "배경"
 
-#: source/MRViewer/ImGuiMenu.cpp:2310
+#: source/MRViewer/ImGuiMenu.cpp:2359
 msgid "Contour"
 msgstr "윤곽"
 
-#: source/MRViewer/ImGuiMenu.cpp:2311
+#: source/MRViewer/ImGuiMenu.cpp:2360
 msgid "Leader line"
 msgstr "지시선"
 
-#: source/MRViewer/ImGuiMenu.cpp:2315
+#: source/MRViewer/ImGuiMenu.cpp:2364
 msgid "Subfeatures"
 msgstr "서브 피처"
 
-#: source/MRViewer/ImGuiMenu.cpp:2319
+#: source/MRViewer/ImGuiMenu.cpp:2368
 msgid "Extra information next to name"
 msgstr "이름 옆의 추가 정보"
 
-#: source/MRViewer/ImGuiMenu.cpp:2321
+#: source/MRViewer/ImGuiMenu.cpp:2370
 msgid "Clipping"
 msgstr "클리핑"
 
-#: source/MRViewer/ImGuiMenu.cpp:2378
+#: source/MRViewer/ImGuiMenu.cpp:2427
 msgid "Viewport Id"
 msgstr "뷰포트 ID"
 
-#: source/MRViewer/ImGuiMenu.cpp:2379 source/MRViewer/ImGuiMenu.cpp:2382
+#: source/MRViewer/ImGuiMenu.cpp:2428 source/MRViewer/ImGuiMenu.cpp:2431
 msgid "Default"
 msgstr "기본값"
 
-#: source/MRViewer/ImGuiMenu.cpp:2395
+#: source/MRViewer/ImGuiMenu.cpp:2444
 msgid "Selected color"
 msgstr "선택된 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2402
+#: source/MRViewer/ImGuiMenu.cpp:2451
 msgid "Unselected color"
 msgstr "선택되지 않은 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2409
+#: source/MRViewer/ImGuiMenu.cpp:2458
 msgid "Back Triangles color"
 msgstr "뒷면 삼각형 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2419
+#: source/MRViewer/ImGuiMenu.cpp:2468
 msgid "Edges color"
 msgstr "가장자리 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2426
+#: source/MRViewer/ImGuiMenu.cpp:2475
 msgid "Points color"
 msgstr "포인트 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2433
+#: source/MRViewer/ImGuiMenu.cpp:2482
 msgid "Selected Tri-s color"
 msgstr "선택된 삼각형 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2440
+#: source/MRViewer/ImGuiMenu.cpp:2489
 msgid "Selected Edges color"
 msgstr "선택된 가장자리 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2447
+#: source/MRViewer/ImGuiMenu.cpp:2496
 msgid "Borders color"
 msgstr "경계 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2457
+#: source/MRViewer/ImGuiMenu.cpp:2506
 msgid "Selected Points color"
 msgstr "선택된 포인트 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2467
+#: source/MRViewer/ImGuiMenu.cpp:2516
 msgid "Source point color"
 msgstr "원점 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2474
+#: source/MRViewer/ImGuiMenu.cpp:2523
 msgid "Leader line color"
 msgstr "지시선 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2481
+#: source/MRViewer/ImGuiMenu.cpp:2530
 msgid "Contour color"
 msgstr "윤곽 색상"
 
-#: source/MRViewer/ImGuiMenu.cpp:2492
+#: source/MRViewer/ImGuiMenu.cpp:2541
 msgid "Decorations color (selected)"
 msgstr "장식 색상 (선택됨)"
 
-#: source/MRViewer/ImGuiMenu.cpp:2500
+#: source/MRViewer/ImGuiMenu.cpp:2549
 msgid "Decorations color (unselected)"
 msgstr "장식 색상 (선택되지 않음)"
 
-#: source/MRViewer/ImGuiMenu.cpp:2511
+#: source/MRViewer/ImGuiMenu.cpp:2560
 msgid "Opacity"
 msgstr "불투명도"
 
-#: source/MRViewer/ImGuiMenu.cpp:2578
+#: source/MRViewer/ImGuiMenu.cpp:2627
 #, c++-format
 msgid "{} uncommon tag"
 msgid_plural "{} uncommon tags"
 msgstr[0] "{} 개의 흔치 않은 태그"
 
-#: source/MRViewer/ImGuiMenu.cpp:2600
+#: source/MRViewer/ImGuiMenu.cpp:2649
 msgid "Tags"
 msgstr "태그"
 
-#: source/MRViewer/ImGuiMenu.cpp:2768
+#: source/MRViewer/ImGuiMenu.cpp:2817
 msgid "Type to add new tag..."
 msgstr "새 태그를 추가하려면 입력하세요..."
 
-#: source/MRViewer/ImGuiMenu.cpp:2932
+#: source/MRViewer/ImGuiMenu.cpp:2981
 msgid "Uni-scale"
 msgstr "균일 스케일"
 
-#: source/MRViewer/ImGuiMenu.cpp:2934
+#: source/MRViewer/ImGuiMenu.cpp:2983
 msgid "Selects between uniform scaling or separate scaling along each axis"
 msgstr "균일 스케일링과 각 축별로 독립된 스케일링 중 선택합니다"
 
-#: source/MRViewer/ImGuiMenu.cpp:2939 source/MRViewer/ImGuiMenu.cpp:2944
+#: source/MRViewer/ImGuiMenu.cpp:2988 source/MRViewer/ImGuiMenu.cpp:2993
 msgid "Rotation XYZ"
 msgstr "회전 XYZ"
 
-#: source/MRViewer/ImGuiMenu.cpp:2946
+#: source/MRViewer/ImGuiMenu.cpp:2995
 msgid "Rotation round [X, Y, Z] axes respectively."
 msgstr "각각 [X, Y, Z] 축을 중심으로 회전합니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:2952
+#: source/MRViewer/ImGuiMenu.cpp:3001
 msgid "Sequential intrinsic rotations around Oz, Oy and Ox axes."
 msgstr "Oz, Oy, Ox 축을 중심으로 한 순차적 내재 회전입니다."
 
-#: source/MRViewer/ImGuiMenu.cpp:2979 source/MRViewer/ImGuiMenu.cpp:2991
+#: source/MRViewer/ImGuiMenu.cpp:3028 source/MRViewer/ImGuiMenu.cpp:3040
 #: source/MRViewer/MRMouse.h:34
 msgid "Translation"
 msgstr "평행 이동"
 
-#: source/MRViewer/ImGuiMenu.cpp:3004
+#: source/MRViewer/ImGuiMenu.cpp:3053
 msgid "Manual Change Transform"
 msgstr "수동 변환 변경"
 
-#: source/MRViewer/ImGuiMenu.cpp:3026 source/MRViewer/MRRibbonMenu.cpp:1895
+#: source/MRViewer/ImGuiMenu.cpp:3075 source/MRViewer/MRRibbonMenu.cpp:1896
 msgid "Transform"
 msgstr "변환"
 
-#: source/MRViewer/ImGuiMenu.cpp:3248
+#: source/MRViewer/ImGuiMenu.cpp:3297
 msgid "Hot Key List"
 msgstr "단축키 목록"
 
@@ -3103,59 +3103,59 @@ msgstr "취소 중..."
 msgid "Operation is in progress, please wait..."
 msgstr "작업이 진행 중입니다. 잠시 기다리세요..."
 
-#: source/MRViewer/MRRibbonMenu.cpp:325
+#: source/MRViewer/MRRibbonMenu.cpp:326
 msgid "Unpin"
 msgstr "고정 해제"
 
-#: source/MRViewer/MRRibbonMenu.cpp:338
+#: source/MRViewer/MRRibbonMenu.cpp:339
 msgid "Pin"
 msgstr "고정"
 
-#: source/MRViewer/MRRibbonMenu.cpp:395
+#: source/MRViewer/MRRibbonMenu.cpp:396
 msgid "Open help page"
 msgstr "도움말 페이지 열기"
 
-#: source/MRViewer/MRRibbonMenu.cpp:420
+#: source/MRViewer/MRRibbonMenu.cpp:421
 msgid "Change the language"
 msgstr "언어 변경"
 
-#: source/MRViewer/MRRibbonMenu.cpp:964
+#: source/MRViewer/MRRibbonMenu.cpp:965
 msgid "Focus"
 msgstr "포커스"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1046 source/MRViewer/MRRibbonMenu.cpp:1053
+#: source/MRViewer/MRRibbonMenu.cpp:1047 source/MRViewer/MRRibbonMenu.cpp:1054
 msgid "Group"
 msgstr "그룹화"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1080 source/MRViewer/MRRibbonMenu.cpp:1088
+#: source/MRViewer/MRRibbonMenu.cpp:1081 source/MRViewer/MRRibbonMenu.cpp:1089
 msgid "Ungroup"
 msgstr "그룹 해제"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1118 source/MRViewer/MRRibbonMenu.cpp:1187
+#: source/MRViewer/MRRibbonMenu.cpp:1119 source/MRViewer/MRRibbonMenu.cpp:1188
 msgid "Clone"
 msgstr "복제"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1153 source/MRViewer/MRRibbonMenu.cpp:1245
+#: source/MRViewer/MRRibbonMenu.cpp:1154 source/MRViewer/MRRibbonMenu.cpp:1246
 msgid "Clone Selection"
 msgstr "선택 항목 복제"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1207
+#: source/MRViewer/MRRibbonMenu.cpp:1208
 msgid "Select Subtree"
 msgstr "하위 트리 선택"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1275 source/MRViewer/MRRibbonMenu.cpp:1278
+#: source/MRViewer/MRRibbonMenu.cpp:1276 source/MRViewer/MRRibbonMenu.cpp:1279
 msgid "Combine Subtree"
 msgstr "하위 트리 결합"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1554
+#: source/MRViewer/MRRibbonMenu.cpp:1555
 msgid "Unable to close this plugin"
 msgstr "이 플러그인을 닫을 수 없습니다"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1577 source/MRViewer/MRRibbonMenu.cpp:1599
+#: source/MRViewer/MRRibbonMenu.cpp:1578 source/MRViewer/MRRibbonMenu.cpp:1600
 msgid "Open Settings"
 msgstr "설정 열기"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1578
+#: source/MRViewer/MRRibbonMenu.cpp:1579
 msgid ""
 "Unable to activate this tool because another blocking tool is already "
 "active.\n"
@@ -3164,7 +3164,7 @@ msgstr ""
 "이미 다른 차단 도구가 활성화되어 있어 이 도구를 활성화할 수 없습니다.\n"
 "설정에서 변경할 수 있습니다."
 
-#: source/MRViewer/MRRibbonMenu.cpp:1600
+#: source/MRViewer/MRRibbonMenu.cpp:1601
 msgid ""
 "That tool was closed due to other tool start.\n"
 "It can be changed in the Settings."
@@ -3172,7 +3172,7 @@ msgstr ""
 "다른 도구가 시작되어 해당 도구가 닫혔습니다.\n"
 "설정에서 변경할 수 있습니다."
 
-#: source/MRViewer/MRRibbonMenu.cpp:1624
+#: source/MRViewer/MRRibbonMenu.cpp:1625
 msgid ""
 "Camera operations that are controlled by left mouse button may not work "
 "while this tool is active"
@@ -3180,124 +3180,124 @@ msgstr ""
 "이 도구가 활성화되어 있는 동안 마우스 왼쪽 버튼으로 제어되는 카메라 작업이 작"
 "동하지 않을 수 있습니다"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1626
+#: source/MRViewer/MRRibbonMenu.cpp:1627
 #, c++-format
 msgid "Hold {} additionally to control camera"
 msgstr "카메라를 제어하려면 추가로 {}을(를) 누르세요"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1920
+#: source/MRViewer/MRRibbonMenu.cpp:1921
 msgid "Open Transform Data context menu."
 msgstr "변환 데이터 컨텍스트 메뉴를 엽니다."
 
-#: source/MRViewer/MRRibbonMenu.cpp:1936
+#: source/MRViewer/MRRibbonMenu.cpp:1937
 msgid "Reset Transform"
 msgstr "변환 재설정"
 
-#: source/MRViewer/MRRibbonMenu.cpp:1940 source/MRViewer/MRRibbonMenu.cpp:2123
+#: source/MRViewer/MRRibbonMenu.cpp:1941 source/MRViewer/MRRibbonMenu.cpp:2124
 msgid "Resets transform value to identity."
 msgstr "변환 값을 단위 변환으로 재설정합니다."
 
-#: source/MRViewer/MRRibbonMenu.cpp:1955 source/MRViewer/MRRibbonMenu.cpp:2116
+#: source/MRViewer/MRRibbonMenu.cpp:1956 source/MRViewer/MRRibbonMenu.cpp:2117
 msgid "Transforms object and resets transform value to identity."
 msgstr "객체를 변환하고 변환 값을 단위 변환으로 재설정합니다."
 
-#: source/MRViewer/MRRibbonMenu.cpp:2015
+#: source/MRViewer/MRRibbonMenu.cpp:2016
 msgid "Transform Data"
 msgstr "변환 데이터"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2018
+#: source/MRViewer/MRRibbonMenu.cpp:2019
 msgid "Copy"
 msgstr "복사"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2047
+#: source/MRViewer/MRRibbonMenu.cpp:2048
 msgid "Paste"
 msgstr "붙여넣기"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2049
+#: source/MRViewer/MRRibbonMenu.cpp:2050
 msgid "Paste Transform"
 msgstr "변환 붙여넣기"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2057
+#: source/MRViewer/MRRibbonMenu.cpp:2058
 msgid "Save to file"
 msgstr "파일로 저장"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2078
+#: source/MRViewer/MRRibbonMenu.cpp:2079
 msgid "Load from file"
 msgstr "파일에서 불러오기"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2088
+#: source/MRViewer/MRRibbonMenu.cpp:2089
 msgid "Load Transform from File"
 msgstr "파일에서 변환 불러오기"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2093 source/MRViewer/MRRibbonMenu.cpp:2098
+#: source/MRViewer/MRRibbonMenu.cpp:2094 source/MRViewer/MRRibbonMenu.cpp:2099
 msgid "Cannot parse transform"
 msgstr "변환을 분석할 수 없습니다"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2120
+#: source/MRViewer/MRRibbonMenu.cpp:2121
 msgid "Reset Transform (context menu)"
 msgstr "변환 재설정 (컨텍스트 메뉴)"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2162
+#: source/MRViewer/MRRibbonMenu.cpp:2163
 msgid "Toggle selected objects visibility"
 msgstr "선택된 객체의 가시성 전환"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2179
+#: source/MRViewer/MRRibbonMenu.cpp:2180
 msgid "Show this help with hot keys"
 msgstr "단축키와 함께 이 도움말 표시"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2183
+#: source/MRViewer/MRRibbonMenu.cpp:2184
 msgid "Toggle statistics window"
 msgstr "통계 창 전환"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2187
+#: source/MRViewer/MRRibbonMenu.cpp:2188
 msgid "Toggle shading of selected objects"
 msgstr "선택된 객체의 음영 처리 전환"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2195
+#: source/MRViewer/MRRibbonMenu.cpp:2196
 msgid "Search plugin by name or description"
 msgstr "이름 또는 설명으로 플러그인 검색"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2200
+#: source/MRViewer/MRRibbonMenu.cpp:2201
 msgid "Toggle edges on selected meshes"
 msgstr "선택된 메시의 가장자리 표시 전환"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2208
+#: source/MRViewer/MRRibbonMenu.cpp:2209
 msgid "Toggle Orthographic/Perspective View"
 msgstr "직교/원근 뷰 전환"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2213
+#: source/MRViewer/MRRibbonMenu.cpp:2214
 msgid "Toggle faces on selected meshes"
 msgstr "선택된 메시의 면 표시 전환"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2223
+#: source/MRViewer/MRRibbonMenu.cpp:2224
 msgid "Select next object"
 msgstr "다음 객체 선택"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2227
+#: source/MRViewer/MRRibbonMenu.cpp:2228
 msgid "Add next object to selection"
 msgstr "다음 객체를 선택에 추가"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2231
+#: source/MRViewer/MRRibbonMenu.cpp:2232
 msgid "Select previous object"
 msgstr "이전 객체 선택"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2235
+#: source/MRViewer/MRRibbonMenu.cpp:2236
 msgid "Add previous object to selection"
 msgstr "이전 객체를 선택에 추가"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2239
+#: source/MRViewer/MRRibbonMenu.cpp:2240
 msgid "Ribbon Scene Select all"
 msgstr "리본 장면 모두 선택"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2243
+#: source/MRViewer/MRRibbonMenu.cpp:2244
 msgid "Ribbon Scene Show only previous"
 msgstr "리본 장면 이전 항목만 표시"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2247
+#: source/MRViewer/MRRibbonMenu.cpp:2248
 msgid "Ribbon Scene Show only next"
 msgstr "리본 장면 다음 항목만 표시"
 
-#: source/MRViewer/MRRibbonMenu.cpp:2366
+#: source/MRViewer/MRRibbonMenu.cpp:2367
 msgid "Hotkeys"
 msgstr "단축키"
 
@@ -3540,7 +3540,7 @@ msgid "Degrees, minutes, seconds"
 msgstr "도, 분, 초"
 
 #. TRANSLATORS: example string: Open .SVG as Polyline
-#: source/MRViewer/MRViewer.cpp:1441
+#: source/MRViewer/MRViewer.cpp:1491
 #, c++-format
 msgid "{} as {}"
 msgstr "{} ({})"

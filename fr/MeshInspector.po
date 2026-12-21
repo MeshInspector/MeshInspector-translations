@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1904,6 +1904,23 @@ msgstr ""
 "restant est optimisée pour minimiser le changement local de forme ; sinon, "
 "l'arête est effondrée sur l'un de ses sommets, qui conserve sa position"
 
+msgid "Edge Flips"
+msgstr ""
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+
+msgid "Max Angle"
+msgstr "Angle max"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr ""
+"Le retournement d'arête est autorisé s'il ne change pas l'angle dièdre de "
+"plus que cette valeur"
+
 msgid "Angle-based Weights"
 msgstr "Pondérations basées sur l'angle"
 
@@ -1930,8 +1947,8 @@ msgstr ""
 "Indique s'il faut supprimer les sommets/arêtes/triangles inutilisés du "
 "maillage à la fin du processus"
 
-msgid "Parallel Algorithm"
-msgstr "Algorithme parallèle"
+msgid "Subdivide"
+msgstr "Subdiviser"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
@@ -1939,8 +1956,8 @@ msgstr ""
 "Indique s'il faut sélectionner des algorithmes parallèles (plus rapides) ou "
 "séquentiels (plus précis)"
 
-msgid "Subdivide Parts"
-msgstr "Subdiviser les parties"
+msgid "Parts"
+msgstr ""
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""
@@ -4269,12 +4286,6 @@ msgstr "Le nombre de passes sur le maillage"
 msgid "Max Angle Change"
 msgstr "Variation d'angle maximale"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr ""
-"Le retournement d'arête est autorisé s'il ne change pas l'angle dièdre de "
-"plus que cette valeur"
-
 msgid "Reduce Total Angle"
 msgstr "Réduire l'angle total"
 
@@ -4375,9 +4386,6 @@ msgstr ""
 "sphère maximale touchant la surface en chaque point. Le signe est positif si "
 "la sphère inscrite maximale est plus petite que la sphère maximale à "
 "l'extérieur du maillage."
-
-msgid "Max Angle"
-msgstr "Angle max"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5812,9 +5820,6 @@ msgstr "ID du deuxième trou"
 
 msgid "ID of the second hole to stitch"
 msgstr "ID du deuxième trou à coudre"
-
-msgid "Subdivide"
-msgstr "Subdiviser"
 
 msgid "Max New Vertices"
 msgstr "Nouveaux sommets max"
@@ -10438,6 +10443,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Paramètres de capture Zivid (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "Algorithme parallèle"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "Subdiviser les parties"
 
 #~ msgid "Next / Prev"
 #~ msgstr "Suivant / Précédent"

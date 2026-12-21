@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1899,6 +1899,23 @@ msgstr ""
 "nicht ausgewählt, wird die Kante in einem ihrer Vertices kollabiert, der "
 "seine Position behält"
 
+msgid "Edge Flips"
+msgstr ""
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+
+msgid "Max Angle"
+msgstr "Max. Winkel"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr ""
+"Kantenumkehr ist erlaubt, wenn sie den Diederwinkel um nicht mehr als diesen "
+"Wert ändert"
+
 msgid "Angle-based Weights"
 msgstr "Winkelbasierte Gewichte"
 
@@ -1925,8 +1942,8 @@ msgstr ""
 "Ob unbenutzte Vertices/Kanten/Dreiecke am Ende des Prozesses aus dem Mesh "
 "entfernt werden"
 
-msgid "Parallel Algorithm"
-msgstr "Paralleler Algorithmus"
+msgid "Subdivide"
+msgstr "Unterteilen"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
@@ -1934,8 +1951,8 @@ msgstr ""
 "Ob parallele (schnellere) oder sequenzielle (genauere) Algorithmen "
 "ausgewählt werden"
 
-msgid "Subdivide Parts"
-msgstr "Teile unterteilen"
+msgid "Parts"
+msgstr ""
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""
@@ -4237,12 +4254,6 @@ msgstr "Die Anzahl der Durchläufe über das Mesh"
 msgid "Max Angle Change"
 msgstr "Max. Winkeländerung"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr ""
-"Kantenumkehr ist erlaubt, wenn sie den Diederwinkel um nicht mehr als diesen "
-"Wert ändert"
-
 msgid "Reduce Total Angle"
 msgstr "Gesamtwinkel reduzieren"
 
@@ -4343,9 +4354,6 @@ msgstr ""
 "maximalen Kugel, die die Oberfläche an jedem Punkt berührt. Das Vorzeichen "
 "ist positiv, wenn die maximale Innenkugel kleiner als die maximale "
 "Außenkugel des Meshes ist."
-
-msgid "Max Angle"
-msgstr "Max. Winkel"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5772,9 +5780,6 @@ msgstr "Zweite Loch-ID"
 
 msgid "ID of the second hole to stitch"
 msgstr "ID des zweiten zu schließenden Lochs"
-
-msgid "Subdivide"
-msgstr "Unterteilen"
 
 msgid "Max New Vertices"
 msgstr "Max. neue Vertices"
@@ -10372,6 +10377,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid-Aufnahmeeinstellungen (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "Paralleler Algorithmus"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "Teile unterteilen"
 
 #~ msgid "Next / Prev"
 #~ msgstr "Nächste / Vorherige"

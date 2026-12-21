@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-03-19 10:34+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1885,6 +1885,23 @@ msgstr ""
 "оптимизируется для минимизации локального изменения формы; если выключено, "
 "ребро схлопывается в одну из своих вершин, сохраняя её позицию"
 
+msgid "Edge Flips"
+msgstr ""
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+
+msgid "Max Angle"
+msgstr "Максимальный угол"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr ""
+"Переворот ребра разрешён, если он изменяет двугранный угол не более чем на "
+"данное значение"
+
 msgid "Angle-based Weights"
 msgstr "Весовые коэффициенты на основе углов"
 
@@ -1910,16 +1927,16 @@ msgid ""
 msgstr ""
 "Удалять ли неиспользуемые вершины/рёбра/треугольники из меша в конце процесса"
 
-msgid "Parallel Algorithm"
-msgstr "Параллельный алгоритм"
+msgid "Subdivide"
+msgstr "Подразделить"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
 msgstr ""
 "Выбор между параллельным (быстрее) и последовательным (точнее) алгоритмами"
 
-msgid "Subdivide Parts"
-msgstr "Подразделить части"
+msgid "Parts"
+msgstr ""
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""
@@ -4193,12 +4210,6 @@ msgstr "Количество проходов по мешу"
 msgid "Max Angle Change"
 msgstr "Максимальное изменение угла"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr ""
-"Переворот ребра разрешён, если он изменяет двугранный угол не более чем на "
-"данное значение"
-
 msgid "Reduce Total Angle"
 msgstr "Уменьшить суммарный угол"
 
@@ -4300,9 +4311,6 @@ msgstr ""
 "максимальной сферы, касающейся поверхности в каждой точке. Знак "
 "положительный, если максимальная вписанная сфера меньше максимальной сферы "
 "снаружи меша."
-
-msgid "Max Angle"
-msgstr "Максимальный угол"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5715,9 +5723,6 @@ msgstr "ID второго отверстия"
 
 msgid "ID of the second hole to stitch"
 msgstr "Идентификатор второго отверстия для сшивания"
-
-msgid "Subdivide"
-msgstr "Подразделить"
 
 msgid "Max New Vertices"
 msgstr "Макс. количество новых вершин"
@@ -10256,6 +10261,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Настройки съёмки Zivid (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "Параллельный алгоритм"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "Подразделить части"
 
 #~ msgid "Next / Prev"
 #~ msgstr "Следующий / Предыдущий"
