@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1899,6 +1899,25 @@ msgstr ""
 "se non selezionato, lo spigolo viene collassato su uno dei suoi vertici, che "
 "mantiene la sua posizione"
 
+msgid "Edge Flips"
+msgstr "Inverti spigoli"
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+"Se invertire gli spigoli oltre a collassarli per migliorare la qualità di "
+"Delaunay della mesh"
+
+msgid "Max Angle"
+msgstr "Angolo max"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr ""
+"L'inversione dello spigolo è consentita se modifica l'angolo diedro al "
+"massimo di questo valore"
+
 msgid "Angle-based Weights"
 msgstr "Pesi basati sull'angolo"
 
@@ -1925,16 +1944,16 @@ msgstr ""
 "Se rimuovere vertici/spigoli/triangoli inutilizzati dalla mesh al termine "
 "del processo"
 
-msgid "Parallel Algorithm"
-msgstr "Algoritmo parallelo"
+msgid "Subdivide"
+msgstr "Suddividi"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
 msgstr ""
 "Se selezionare algoritmi paralleli (più veloci) o sequenziali (più precisi)"
 
-msgid "Subdivide Parts"
-msgstr "Suddividi parti"
+msgid "Parts"
+msgstr "Parti"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr ""
@@ -4243,12 +4262,6 @@ msgstr "Il numero di passaggi sulla mesh"
 msgid "Max Angle Change"
 msgstr "Cambio angolo massimo"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr ""
-"L'inversione dello spigolo è consentita se modifica l'angolo diedro al "
-"massimo di questo valore"
-
 msgid "Reduce Total Angle"
 msgstr "Riduci angolo totale"
 
@@ -4350,9 +4363,6 @@ msgstr ""
 "della sfera massima che tocca la superficie in ciascun punto. Il segno è "
 "positivo se la sfera massima inscritta è più piccola della sfera massima "
 "esterna alla mesh."
-
-msgid "Max Angle"
-msgstr "Angolo massimo"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5776,9 +5786,6 @@ msgstr "ID secondo foro"
 
 msgid "ID of the second hole to stitch"
 msgstr "ID del secondo foro da cucire"
-
-msgid "Subdivide"
-msgstr "Suddividi"
 
 msgid "Max New Vertices"
 msgstr "Vertici massimi nuovi"
@@ -10364,6 +10371,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Impostazioni di acquisizione Zivid (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "Algoritmo parallelo"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "Suddividi parti"
 
 #~ msgid "Next / Prev"
 #~ msgstr "Successivo / Precedente"

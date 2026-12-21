@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1850,6 +1850,23 @@ msgstr ""
 "最小化します。選択しない場合、エッジはその頂点の一方で折り畳まれ、位置が維持"
 "されます"
 
+msgid "Edge Flips"
+msgstr "エッジの反転"
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+"メッシュのドロネー品質を向上させるため、エッジの折り畳みに加えてエッジの反転"
+"も行うかどうか"
+
+msgid "Max Angle"
+msgstr "最大角度"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr "エッジの反転はこの値以下の二面角変化の場合に許可されます"
+
 msgid "Angle-based Weights"
 msgstr "角度ベースの重み"
 
@@ -1873,15 +1890,15 @@ msgid ""
 "the process"
 msgstr "処理終了時にメッシュの未使用の頂点/エッジ/三角形を削除するかどうか"
 
-msgid "Parallel Algorithm"
-msgstr "並列アルゴリズム"
+msgid "Subdivide"
+msgstr "細分化"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
 msgstr "並列（高速）または順次（より精密）アルゴリズムを選択するかどうか"
 
-msgid "Subdivide Parts"
-msgstr "分割パーツ"
+msgid "Parts"
+msgstr "パーツ数"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr "並列処理するためにメッシュを分割するパーツ数"
@@ -4054,10 +4071,6 @@ msgstr "メッシュのパス数"
 msgid "Max Angle Change"
 msgstr "最大角度変化"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr "エッジの反転はこの値以下の二面角変化の場合に許可されます"
-
 msgid "Reduce Total Angle"
 msgstr "総角度を減少"
 
@@ -4152,9 +4165,6 @@ msgid ""
 msgstr ""
 "各ポイントでサーフェスに接する最大球の逆数半径として計算されたサーフェス曲"
 "率。最大内接球がメッシュ外部の最大球より小さい場合、符号は正になります。"
-
-msgid "Max Angle"
-msgstr "最大角度"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5493,9 +5503,6 @@ msgstr "2番目の穴のID"
 
 msgid "ID of the second hole to stitch"
 msgstr "ステッチする2番目の穴のID"
-
-msgid "Subdivide"
-msgstr "細分化"
 
 msgid "Max New Vertices"
 msgstr "最大新頂点数"
@@ -9917,6 +9924,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zividキャプチャ設定 (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "並列アルゴリズム"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "分割パーツ"
 
 #~ msgid "Next / Prev"
 #~ msgstr "次 / 前"

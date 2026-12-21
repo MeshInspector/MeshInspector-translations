@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 04:39+0000\n"
+"POT-Creation-Date: 2026-12-21 15:55+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1851,6 +1851,23 @@ msgstr ""
 "록 최적화됩니다. 선택하지 않으면 가장자리는 정점 중 하나로 축소되며 해당 정점"
 "의 위치는 유지됩니다"
 
+msgid "Edge Flips"
+msgstr "가장자리 뒤집기"
+
+msgid ""
+"Whether to flip edges in addition to collapsing them to improve Delaunay "
+"quality of the mesh"
+msgstr ""
+"메시의 Delaunay 품질을 개선하기 위해 가장자리를 축소하는 것 외에 뒤집기도 "
+"할지 여부"
+
+msgid "Max Angle"
+msgstr "최대 각도"
+
+msgid ""
+"Edge flip is allowed if it changes dihedral angle no more than on this value"
+msgstr "이면각이 이 값보다 더 변하지 않으면 가장자리 뒤집기가 허용됩니다"
+
 msgid "Angle-based Weights"
 msgstr "각도 기반 가중치"
 
@@ -1875,15 +1892,15 @@ msgid ""
 msgstr ""
 "프로세스 종료 시 메시에서 사용되지 않은 정점/가장자리/삼각형을 제거할지 여부"
 
-msgid "Parallel Algorithm"
-msgstr "병렬 알고리즘"
+msgid "Subdivide"
+msgstr "분할"
 
 msgid ""
 "Whether to select parallel (faster) or sequential (more precise) algorithms"
 msgstr "병렬 (빠른) 또는 순차 (더 정밀한) 알고리즘을 선택할지 여부"
 
-msgid "Subdivide Parts"
-msgstr "분할 파트"
+msgid "Parts"
+msgstr "파트"
 
 msgid "The number of parts to split the mesh to process them in parallel"
 msgstr "메시를 병렬 처리하기 위해 분할할 파트 수"
@@ -4046,10 +4063,6 @@ msgstr "메시에 대한 패스 수"
 msgid "Max Angle Change"
 msgstr "최대 각도 변화"
 
-msgid ""
-"Edge flip is allowed if it changes dihedral angle no more than on this value"
-msgstr "이면각이 이 값보다 더 변하지 않으면 가장자리 뒤집기가 허용됩니다"
-
 msgid "Reduce Total Angle"
 msgstr "총 각도 감소"
 
@@ -4142,9 +4155,6 @@ msgid ""
 msgstr ""
 "각 점의 표면에 닿는 최대 구의 역반지름으로 계산된 표면 곡률을 표시합니다. 최"
 "대 내접 구가 메시 외부의 최대 구보다 작으면 부호가 양수입니다."
-
-msgid "Max Angle"
-msgstr "최대 각도"
 
 msgid ""
 "Maximum angle between search direction and the direction from sphere's "
@@ -5475,9 +5485,6 @@ msgstr "두 번째 구멍 ID"
 
 msgid "ID of the second hole to stitch"
 msgstr "봉합할 두 번째 구멍의 ID"
-
-msgid "Subdivide"
-msgstr "분할"
 
 msgid "Max New Vertices"
 msgstr "최대 새 정점 수"
@@ -9862,6 +9869,12 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid 캡처 설정 (.yml)"
+
+#~ msgid "Parallel Algorithm"
+#~ msgstr "병렬 알고리즘"
+
+#~ msgid "Subdivide Parts"
+#~ msgstr "분할 파트"
 
 #~ msgid "Next / Prev"
 #~ msgstr "다음 / 이전"
