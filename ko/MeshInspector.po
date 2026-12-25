@@ -5660,7 +5660,7 @@ msgid "Create text as ObjectMesh."
 msgstr "텍스트를 ObjectMesh로 생성합니다."
 
 msgid "Cannot create this text with the selected font"
-msgstr ""
+msgstr "선택한 글꼴로는 이 텍스트를 생성할 수 없습니다"
 
 msgid "Add text mesh"
 msgstr "텍스트 메시 추가"

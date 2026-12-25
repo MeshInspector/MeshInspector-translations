@@ -3605,7 +3605,7 @@ msgstr "No guardar la escena actual"
 
 #: source/MRViewer/MRUIStyle.cpp:1560
 msgid "Type to search..."
-msgstr ""
+msgstr "Escribe para buscar..."
 
 #: source/MRViewer/MRUnits.cpp:227
 msgid "Degrees, minutes"

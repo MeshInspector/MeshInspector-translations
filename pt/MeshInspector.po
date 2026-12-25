@@ -5942,7 +5942,7 @@ msgid "Create text as ObjectMesh."
 msgstr "Criar texto como ObjectMesh."
 
 msgid "Cannot create this text with the selected font"
-msgstr ""
+msgstr "Não é possível criar este texto com o tipo de letra selecionado"
 
 msgid "Add text mesh"
 msgstr "Adicionar malha de texto"

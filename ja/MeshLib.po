@@ -3553,7 +3553,7 @@ msgstr "現在のシーンを保存しない"
 
 #: source/MRViewer/MRUIStyle.cpp:1560
 msgid "Type to search..."
-msgstr ""
+msgstr "入力して検索..."
 
 #: source/MRViewer/MRUnits.cpp:227
 msgid "Degrees, minutes"

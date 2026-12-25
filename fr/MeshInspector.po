@@ -6013,7 +6013,7 @@ msgid "Create text as ObjectMesh."
 msgstr "Créer le texte en tant qu'ObjectMesh."
 
 msgid "Cannot create this text with the selected font"
-msgstr ""
+msgstr "Impossible de créer ce texte avec la police sélectionnée"
 
 msgid "Add text mesh"
 msgstr "Ajouter un maillage de texte"

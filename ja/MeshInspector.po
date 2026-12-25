@@ -5679,7 +5679,7 @@ msgid "Create text as ObjectMesh."
 msgstr "テキストをObjectMeshとして作成します。"
 
 msgid "Cannot create this text with the selected font"
-msgstr ""
+msgstr "選択したフォントではこのテキストを作成できません"
 
 msgid "Add text mesh"
 msgstr "テキストメッシュを追加"
