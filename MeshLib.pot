@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:55+0000\n"
+"POT-Creation-Date: 2026-12-25 04:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -545,101 +545,101 @@ msgstr ""
 msgid "Cannot save theme with name"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:295
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:299
 msgid "Another operation in progress."
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:302
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:306
 #, c++-format
 msgid "Drop {}"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:359
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:361
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:363
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:365
 msgid "Load as Scene"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:371
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:373
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:375
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:377
 msgid "Add Files"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:460
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:464
 msgid "Open DICOMs"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:487
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:491
 msgid "This web browser doesn't support directory selection"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:512
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:516
 #: source/MRCommonPlugins/Voxels/MROpenVoxelsFromTiffPlugin.cpp:62
 msgid "Open Directory"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:606
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:617
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:610
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:621
 msgid ""
 "Select exactly one object of an exportable type (e.g. Mesh, Point Cloud or "
 "Volume)"
 msgstr ""
 
 #. TRANSLATORS: example string: Plane objects cannot be exported
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:614
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:618
 #, c++-format
 msgid "{} objects cannot be exported"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:619
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:623
 msgid "Select objects of the same type (e.g. Meshes, Point Clouds or Volumes)"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:683
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:840
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:687
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:844
 msgid "File name is not set"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:804
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:823
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:808
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:827
 msgid "Error saving selected:"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:853
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:857
 msgid "Error saving scene:"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:888
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:892
 msgid "Scene is empty - nothing to save"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:922
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:926
 msgid "Width"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:923
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:927
 msgid "Height"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:924
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:928
 msgid "Transparent Background"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:925
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:929
 msgid "Hide scene overlays"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:926
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:930
 #: source/MRViewer/MRScannerSchemaUi.cpp:208
 #: source/MRViewer/MRScannerSchemaUi.cpp:211
 msgid "Capture"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1017
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1044
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1021
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1048
 msgid "Error saving screenshot:"
 msgstr ""
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1058
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1062
 msgid "This function is not currently supported in web edition"
 msgstr ""
 
@@ -2790,40 +2790,40 @@ msgstr ""
 msgid "Type to add new tag..."
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:2981
+#: source/MRViewer/ImGuiMenu.cpp:2976
 msgid "Uni-scale"
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:2983
+#: source/MRViewer/ImGuiMenu.cpp:2977
 msgid "Selects between uniform scaling or separate scaling along each axis"
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:2988 source/MRViewer/ImGuiMenu.cpp:2993
+#: source/MRViewer/ImGuiMenu.cpp:2982 source/MRViewer/ImGuiMenu.cpp:2987
 msgid "Rotation XYZ"
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:2995
+#: source/MRViewer/ImGuiMenu.cpp:2989
 msgid "Rotation round [X, Y, Z] axes respectively."
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:3001
+#: source/MRViewer/ImGuiMenu.cpp:2995
 msgid "Sequential intrinsic rotations around Oz, Oy and Ox axes."
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:3028 source/MRViewer/ImGuiMenu.cpp:3040
+#: source/MRViewer/ImGuiMenu.cpp:3022 source/MRViewer/ImGuiMenu.cpp:3034
 #: source/MRViewer/MRMouse.h:34
 msgid "Translation"
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:3053
+#: source/MRViewer/ImGuiMenu.cpp:3047
 msgid "Manual Change Transform"
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:3075 source/MRViewer/MRRibbonMenu.cpp:1896
+#: source/MRViewer/ImGuiMenu.cpp:3069 source/MRViewer/MRRibbonMenu.cpp:1896
 msgid "Transform"
 msgstr ""
 
-#: source/MRViewer/ImGuiMenu.cpp:3297
+#: source/MRViewer/ImGuiMenu.cpp:3291
 msgid "Hot Key List"
 msgstr ""
 
@@ -3287,11 +3287,11 @@ msgstr ""
 msgid "MCP removeObject"
 msgstr ""
 
-#: source/MRViewer/MRSceneMcp.cpp:504
+#: source/MRViewer/MRSceneMcp.cpp:511
 msgid "MCP addObject"
 msgstr ""
 
-#: source/MRViewer/MRSceneObjectsListDrawer.cpp:644
+#: source/MRViewer/MRSceneObjectsListDrawer.cpp:638
 msgid "Cannot perform such reorder"
 msgstr ""
 
@@ -3454,6 +3454,10 @@ msgstr ""
 
 #: source/MRViewer/MRUISaveChangesPopup.h:23
 msgid "Don't save current scene"
+msgstr ""
+
+#: source/MRViewer/MRUIStyle.cpp:1560
+msgid "Type to search..."
 msgstr ""
 
 #: source/MRViewer/MRUnits.cpp:227
