@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:55+0000\n"
+"POT-Creation-Date: 2026-12-25 04:33+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -5455,6 +5455,9 @@ msgstr "结果类型"
 
 msgid "Create text as ObjectMesh."
 msgstr "将文本创建为 ObjectMesh。"
+
+msgid "Cannot create this text with the selected font"
+msgstr "无法使用所选字体创建此文本"
 
 msgid "Add text mesh"
 msgstr "添加文本网格"

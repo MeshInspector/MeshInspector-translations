@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshLib\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 15:55+0000\n"
+"POT-Creation-Date: 2026-12-25 04:33+0000\n"
 "PO-Revision-Date: 2026-04-15 10:20+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -546,101 +546,101 @@ msgstr "颜色主题未初始化"
 msgid "Cannot save theme with name"
 msgstr "无法保存名称为以下的主题"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:295
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:299
 msgid "Another operation in progress."
 msgstr "正有另一项操作在进行中。"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:302
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:306
 #, c++-format
 msgid "Drop {}"
 msgstr "拖放 {}"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:359
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:361
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:363
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:365
 msgid "Load as Scene"
 msgstr "作为场景加载"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:371
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:373
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:375
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:377
 msgid "Add Files"
 msgstr "添加文件"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:460
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:464
 msgid "Open DICOMs"
 msgstr "打开 DICOM"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:487
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:491
 msgid "This web browser doesn't support directory selection"
 msgstr "此 Web 浏览器不支持选择文件夹"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:512
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:516
 #: source/MRCommonPlugins/Voxels/MROpenVoxelsFromTiffPlugin.cpp:62
 msgid "Open Directory"
 msgstr "打开文件夹"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:606
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:617
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:610
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:621
 msgid ""
 "Select exactly one object of an exportable type (e.g. Mesh, Point Cloud or "
 "Volume)"
 msgstr "请仅选择一个可导出类型的对象(例如网格、点云或体积)"
 
 #. TRANSLATORS: example string: Plane objects cannot be exported
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:614
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:618
 #, c++-format
 msgid "{} objects cannot be exported"
 msgstr "{} 对象无法导出"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:619
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:623
 msgid "Select objects of the same type (e.g. Meshes, Point Clouds or Volumes)"
 msgstr "请选择相同类型的对象(例如网格、点云或体积)"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:683
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:840
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:687
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:844
 msgid "File name is not set"
 msgstr "未设置文件名"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:804
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:823
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:808
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:827
 msgid "Error saving selected:"
 msgstr "保存所选项时出错:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:853
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:857
 msgid "Error saving scene:"
 msgstr "保存场景时出错:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:888
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:892
 msgid "Scene is empty - nothing to save"
 msgstr "场景为空 - 无内容可保存"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:922
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:926
 msgid "Width"
 msgstr "宽度"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:923
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:927
 msgid "Height"
 msgstr "高度"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:924
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:928
 msgid "Transparent Background"
 msgstr "透明背景"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:925
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:929
 msgid "Hide scene overlays"
 msgstr "隐藏场景叠加层"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:926
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:930
 #: source/MRViewer/MRScannerSchemaUi.cpp:208
 #: source/MRViewer/MRScannerSchemaUi.cpp:211
 msgid "Capture"
 msgstr "截取"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1017
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1044
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1021
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1048
 msgid "Error saving screenshot:"
 msgstr "保存截图时出错:"
 
-#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1058
+#: source/MRCommonPlugins/ViewerButtons/MRIOFilesMenuItems.cpp:1062
 msgid "This function is not currently supported in web edition"
 msgstr "Web 版本目前不支持此功能"
 
@@ -2810,40 +2810,40 @@ msgstr "标签"
 msgid "Type to add new tag..."
 msgstr "输入以添加新标签..."
 
-#: source/MRViewer/ImGuiMenu.cpp:2981
+#: source/MRViewer/ImGuiMenu.cpp:2976
 msgid "Uni-scale"
 msgstr "等比缩放"
 
-#: source/MRViewer/ImGuiMenu.cpp:2983
+#: source/MRViewer/ImGuiMenu.cpp:2977
 msgid "Selects between uniform scaling or separate scaling along each axis"
 msgstr "在等比缩放或沿各轴分别缩放之间选择"
 
-#: source/MRViewer/ImGuiMenu.cpp:2988 source/MRViewer/ImGuiMenu.cpp:2993
+#: source/MRViewer/ImGuiMenu.cpp:2982 source/MRViewer/ImGuiMenu.cpp:2987
 msgid "Rotation XYZ"
 msgstr "旋转 XYZ"
 
-#: source/MRViewer/ImGuiMenu.cpp:2995
+#: source/MRViewer/ImGuiMenu.cpp:2989
 msgid "Rotation round [X, Y, Z] axes respectively."
 msgstr "分别绕 [X、Y、Z] 轴旋转。"
 
-#: source/MRViewer/ImGuiMenu.cpp:3001
+#: source/MRViewer/ImGuiMenu.cpp:2995
 msgid "Sequential intrinsic rotations around Oz, Oy and Ox axes."
 msgstr "依次绕 Oz、Oy、Ox 轴的本征旋转。"
 
-#: source/MRViewer/ImGuiMenu.cpp:3028 source/MRViewer/ImGuiMenu.cpp:3040
+#: source/MRViewer/ImGuiMenu.cpp:3022 source/MRViewer/ImGuiMenu.cpp:3034
 #: source/MRViewer/MRMouse.h:34
 msgid "Translation"
 msgstr "平移"
 
-#: source/MRViewer/ImGuiMenu.cpp:3053
+#: source/MRViewer/ImGuiMenu.cpp:3047
 msgid "Manual Change Transform"
 msgstr "手动更改变换"
 
-#: source/MRViewer/ImGuiMenu.cpp:3075 source/MRViewer/MRRibbonMenu.cpp:1896
+#: source/MRViewer/ImGuiMenu.cpp:3069 source/MRViewer/MRRibbonMenu.cpp:1896
 msgid "Transform"
 msgstr "变换"
 
-#: source/MRViewer/ImGuiMenu.cpp:3297
+#: source/MRViewer/ImGuiMenu.cpp:3291
 msgid "Hot Key List"
 msgstr "热键列表"
 
@@ -3313,11 +3313,11 @@ msgstr "MCP：设置对象状态"
 msgid "MCP removeObject"
 msgstr "MCP：移除对象"
 
-#: source/MRViewer/MRSceneMcp.cpp:504
+#: source/MRViewer/MRSceneMcp.cpp:511
 msgid "MCP addObject"
 msgstr "MCP：添加对象"
 
-#: source/MRViewer/MRSceneObjectsListDrawer.cpp:644
+#: source/MRViewer/MRSceneObjectsListDrawer.cpp:638
 msgid "Cannot perform such reorder"
 msgstr "无法执行此类重新排序"
 
@@ -3481,6 +3481,10 @@ msgstr "保存当前场景"
 #: source/MRViewer/MRUISaveChangesPopup.h:23
 msgid "Don't save current scene"
 msgstr "不保存当前场景"
+
+#: source/MRViewer/MRUIStyle.cpp:1560
+msgid "Type to search..."
+msgstr "输入以搜索..."
 
 #: source/MRViewer/MRUnits.cpp:227
 msgid "Degrees, minutes"
