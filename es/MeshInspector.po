@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 04:33+0000\n"
+"POT-Creation-Date: 2026-12-29 04:43+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4419,21 +4419,6 @@ msgstr "Booleana basada en malla: Intersección"
 
 msgid "Mesh-based Boolean: Difference"
 msgstr "Booleana basada en malla: Diferencia"
-
-msgid "Boolean points: Inside"
-msgstr "Puntos booleanos: Interior"
-
-msgid "Boolean points: Outside"
-msgstr "Puntos booleanos: Exterior"
-
-msgid "Boolean points: Union"
-msgstr "Puntos booleanos: Unión"
-
-msgid "Boolean points: Intersection"
-msgstr "Puntos booleanos: Intersección"
-
-msgid "Boolean points: Difference"
-msgstr "Puntos booleanos: Diferencia"
 
 msgid ""
 "Boolean operation failed.\n"
@@ -10383,6 +10368,21 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Ajustes de captura de Zivid (.yml)"
+
+#~ msgid "Boolean points: Inside"
+#~ msgstr "Puntos booleanos: Interior"
+
+#~ msgid "Boolean points: Outside"
+#~ msgstr "Puntos booleanos: Exterior"
+
+#~ msgid "Boolean points: Union"
+#~ msgstr "Puntos booleanos: Unión"
+
+#~ msgid "Boolean points: Intersection"
+#~ msgstr "Puntos booleanos: Intersección"
+
+#~ msgid "Boolean points: Difference"
+#~ msgstr "Puntos booleanos: Diferencia"
 
 #~ msgid "Parallel Algorithm"
 #~ msgstr "Algoritmo paralelo"
