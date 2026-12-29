@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 04:33+0000\n"
+"POT-Creation-Date: 2026-12-29 04:43+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4220,21 +4220,6 @@ msgstr "メッシュベースのブール演算: 共通部分"
 
 msgid "Mesh-based Boolean: Difference"
 msgstr "メッシュベースのブール演算: 差"
-
-msgid "Boolean points: Inside"
-msgstr "ブールポイント: 内側"
-
-msgid "Boolean points: Outside"
-msgstr "ブールポイント: 外側"
-
-msgid "Boolean points: Union"
-msgstr "ブールポイント: 和集合"
-
-msgid "Boolean points: Intersection"
-msgstr "ブールポイント: 共通部分"
-
-msgid "Boolean points: Difference"
-msgstr "ブールポイント: 差"
 
 msgid ""
 "Boolean operation failed.\n"
@@ -9927,6 +9912,21 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zividキャプチャ設定 (.yml)"
+
+#~ msgid "Boolean points: Inside"
+#~ msgstr "ブールポイント: 内側"
+
+#~ msgid "Boolean points: Outside"
+#~ msgstr "ブールポイント: 外側"
+
+#~ msgid "Boolean points: Union"
+#~ msgstr "ブールポイント: 和集合"
+
+#~ msgid "Boolean points: Intersection"
+#~ msgstr "ブールポイント: 共通部分"
+
+#~ msgid "Boolean points: Difference"
+#~ msgstr "ブールポイント: 差"
 
 #~ msgid "Parallel Algorithm"
 #~ msgstr "並列アルゴリズム"

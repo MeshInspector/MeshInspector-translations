@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 04:33+0000\n"
+"POT-Creation-Date: 2026-12-29 04:43+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3965,21 +3965,6 @@ msgid "Mesh-based Boolean: Intersection"
 msgstr ""
 
 msgid "Mesh-based Boolean: Difference"
-msgstr ""
-
-msgid "Boolean points: Inside"
-msgstr ""
-
-msgid "Boolean points: Outside"
-msgstr ""
-
-msgid "Boolean points: Union"
-msgstr ""
-
-msgid "Boolean points: Intersection"
-msgstr ""
-
-msgid "Boolean points: Difference"
 msgstr ""
 
 msgid ""

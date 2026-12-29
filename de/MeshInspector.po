@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 04:33+0000\n"
+"POT-Creation-Date: 2026-12-29 04:43+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4414,21 +4414,6 @@ msgstr "Mesh-basierter Boolean: Schnittmenge"
 
 msgid "Mesh-based Boolean: Difference"
 msgstr "Mesh-basierter Boolean: Differenz"
-
-msgid "Boolean points: Inside"
-msgstr "Boolean Punkte: Innen"
-
-msgid "Boolean points: Outside"
-msgstr "Boolean Punkte: Außen"
-
-msgid "Boolean points: Union"
-msgstr "Boolean Punkte: Vereinigung"
-
-msgid "Boolean points: Intersection"
-msgstr "Boolean Punkte: Schnittmenge"
-
-msgid "Boolean points: Difference"
-msgstr "Boolean Punkte: Differenz"
 
 msgid ""
 "Boolean operation failed.\n"
@@ -10382,6 +10367,21 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid-Aufnahmeeinstellungen (.yml)"
+
+#~ msgid "Boolean points: Inside"
+#~ msgstr "Boolean Punkte: Innen"
+
+#~ msgid "Boolean points: Outside"
+#~ msgstr "Boolean Punkte: Außen"
+
+#~ msgid "Boolean points: Union"
+#~ msgstr "Boolean Punkte: Vereinigung"
+
+#~ msgid "Boolean points: Intersection"
+#~ msgstr "Boolean Punkte: Schnittmenge"
+
+#~ msgid "Boolean points: Difference"
+#~ msgstr "Boolean Punkte: Differenz"
 
 #~ msgid "Parallel Algorithm"
 #~ msgstr "Paralleler Algorithmus"

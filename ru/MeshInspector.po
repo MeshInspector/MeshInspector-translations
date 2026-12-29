@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 04:33+0000\n"
+"POT-Creation-Date: 2026-12-29 04:43+0000\n"
 "PO-Revision-Date: 2026-03-19 10:34+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4371,21 +4371,6 @@ msgstr "Меш-Булева операция: Пересечение"
 
 msgid "Mesh-based Boolean: Difference"
 msgstr "Меш-Булева операция: Разность"
-
-msgid "Boolean points: Inside"
-msgstr "Булевы точки: Внутри"
-
-msgid "Boolean points: Outside"
-msgstr "Булевы точки: Снаружи"
-
-msgid "Boolean points: Union"
-msgstr "Булевы точки: Объединение"
-
-msgid "Boolean points: Intersection"
-msgstr "Булевы точки: Пересечение"
-
-msgid "Boolean points: Difference"
-msgstr "Булевы точки: Разность"
 
 msgid ""
 "Boolean operation failed.\n"
@@ -10266,6 +10251,21 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Настройки съёмки Zivid (.yml)"
+
+#~ msgid "Boolean points: Inside"
+#~ msgstr "Булевы точки: Внутри"
+
+#~ msgid "Boolean points: Outside"
+#~ msgstr "Булевы точки: Снаружи"
+
+#~ msgid "Boolean points: Union"
+#~ msgstr "Булевы точки: Объединение"
+
+#~ msgid "Boolean points: Intersection"
+#~ msgstr "Булевы точки: Пересечение"
+
+#~ msgid "Boolean points: Difference"
+#~ msgstr "Булевы точки: Разность"
 
 #~ msgid "Parallel Algorithm"
 #~ msgstr "Параллельный алгоритм"

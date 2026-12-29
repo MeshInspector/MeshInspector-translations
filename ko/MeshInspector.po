@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MeshInspector\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 04:33+0000\n"
+"POT-Creation-Date: 2026-12-29 04:43+0000\n"
 "PO-Revision-Date: 2026-04-15 10:21+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -4210,21 +4210,6 @@ msgstr "메시 기반 부울 연산: 교집합"
 
 msgid "Mesh-based Boolean: Difference"
 msgstr "메시 기반 부울 연산: 차집합"
-
-msgid "Boolean points: Inside"
-msgstr "부울 포인트: 내부"
-
-msgid "Boolean points: Outside"
-msgstr "부울 포인트: 외부"
-
-msgid "Boolean points: Union"
-msgstr "부울 포인트: 합집합"
-
-msgid "Boolean points: Intersection"
-msgstr "부울 포인트: 교집합"
-
-msgid "Boolean points: Difference"
-msgstr "부울 포인트: 차집합"
 
 msgid ""
 "Boolean operation failed.\n"
@@ -9872,6 +9857,21 @@ msgstr ""
 
 msgid "Zivid capture settings (.yml)"
 msgstr "Zivid 캡처 설정 (.yml)"
+
+#~ msgid "Boolean points: Inside"
+#~ msgstr "부울 포인트: 내부"
+
+#~ msgid "Boolean points: Outside"
+#~ msgstr "부울 포인트: 외부"
+
+#~ msgid "Boolean points: Union"
+#~ msgstr "부울 포인트: 합집합"
+
+#~ msgid "Boolean points: Intersection"
+#~ msgstr "부울 포인트: 교집합"
+
+#~ msgid "Boolean points: Difference"
+#~ msgstr "부울 포인트: 차집합"
 
 #~ msgid "Parallel Algorithm"
 #~ msgstr "병렬 알고리즘"
